@@ -1,0 +1,138 @@
+[
+  {
+    "id": "start",
+    "next": "final_2",
+    "speaker": "editor",
+    "text_de": "Du hast es geschafft! Danke, dass du **Wolpertinger Social** gespielt hast \ud83c\udf89.",
+    "text_en": "You made it! Thanks for playing **Wolpertinger Social** \ud83c\udf89"
+  },
+  {
+    "id": "final_2",
+    "next": "final_3",
+    "speaker": "editor",
+    "text_de": "Du hast Ger\u00fcchte \u00fcberflogen, sind wilden Verschw\u00f6rungen ausgewichen und haben den Durchblick behalten, wenn es brenzlig wurde.",
+    "text_en": "You scrolled past rumors, dodged wild conspiracies, and stayed sharp when things got messy."
+  },
+  {
+    "id": "final_3",
+    "next": "final_5",
+    "speaker": "editor",
+    "text_de": "Ganz gleich, ob du uns einen \"falschen Experten\" genannt oder hinterh\u00e4ltige emotionale Tricks erkannt haben, du hast gerade dein kritisches Denkverm\u00f6gen verbessert. \ud83e\udde0\u2728",
+    "text_en": "Whether you called our a \"fake expert\" or spotted sneaky emotional tricks, you just leveled up your critical thinking game. \ud83e\udde0\u2728"
+  },
+  {
+    "id": "final_5",
+    "next": "final_6",
+    "speaker": "editor",
+    "text_de": "Aber denke daran, **das ist nicht nur ein Spiel**.",
+    "text_en": "But remember, **this isn\u2019t just a game**."
+  },
+  {
+    "id": "final_6",
+    "next": "final_6a",
+    "speaker": "editor",
+    "text_de": "Der n\u00e4chste Beitrag, den du siehst? Die n\u00e4chste Kommentarschlacht? Die n\u00e4chste sogenannte \"Wahrheitsbombe\"?",
+    "text_en": "The next post you see? The next comment fight? The next so-called \"truth bomb\"?"
+  },
+  {
+    "id": "final_6a",
+    "next": "final_7",
+    "speaker": "editor",
+    "text_de": "**Du wirst bereit sein**. \ud83d\udcaa",
+    "text_en": "**You\u2019ll be ready**. \ud83d\udcaa"
+  },
+  {
+    "asset": "leveled_up",
+    "id": "final_7",
+    "next": "final_end",
+    "speaker": "sticker"
+  },
+  {
+    "id": "final_end",
+    "next": "summary",
+    "speaker": "editor",
+    "text_de": "Denn jetzt **bl\u00e4ttert man nicht mehr nur, man DENKT**. \ud83d\udd0e",
+    "text_en": "Because now, **you don\u2019t just scroll, you THINK**. \ud83d\udd0e"
+  },
+  {
+    "choices_next_chapter": [
+      {
+        "action": false,
+        "choice_urls": "/",
+        "speaker": "player",
+        "text_de": "Ich bin auf der Startseite angekommen!",
+        "text_en": "Got to the home page!"
+      }
+    ],
+    "id": "summary",
+    "speaker": "summary",
+    "summary_de": {
+      "CautiousExplorer": {
+        "answer_q1": "Nicht sicher \u2014 manchmal würdest du es glauben, manchmal würdest du zweifeln. Du hältst dir beide Türen offen.",
+        "answer_q2": "Fragen zu stellen ist besser als anzunehmen.",
+        "name": "Der Vorsichtige Entdecker"
+      },
+      "CuriousBeliever": {
+        "answer_q1": "Vielleicht \u2014 ungewöhnliche Details und überzeugende Bilder lassen dich innehalten und nachdenken.",
+        "answer_q2": "Schau genauer hin – nicht alles ist, wie es scheint.",
+        "name": "Der Neugierige Gläubige"
+      },
+      "GullibleSharer": {
+        "answer_q1": "Ziemlich wahrscheinlich \u2014 wenn es wie Nachrichten aussieht, vertraust du schnell darauf.",
+        "answer_q2": "Wenn es zu schockierend ist, um wahr zu sein… dann ist es das wahrscheinlich auch nicht.",
+        "name": "Der Leichtgläubige Teiler"
+      },
+      "MixedScanner": {
+        "answer_q1": "Irgendwo in der Mitte \u2014 einige Beiträge haben dich glauben lassen, andere dich skeptisch gemacht.",
+        "answer_q2": "Zwischen Zweifel und Glauben liegt Wachstum.",
+        "name": "Der Gemischte Scanner"
+      },
+      "SharpEyedAnalyst": {
+        "answer_q1": "Gering \u2014 emotionale Fallen und Verschwörungen täuschen dich nicht. Der Wolpertinger besteht deinen Test nicht.",
+        "answer_q2": "Faktenchecken ist deine Superkraft. 🕵️",
+        "name": "Der Scharfsichtige Analytiker"
+      },
+      "header": "Dein Profil:",
+      "question1": "Wie groß ist die Chance, dass du glaubst, der Wolpertinger ist echt?",
+      "question2": [
+        "Du hast ",
+        " Mal gepostet, um andere zu überzeugen! Aber hast du dich selbst überzeugt?"
+      ],
+      "text": "Schlagzeilen"
+    },
+    "summary_en": {
+      "CautiousExplorer": {
+        "answer_q1": "Not sure \u2014 sometimes you\u2019d buy it, sometimes you\u2019d doubt it. You keep both doors open.",
+        "answer_q2": "Asking questions beats assuming.",
+        "name": "The Cautious Explorer"
+      },
+      "CuriousBeliever": {
+        "answer_q1": "Maybe \u2014 unusual details and convincing images make you pause and think.",
+        "answer_q2": "Look closer \u2014 not everything is what it seems.",
+        "name": "The Curious Believer"
+      },
+      "GullibleSharer": {
+        "answer_q1": "Pretty likely \u2014 if it looks like news, you\u2019re quick to trust it.",
+        "answer_q2": "If it\u2019s too shocking to be true\u2026 it probably isn\u2019t.",
+        "name": "The Gullible Sharer"
+      },
+      "MixedScanner": {
+        "answer_q1": "Somewhere in the middle \u2014 a few posts nudged you to believe, others made you skeptical.",
+        "answer_q2": "Between doubt and belief is where lies growth.",
+        "name": "The Mixed Scanner"
+      },
+      "SharpEyedAnalyst": {
+        "answer_q1": "Low \u2014 emotional hooks and conspiracies don\u2019t fool you. The Wolpertinger doesn\u2019t pass your test.",
+        "answer_q2": "Fack-checking is your superpower. \ud83d\udd75",
+        "name": "The Sharp-Eyed Analyst"
+      },
+      "header": "Your profile:",
+      "question1": "What are the chances you'd believe the Wolpertinger is real?",
+      "question2": [
+        "You posted ",
+        " times to convince others! But did you convince yourself?"
+      ],
+      "text": "Headlines"
+    }
+  }
+]

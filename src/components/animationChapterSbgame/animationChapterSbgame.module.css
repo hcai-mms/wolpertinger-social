@@ -1,0 +1,159 @@
+
+
+
+/* animationChapterSbgame.module.css */
+@font-face {
+  font-family: "hacked_kerX_edit";
+  src: url("../../assets/HACKED_edit.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+}
+
+.wrapperAnimation {
+  z-index: 5;
+  height: 100vh;
+  width: 100vw;
+  position: absolute;
+  background: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Base text styling */
+.title {
+  font-size: clamp(4rem, 5vw, 4rem);
+  margin: 5rem 0 0.5rem 0;
+  line-height: 1.1;
+}
+.subtitle {
+  font-size: clamp(2.5rem, 2vw, 2.5rem);
+  opacity: 0.9;
+  line-height: 2.5rem;
+}
+
+
+.themeDots {
+  --bg-color: #A097F7;
+  --title-color: #C33A30;
+  --subtitle-color: #f0f0f0;
+}
+
+.themeEmotion {
+  --bg-color: #070707;
+  --title-color: #C33A30;
+  --subtitle-color: #f0f0f0;
+}
+
+.themeExpert {
+  --bg-color: #C33A30;
+  --title-color: #000000;
+  --subtitle-color: #f0f0f0;
+}
+
+
+.wrapperAnimation {
+  background: var(--bg-color);
+  color: var(--title-color); 
+}
+.title {
+  color: var(--title-color);
+}
+.subtitle {
+  color: var(--subtitle-color);
+}
+
+
+
+
+
+
+
+.imageWrapper {
+  font-family: "hacked_kerX_edit", sans-serif;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.textSection {
+  flex-shrink: 0;
+  height: 30vh;
+  padding: 1rem 1rem;
+  text-align: center;
+  user-select: none;
+  pointer-events: none;
+  box-sizing: border-box;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.title {
+  font-size: clamp(4rem, 5vw, 4rem);
+  margin-bottom: 0.5rem;
+  margin-top: 5rem;
+  line-height: 1.1;
+}
+
+.subtitle {
+  font-size: clamp(2.5rem, 2vw, 2.5rem);
+  opacity: 0.9;
+  line-height: 2.5rem;
+}
+
+.imageContainer {
+  flex-grow: 1;
+  width: 100%;
+  position: relative;
+  cursor: pointer;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+  overflow: hidden;
+  z-index: 1;
+}
+
+.image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  opacity: 0;
+  transition: opacity 0.5s ease;
+  pointer-events: none;
+  z-index: 1; 
+}
+
+.visible { opacity: 1; }
+
+.clickFlash { animation: flashEffect 0.3s ease; }
+
+@keyframes flashEffect {
+  from { filter: brightness(1.15); }
+  to   { filter: brightness(1); }
+}
+
+.lottieWrapper {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 1;
+  transition: opacity 0.5s ease;
+  pointer-events: none;
+  z-index: 3;
+  /* outline: 2px solid magenta; */
+}
+
+
+.rotatingSquare {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}

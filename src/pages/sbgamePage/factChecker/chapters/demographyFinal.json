@@ -1,0 +1,1296 @@
+[
+  {
+    "id": "start",
+    "speaker": "editor",
+    "text_de": "Nice, richtig gut gemacht – du hast echt ein Auge für Headlines! 👀",
+    "text_en": "Nice work — you’ve got a sharp eye for headlines! 👀",
+    "next": "conclusion_intro_2a"
+  },
+  {
+    "id": "conclusion_intro_2a",
+    "speaker": "editor",
+    "text_de": "Keine Sorge, das geht fix... und am Ende gibt’s sogar ’nen Preis! 🤩",
+    "text_en": "It won’t take long... and there's a prize at the end! 🤩",
+    "next": "conclusion_intro_3"
+  },
+  {
+    "id": "conclusion_intro_3",
+    "speaker": "editor",
+    "text_de": "Wenn du’s eilig hast, kannst du die Fragen auch skippen – aber deine Antworten würden uns mega helfen, das Game noch besser zu machen!",
+    "text_en": "If you’re in a hurry, you can skip these — but your answers would really help us improve this game!",
+    "choices": [
+      {
+        "speaker": "player",
+        "text_de": "Klar, helf ich gern!",
+        "text_en": "Sure, I’d like to help!",
+        "store_variable": { "responded_demographic_final": true },
+        "next": "conclusion_intro_5"
+      },
+      {
+        "speaker": "player",
+        "text_de": "Was macht ihr mit den Daten?",
+        "text_en": "What will you do with the data?",
+        "next": "conclusion_intro_4"
+      },
+      {
+        "speaker": "player",
+        "text_de": "Nee, passt – das skippe ich.",
+        "text_en": "Nah, I prefer to skip it",
+        "store_variable": { "responded_demographic_final": false },
+        "next": "end"
+      }
+    ]
+  },
+  {
+    "id": "conclusion_intro_4",
+    "speaker": "editor",
+    "text_de": "Wir checken, wie Games jungen Leuten helfen können, Fake News zu erkennen. Dafür nutzen wir nur anonyme Daten, um Lerntrends zu analysieren und bessere Tools zu bauen.",
+    "text_en": "We’re studying how games can help young people spot misinformation. We’ll only use anonymous data to analyze learning trends and improve educational tools.",
+    "next": "conclusion_intro_4a"
+  },
+  {
+    "id": "conclusion_intro_4a",
+    "speaker": "editor",
+    "text_de": "Keine Sorge: Wir sammeln keine persönlichen Daten. Alles ist komplett freiwillig.",
+    "text_en": "No personally identifying info is collected. Participation is 100% optional.",
+    "choices": [
+      {
+        "speaker": "player",
+        "text_de": "Klar, helf ich gern!",
+        "text_en": "Sure, I’d like to help!",
+        "store_variable": { "responded_demographic_final": true },
+        "next": "conclusion_intro_5"
+      },
+      {
+        "speaker": "player",
+        "text_de": "Nee, passt – das skippe ich.",
+        "text_en": "Nah, I prefer to skip it",
+        "store_variable": { "responded_demographic_final": false },
+        "next": "end"
+      }
+    ]
+  },
+  {
+    "id": "conclusion_intro_5",
+    "speaker": "editor",
+    "text_de": "Top! Denk dran: Du kannst jede Frage auch einfach skippen, wenn sie dir unangenehm ist.",
+    "text_en": "Great! Remember that you can skip any question if you’re not comfortable.",
+    "next": "intro_news_habits"
+  },
+  {
+    "id": "intro_news_habits",
+    "speaker": "editor",
+    "text_de": "Okay, lass uns mit ein paar kurzen Fragen starten: Wie siehst du News und wie wichtig sind sie für dich? Es gibt kein richtig oder falsch – sag einfach, was du denkst!",
+    "text_en": "Let’s start with a few quick questions about how you feel about the news and how important it is to you. There are no right or wrong answers — just tell us what you think!",
+    "next": "intro_q1"
+  },
+  {
+    "id": "intro_q1",
+    "speaker": "editor",
+    "text_de": "Wie sehr stimmst du den folgenden Aussagen über Nachrichten zu?",
+    "text_en": "How much do you agree with the following statements about news?",
+    "next": "q1"
+  },
+  {
+    "id": "q1",
+    "speaker": "editor",
+    "text_de": "Es ist wichtig für mich, Nachrichten zu bekommen.",
+    "text_en": "Getting news stories is important to me.",
+    "choices_likert": [
+      {
+        "text_de": "Stimme voll und ganz zu",
+        "text_en": "Strongly agree",
+        "likert": 5,
+        "next": "q2",
+        "stack_storing": "survey_teen",
+        "store_variable": { "1": 5 },
+        "speaker": "player"
+      },
+      {
+        "text_de": "Stimme zu",
+        "text_en": "Agree",
+        "likert": 4,
+        "next": "q2",
+        "stack_storing": "survey_teen",
+        "store_variable": { "1": 4 },
+        "speaker": "player"
+      },
+      {
+        "text_de": "Stimme nicht zu",
+        "text_en": "Disagree",
+        "likert": 2,
+        "next": "q2",
+        "stack_storing": "survey_teen",
+        "store_variable": { "1": 3 },
+        "speaker": "player"
+      },
+      {
+        "text_de": "Stimme ganz und gar nicht zu",
+        "text_en": "Strongly disagree",
+        "likert": 1,
+        "next": "q2",
+        "stack_storing": "survey_teen",
+        "store_variable": { "1": 1 },
+        "speaker": "player"
+      },
+      {
+        "text_de": "Ich weiß es nicht",
+        "text_en": "I don't know",
+        "likert": 3,
+        "next": "q2",
+        "stack_storing": "survey_teen",
+        "store_variable": { "1": 3 },
+        "speaker": "player"
+      },
+      {
+        "text_de": "Möchte ich lieber nicht sagen",
+        "text_en": "Prefer not to say",
+        "likert": 999,
+        "next": "q2",
+        "stack_storing": "survey_teen",
+        "store_variable": { "1": 999 },
+        "speaker": "player"
+      }
+    ]
+  },
+  {
+    "id": "q2",
+    "speaker": "editor",
+    "text_de": "Die Nachrichten berichten über Themen, die mir wichtig sind.",
+    "text_en": "The news cover issues that matter to me.",
+    "choices_likert": [
+      {
+        "text_de": "Stimme voll und ganz zu",
+        "text_en": "Strongly agree",
+        "likert": 5,
+        "next": "q3",
+        "stack_storing": "survey_teen",
+        "store_variable": { "2": 5 },
+        "speaker": "player"
+      },
+      {
+        "text_de": "Stimme zu",
+        "text_en": "Agree",
+        "likert": 4,
+        "next": "q3",
+        "stack_storing": "survey_teen",
+        "store_variable": { "2": 4 },
+        "speaker": "player"
+      },
+      {
+        "text_de": "Stimme nicht zu",
+        "text_en": "Disagree",
+        "likert": 2,
+        "next": "q3",
+        "stack_storing": "survey_teen",
+        "store_variable": { "2": 3 },
+        "speaker": "player"
+      },
+      {
+        "text_de": "Stimme ganz und gar nicht zu",
+        "text_en": "Strongly disagree",
+        "likert": 1,
+        "next": "q3",
+        "stack_storing": "survey_teen",
+        "store_variable": { "2": 1 },
+        "speaker": "player"
+      },
+      {
+        "text_de": "Ich weiß es nicht",
+        "text_en": "I don't know",
+        "likert": 3,
+        "next": "q3",
+        "stack_storing": "survey_teen",
+        "store_variable": { "2": 3 },
+        "speaker": "player"
+      },
+      {
+        "text_de": "Möchte ich lieber nicht sagen",
+        "text_en": "Prefer not to say",
+        "likert": 999,
+        "next": "q3",
+        "stack_storing": "survey_teen",
+        "store_variable": { "2": 999 },
+        "speaker": "player"
+      }
+    ]
+  },
+  {
+    "id": "q3",
+    "speaker": "editor",
+    "text_de": "Die meisten Nachrichten spiegeln nicht wirklich wider, wie das Leben von Menschen in meinem Alter aussieht.",
+    "text_en": "Most news doesn’t really reflect what life is like for people my age.",
+    "choices_likert": [
+      {
+        "text_de": "Stimme voll und ganz zu",
+        "text_en": "Strongly agree",
+        "likert": 5,
+        "next": "intro_news_where",
+        "stack_storing": "survey_teen",
+        "store_variable": { "3": 5 },
+        "speaker": "player"
+      },
+      {
+        "text_de": "Stimme zu",
+        "text_en": "Agree",
+        "likert": 4,
+        "next": "intro_news_where",
+        "stack_storing": "survey_teen",
+        "store_variable": { "3": 4 },
+        "speaker": "player"
+      },
+      {
+        "text_de": "Stimme nicht zu",
+        "text_en": "Disagree",
+        "likert": 2,
+        "next": "intro_news_where",
+        "stack_storing": "survey_teen",
+        "store_variable": { "3": 3 },
+        "speaker": "player"
+      },
+      {
+        "text_de": "Stimme ganz und gar nicht zu",
+        "text_en": "Strongly disagree",
+        "likert": 1,
+        "next": "intro_news_where",
+        "stack_storing": "survey_teen",
+        "store_variable": { "3": 1 },
+        "speaker": "player"
+      },
+      {
+        "text_de": "Ich weiß es nicht",
+        "text_en": "I don't know",
+        "likert": 3,
+        "next": "intro_news_where",
+        "stack_storing": "survey_teen",
+        "store_variable": { "3": 3 },
+        "speaker": "player"
+      },
+      {
+        "text_de": "Möchte ich lieber nicht sagen",
+        "text_en": "Prefer not to say",
+        "likert": 999,
+        "next": "intro_news_where",
+        "stack_storing": "survey_teen",
+        "store_variable": { "3": 999 },
+        "speaker": "player"
+      }
+    ]
+  },
+  {
+    "id": "intro_news_where",
+    "speaker": "editor",
+    "text_de": "Alright, jetzt lass mal quatschen: Wo findest du normalerweise deine News? Das hilft uns zu checken, welche Quellen für dich am wichtigsten sind.",
+    "text_en": "Next up — let’s talk about where you usually find news. This will help us understand what sources matter most to you.",
+    "next": "q4"
+  },
+  {
+    "id": "q4",
+    "speaker": "editor",
+    "text_de": "Wie oft holst du dir Nachrichten aus gedruckten Zeitungen?",
+    "text_en": "How often do you get news from printed newspapers?",
+    "likert_type": "time",
+    "choices_likert": [
+      {
+        "text_de": "Immer",
+        "text_en": "Always",
+        "likert": 5,
+        "next": "q4_tv",
+        "stack_storing": "survey_teen",
+        "store_variable": { "4": 5 },
+        "speaker": "player"
+      },
+      {
+        "text_de": "Oft",
+        "text_en": "Often",
+        "likert": 4,
+        "next": "q4_tv",
+        "stack_storing": "survey_teen",
+        "store_variable": { "4": 4 },
+        "speaker": "player"
+      },
+      {
+        "text_de": "Manchmal",
+        "text_en": "Sometimes",
+        "likert": 3,
+        "next": "q4_tv",
+        "stack_storing": "survey_teen",
+        "store_variable": { "4": 3 },
+        "speaker": "player"
+      },
+      {
+        "text_de": "Selten",
+        "text_en": "Hardly ever",
+        "likert": 2,
+        "next": "q4_tv",
+        "stack_storing": "survey_teen",
+        "store_variable": { "4": 2 },
+        "speaker": "player"
+      },
+      {
+        "text_de": "Nie",
+        "text_en": "Never",
+        "likert": 1,
+        "next": "q4_tv",
+        "stack_storing": "survey_teen",
+        "store_variable": { "4": 1 },
+        "speaker": "player"
+      },
+      {
+        "text_de": "Möchte ich lieber nicht sagen",
+        "text_en": "Prefer not to say",
+        "likert": 999,
+        "next": "q4_tv",
+        "stack_storing": "survey_teen",
+        "store_variable": { "4": 999 },
+        "speaker": "player"
+      }
+    ]
+  },
+  {
+    "id": "q4_tv",
+    "speaker": "editor",
+    "text_de": "Wie oft bekommst du Nachrichten aus Radio oder Fernsehen?",
+    "text_en": "How often do you get news from radio or television?",
+    "likert_type": "time",
+    "choices_likert": [
+      {
+        "text_de": "Immer",
+        "text_en": "Always",
+        "likert": 5,
+        "next": "q4_social",
+        "stack_storing": "survey_teen",
+        "store_variable": { "5": 5 },
+        "speaker": "player"
+      },
+      {
+        "text_de": "Oft",
+        "text_en": "Often",
+        "likert": 4,
+        "next": "q4_social",
+        "stack_storing": "survey_teen",
+        "store_variable": { "5": 4 },
+        "speaker": "player"
+      },
+      {
+        "text_de": "Manchmal",
+        "text_en": "Sometimes",
+        "likert": 3,
+        "next": "q4_social",
+        "stack_storing": "survey_teen",
+        "store_variable": { "5": 3 },
+        "speaker": "player"
+      },
+      {
+        "text_de": "Selten",
+        "text_en": "Hardly ever",
+        "likert": 2,
+        "next": "q4_social",
+        "stack_storing": "survey_teen",
+        "store_variable": { "5": 2 },
+        "speaker": "player"
+      },
+      {
+        "text_de": "Nie",
+        "text_en": "Never",
+        "likert": 1,
+        "next": "q4_social",
+        "stack_storing": "survey_teen",
+        "store_variable": { "5": 1 },
+        "speaker": "player"
+      },
+      {
+        "text_de": "Möchte ich lieber nicht sagen",
+        "text_en": "Prefer not to say",
+        "likert": 999,
+        "next": "q4_social",
+        "stack_storing": "survey_teen",
+        "store_variable": { "5": 999 },
+        "speaker": "player"
+      }
+    ]
+  },
+  {
+    "id": "q4_social",
+    "speaker": "editor",
+    "text_de": "Wie oft holst du dir Nachrichten über Social Media?",
+    "text_en": "How often do you get news from social media?",
+    "likert_type": "time",
+    "choices_likert": [
+      {
+        "text_de": "Immer",
+        "text_en": "Always",
+        "likert": 5,
+        "next": "q4_websites",
+        "stack_storing": "survey_teen",
+        "store_variable": { "6": 5 },
+        "speaker": "player"
+      },
+      {
+        "text_de": "Oft",
+        "text_en": "Often",
+        "likert": 4,
+        "next": "q4_websites",
+        "stack_storing": "survey_teen",
+        "store_variable": { "6": 4 },
+        "speaker": "player"
+      },
+      {
+        "text_de": "Manchmal",
+        "text_en": "Sometimes",
+        "likert": 3,
+        "next": "q4_websites",
+        "stack_storing": "survey_teen",
+        "store_variable": { "6": 3 },
+        "speaker": "player"
+      },
+      {
+        "text_de": "Selten",
+        "text_en": "Hardly ever",
+        "likert": 2,
+        "next": "q4_websites",
+        "stack_storing": "survey_teen",
+        "store_variable": { "6": 2 },
+        "speaker": "player"
+      },
+      {
+        "text_de": "Nie",
+        "text_en": "Never",
+        "likert": 1,
+        "next": "q4_websites",
+        "stack_storing": "survey_teen",
+        "store_variable": { "6": 1 },
+        "speaker": "player"
+      },
+      {
+        "text_de": "Möchte ich lieber nicht sagen",
+        "text_en": "Prefer not to say",
+        "likert": 999,
+        "next": "q4_websites",
+        "stack_storing": "survey_teen",
+        "store_variable": { "6": 999 },
+        "speaker": "player"
+      }
+    ]
+  },
+  {
+    "id": "q4_websites",
+    "speaker": "editor",
+    "text_de": "Wie oft nutzt du Nachrichten-Webseiten oder Apps, um News zu bekommen?",
+    "text_en": "How often do you get news from news websites or mobile apps?",
+    "likert_type": "time",
+    "choices_likert": [
+      {
+        "text_de": "Immer",
+        "text_en": "Always",
+        "likert": 5,
+        "next": "q4_friends_family",
+        "stack_storing": "survey_teen",
+        "store_variable": { "7": 5 },
+        "speaker": "player"
+      },
+      {
+        "text_de": "Oft",
+        "text_en": "Often",
+        "likert": 4,
+        "next": "q4_friends_family",
+        "stack_storing": "survey_teen",
+        "store_variable": { "7": 4 },
+        "speaker": "player"
+      },
+      {
+        "text_de": "Manchmal",
+        "text_en": "Sometimes",
+        "likert": 3,
+        "next": "q4_friends_family",
+        "stack_storing": "survey_teen",
+        "store_variable": { "7": 3 },
+        "speaker": "player"
+      },
+      {
+        "text_de": "Selten",
+        "text_en": "Hardly ever",
+        "likert": 2,
+        "next": "q4_friends_family",
+        "stack_storing": "survey_teen",
+        "store_variable": { "7": 2 },
+        "speaker": "player"
+      },
+      {
+        "text_de": "Nie",
+        "text_en": "Never",
+        "likert": 1,
+        "next": "q4_friends_family",
+        "stack_storing": "survey_teen",
+        "store_variable": { "7": 1 },
+        "speaker": "player"
+      },
+      {
+        "text_de": "Möchte ich lieber nicht sagen",
+        "text_en": "Prefer not to say",
+        "likert": 999,
+        "next": "q4_friends_family",
+        "stack_storing": "survey_teen",
+        "store_variable": { "7": 999 },
+        "speaker": "player"
+      }
+    ]
+  },
+  {
+    "id": "q4_friends_family",
+    "speaker": "editor",
+    "text_de": "Wie oft bekommst du Nachrichten von Familie oder Freunden?",
+    "text_en": "How often do you get news from family or friends?",
+    "likert_type": "time",
+    "choices_likert": [
+      {
+        "text_de": "Immer",
+        "text_en": "Always",
+        "likert": 5,
+        "next": "q5",
+        "stack_storing": "survey_teen",
+        "store_variable": { "8": 5 },
+        "speaker": "player"
+      },
+      {
+        "text_de": "Oft",
+        "text_en": "Often",
+        "likert": 4,
+        "next": "q5",
+        "stack_storing": "survey_teen",
+        "store_variable": { "8": 4 },
+        "speaker": "player"
+      },
+      {
+        "text_de": "Manchmal",
+        "text_en": "Sometimes",
+        "likert": 3,
+        "next": "q5",
+        "stack_storing": "survey_teen",
+        "store_variable": { "8": 3 },
+        "speaker": "player"
+      },
+      {
+        "text_de": "Selten",
+        "text_en": "Hardly ever",
+        "likert": 2,
+        "next": "q5",
+        "stack_storing": "survey_teen",
+        "store_variable": { "8": 2 },
+        "speaker": "player"
+      },
+      {
+        "text_de": "Nie",
+        "text_en": "Never",
+        "likert": 1,
+        "next": "q5",
+        "stack_storing": "survey_teen",
+        "store_variable": { "8": 1 },
+        "speaker": "player"
+      },
+      {
+        "text_de": "Möchte ich lieber nicht sagen",
+        "text_en": "Prefer not to say",
+        "likert": 999,
+        "next": "q5",
+        "stack_storing": "survey_teen",
+        "store_variable": { "8": 999 },
+        "speaker": "player"
+      }
+    ]
+  },
+  {
+    "id": "q5",
+    "speaker": "editor",
+    "text_de": "Wie oft konsumierst du die gleichen Nachrichten wie deine Eltern oder Erziehungsberechtigten?",
+    "text_en": "How often do you consume the same news as your parents or guardians?",
+    "likert_type": "time",
+    "choices_likert": [
+      {
+        "text_de": "Immer",
+        "text_en": "Always",
+        "likert": 5,
+        "next": "q6",
+        "stack_storing": "survey_teen",
+        "store_variable": { "9": 5 },
+        "speaker": "player"
+      },
+      {
+        "text_de": "Oft",
+        "text_en": "Often",
+        "likert": 4,
+        "next": "q6",
+        "stack_storing": "survey_teen",
+        "store_variable": { "9": 4 },
+        "speaker": "player"
+      },
+      {
+        "text_de": "Manchmal",
+        "text_en": "Sometimes",
+        "likert": 3,
+        "next": "q6",
+        "stack_storing": "survey_teen",
+        "store_variable": { "9": 3 },
+        "speaker": "player"
+      },
+      {
+        "text_de": "Selten",
+        "text_en": "Hardly ever",
+        "likert": 2,
+        "next": "q6",
+        "stack_storing": "survey_teen",
+        "store_variable": { "9": 2 },
+        "speaker": "player"
+      },
+      {
+        "text_de": "Nie",
+        "text_en": "Never",
+        "likert": 1,
+        "next": "q6",
+        "stack_storing": "survey_teen",
+        "store_variable": { "9": 1 },
+        "speaker": "player"
+      },
+      {
+        "text_de": "Möchte ich lieber nicht sagen",
+        "text_en": "Prefer not to say",
+        "likert": 999,
+        "next": "q6",
+        "stack_storing": "survey_teen",
+        "store_variable": { "9": 999 },
+        "speaker": "player"
+      }
+    ]
+  },
+  {
+    "id": "q6",
+    "speaker": "editor",
+    "text_en": "Which social media sites do you use to get news? (select all that apply)",
+    "text_de": "Welche Social-Media-Plattformen nutzt du, um Nachrichten zu bekommen? (Mehrfachauswahl möglich)",
+    "choices_checkbox": [
+      { "text_en": "Facebook", "text_de": "Facebook", "store_variable": 1 },
+      { "text_en": "YouTube", "text_de": "YouTube", "store_variable": 2 },
+      { "text_en": "Instagram", "text_de": "Instagram", "store_variable": 3 },
+      { "text_en": "Snapchat", "text_de": "Snapchat", "store_variable": 4 },
+      { "text_en": "TikTok", "text_de": "TikTok", "store_variable": 5 },
+      { "text_en": "Twitter/X", "text_de": "Twitter/X", "store_variable": 6 },
+      { "text_en": "Reddit", "text_de": "Reddit", "store_variable": 7 },
+      {
+        "text_en": "None of these",
+        "text_de": "Keine davon",
+        "store_variable": 8
+      },
+      {
+        "text_en": "Prefer not to say",
+        "text_de": "Möchte ich lieber nicht sagen",
+        "store_variable": 999
+      }
+    ],
+    "submit": {
+      "text_en": "I've selected all my responses",
+      "text_de": "Ich habe alle meine Antworten ausgewählt",
+      "next": "q7_trust_newspapers",
+      "speaker": "player",
+      "stack_storing": "survey_teen",
+      "store_variable": "10"
+    }
+  },
+  {
+    "id": "q7_trust_newspapers",
+    "speaker": "editor",
+    "text_en": "How much do you trust news from printed newspapers?",
+    "text_de": "Wie sehr vertraust du Nachrichten aus gedruckten Zeitungen?",
+    "choices_likert": [
+      {
+        "text_de": "Sehr stark",
+        "text_en": "A lot",
+        "likert": 5,
+        "next": "q7_trust_websites",
+        "stack_storing": "survey_teen",
+        "store_variable": { "11": 5 },
+        "speaker": "player"
+      },
+      {
+        "text_de": "Ein bisschen",
+        "text_en": "Some",
+        "likert": 4,
+        "next": "q7_trust_websites",
+        "stack_storing": "survey_teen",
+        "store_variable": { "11": 4 },
+        "speaker": "player"
+      },
+      {
+        "text_de": "Ich weiß es nicht",
+        "text_en": "I don't know",
+        "likert": 3,
+        "next": "q7_trust_websites",
+        "stack_storing": "survey_teen",
+        "store_variable": { "11": 3 },
+        "speaker": "player"
+      },
+      {
+        "text_de": "Nicht so sehr",
+        "text_en": "Not too much",
+        "likert": 2,
+        "next": "q7_trust_websites",
+        "stack_storing": "survey_teen",
+        "store_variable": { "11": 2 },
+        "speaker": "player"
+      },
+      {
+        "text_de": "Überhaupt nicht",
+        "text_en": "Not at all",
+        "likert": 1,
+        "next": "q7_trust_websites",
+        "stack_storing": "survey_teen",
+        "store_variable": { "11": 1 },
+        "speaker": "player"
+      },
+      {
+        "text_de": "Möchte ich lieber nicht sagen",
+        "text_en": "Prefer not to say",
+        "likert": 999,
+        "next": "q7_trust_websites",
+        "stack_storing": "survey_teen",
+        "store_variable": { "11": 999 },
+        "speaker": "player"
+      }
+    ]
+  },
+  {
+    "id": "q7_trust_websites",
+    "speaker": "editor",
+    "text_en": "How much do you trust news from news websites or mobile apps?",
+    "text_de": "Wie sehr vertraust du Nachrichten von Nachrichten-Webseiten oder Apps?",
+    "choices_likert": [
+      {
+        "text_de": "Sehr stark",
+        "text_en": "A lot",
+        "likert": 5,
+        "next": "q7_trust_social",
+        "stack_storing": "survey_teen",
+        "store_variable": { "12": 5 },
+        "speaker": "player"
+      },
+      {
+        "text_de": "Etwas",
+        "text_en": "Some",
+        "likert": 4,
+        "next": "q7_trust_social",
+        "stack_storing": "survey_teen",
+        "store_variable": { "12": 4 },
+        "speaker": "player"
+      },
+      {
+        "text_de": "Weiß ich nicht",
+        "text_en": "I don't know",
+        "likert": 3,
+        "next": "q7_trust_social",
+        "stack_storing": "survey_teen",
+        "store_variable": { "12": 3 },
+        "speaker": "player"
+      },
+      {
+        "text_de": "Nicht so sehr",
+        "text_en": "Not too much",
+        "likert": 2,
+        "next": "q7_trust_social",
+        "stack_storing": "survey_teen",
+        "store_variable": { "12": 2 },
+        "speaker": "player"
+      },
+      {
+        "text_de": "Überhaupt nicht",
+        "text_en": "Not at all",
+        "likert": 1,
+        "next": "q7_trust_social",
+        "stack_storing": "survey_teen",
+        "store_variable": { "12": 1 },
+        "speaker": "player"
+      },
+      {
+        "text_de": "Möchte ich lieber nicht sagen",
+        "text_en": "Prefer not to say",
+        "likert": 999,
+        "next": "q7_trust_social",
+        "stack_storing": "survey_teen",
+        "store_variable": { "12": 999 },
+        "speaker": "player"
+      }
+    ]
+  },
+  {
+    "id": "q7_trust_social",
+    "speaker": "editor",
+    "text_en": "How much do you trust news from social media?",
+    "text_de": "Wie sehr vertraust du Nachrichten aus Social Media?",
+    "choices_likert": [
+      {
+        "text_de": "Sehr stark",
+        "text_en": "A lot",
+        "likert": 5,
+        "next": "q7_trust_ff",
+        "stack_storing": "survey_teen",
+        "store_variable": { "13": 5 },
+        "speaker": "player"
+      },
+      {
+        "text_de": "Etwas",
+        "text_en": "Some",
+        "likert": 4,
+        "next": "q7_trust_ff",
+        "stack_storing": "survey_teen",
+        "store_variable": { "13": 4 },
+        "speaker": "player"
+      },
+      {
+        "text_de": "Weiß ich nicht",
+        "text_en": "I don't know",
+        "likert": 3,
+        "next": "q7_trust_ff",
+        "stack_storing": "survey_teen",
+        "store_variable": { "13": 3 },
+        "speaker": "player"
+      },
+      {
+        "text_de": "Nicht so sehr",
+        "text_en": "Not too much",
+        "likert": 2,
+        "next": "q7_trust_ff",
+        "stack_storing": "survey_teen",
+        "store_variable": { "13": 2 },
+        "speaker": "player"
+      },
+      {
+        "text_de": "Überhaupt nicht",
+        "text_en": "Not at all",
+        "likert": 1,
+        "next": "q7_trust_ff",
+        "stack_storing": "survey_teen",
+        "store_variable": { "13": 1 },
+        "speaker": "player"
+      },
+      {
+        "text_de": "Möchte ich lieber nicht sagen",
+        "text_en": "Prefer not to say",
+        "likert": 999,
+        "next": "q7_trust_ff",
+        "stack_storing": "survey_teen",
+        "store_variable": { "13": 999 },
+        "speaker": "player"
+      }
+    ]
+  },
+  {
+    "id": "q7_trust_ff",
+    "speaker": "editor",
+    "text_en": "How much do you trust news from friends and family?",
+    "text_de": "Wie sehr vertraust du Nachrichten von Freund*innen oder Familie?",
+    "choices_likert": [
+      {
+        "text_de": "Sehr stark",
+        "text_en": "A lot",
+        "likert": 5,
+        "next": "intro_news_spot",
+        "stack_storing": "survey_teen",
+        "store_variable": { "14": 5 },
+        "speaker": "player"
+      },
+      {
+        "text_de": "Etwas",
+        "text_en": "Some",
+        "likert": 4,
+        "next": "intro_news_spot",
+        "stack_storing": "survey_teen",
+        "store_variable": { "14": 4 },
+        "speaker": "player"
+      },
+      {
+        "text_de": "Weiß ich nicht",
+        "text_en": "I don't know",
+        "likert": 3,
+        "next": "intro_news_spot",
+        "stack_storing": "survey_teen",
+        "store_variable": { "14": 3 },
+        "speaker": "player"
+      },
+      {
+        "text_de": "Nicht so sehr",
+        "text_en": "Not too much",
+        "likert": 2,
+        "next": "intro_news_spot",
+        "stack_storing": "survey_teen",
+        "store_variable": { "14": 2 },
+        "speaker": "player"
+      },
+      {
+        "text_de": "Überhaupt nicht",
+        "text_en": "Not at all",
+        "likert": 1,
+        "next": "intro_news_spot",
+        "stack_storing": "survey_teen",
+        "store_variable": { "14": 1 },
+        "speaker": "player"
+      },
+      {
+        "text_de": "Möchte ich lieber nicht sagen",
+        "text_en": "Prefer not to say",
+        "likert": 999,
+        "next": "intro_news_spot",
+        "stack_storing": "survey_teen",
+        "store_variable": { "14": 999 },
+        "speaker": "player"
+      }
+    ]
+  },
+  {
+    "id": "intro_news_spot",
+    "speaker": "editor",
+    "text_en": "Now, let’s talk about how you spot misleading news and react to it. This will help us understand what you notice, how you feel, and what you share",
+    "text_de": "Okay, jetzt quatschen wir mal drüber, wie du Fake-News erkennst und was du damit machst. So checken wir, was dir auffällt, wie du dich dabei fühlst und was du weiterleitest.",
+    "next": "q8_confident"
+  },
+  {
+    "id": "q8_confident",
+    "speaker": "editor",
+    "text_en": "How confident are you that you can tell misleading news stories from real ones?",
+    "text_de": "Wie sicher bist du dir, dass du Fake-News von echten News unterscheiden kannst?",
+    "choices_likert": [
+      {
+        "text_de": "Sehr sicher",
+        "text_en": "Really confident",
+        "likert": 5,
+        "next": "q9_trusworthy",
+        "stack_storing": "survey_teen",
+        "store_variable": { "15": 5 },
+        "speaker": "player"
+      },
+      {
+        "text_de": "Schon sicher",
+        "text_en": "Confident",
+        "likert": 4,
+        "next": "q9_trusworthy",
+        "stack_storing": "survey_teen",
+        "store_variable": { "15": 4 },
+        "speaker": "player"
+      },
+      {
+        "text_de": "So mittelmäßig",
+        "text_en": "Somewhat confident",
+        "likert": 3,
+        "next": "q9_trusworthy",
+        "stack_storing": "survey_teen",
+        "store_variable": { "15": 3 },
+        "speaker": "player"
+      },
+      {
+        "text_de": "Nicht so sicher",
+        "text_en": "Not very confident",
+        "likert": 2,
+        "next": "q9_trusworthy",
+        "stack_storing": "survey_teen",
+        "store_variable": { "15": 2 },
+        "speaker": "player"
+      },
+      {
+        "text_de": "Gar nicht sicher",
+        "text_en": "Not confident at all",
+        "likert": 1,
+        "next": "q9_trusworthy",
+        "stack_storing": "survey_teen",
+        "store_variable": { "15": 1 },
+        "speaker": "player"
+      },
+      {
+        "text_de": "Möchte ich lieber nicht sagen",
+        "text_en": "Prefer not to say",
+        "likert": 999,
+        "next": "q9_trusworthy",
+        "stack_storing": "survey_teen",
+        "store_variable": { "15": 999 },
+        "speaker": "player"
+      }
+    ]
+  },
+  {
+    "id": "q9_trusworthy",
+    "speaker": "editor",
+    "text_de": "Wenn du online Nachrichten siehst, wie oft versuchst du herauszufinden, ob man ihnen vertrauen kann?",
+    "text_en": "When you see news online, how often do you try to figure out if it can be trusted?",
+    "likert_type": "time",
+    "choices_likert": [
+      {
+        "text_de": "Immer",
+        "text_en": "Always",
+        "likert": 5,
+        "next": "q10_author",
+        "stack_storing": "survey_teen",
+        "store_variable": { "16": 5 },
+        "speaker": "player"
+      },
+      {
+        "text_de": "Oft",
+        "text_en": "Often",
+        "likert": 4,
+        "next": "q10_author",
+        "stack_storing": "survey_teen",
+        "store_variable": { "16": 4 },
+        "speaker": "player"
+      },
+      {
+        "text_de": "Manchmal",
+        "text_en": "Sometimes",
+        "likert": 3,
+        "next": "q10_author",
+        "stack_storing": "survey_teen",
+        "store_variable": { "16": 3 },
+        "speaker": "player"
+      },
+      {
+        "text_de": "Selten",
+        "text_en": "Hardly ever",
+        "likert": 2,
+        "next": "q10_author",
+        "stack_storing": "survey_teen",
+        "store_variable": { "16": 2 },
+        "speaker": "player"
+      },
+      {
+        "text_de": "Nie",
+        "text_en": "Never",
+        "likert": 1,
+        "next": "q10_author",
+        "stack_storing": "survey_teen",
+        "store_variable": { "16": 1 },
+        "speaker": "player"
+      },
+      {
+        "text_de": "Möchte ich nicht sagen",
+        "text_en": "Prefer not to say",
+        "likert": 999,
+        "next": "q10_author",
+        "stack_storing": "survey_teen",
+        "store_variable": { "16": 999 },
+        "speaker": "player"
+      }
+    ]
+  },
+  {
+    "id": "q10_author",
+    "speaker": "editor",
+    "text_de": "Wenn du in sozialen Medien auf einen Nachrichtenlink klickst, wie oft achtest du darauf, wer die Nachricht erstellt hat?",
+    "text_en": "When you click on a news link in social media, how often do you pay attention to who made the story?",
+    "likert_type": "time",
+    "choices_likert": [
+      {
+        "text_de": "Immer",
+        "text_en": "Always",
+        "likert": 5,
+        "next": "q11_emotions",
+        "stack_storing": "survey_teen",
+        "store_variable": { "17": 5 },
+        "speaker": "player"
+      },
+      {
+        "text_de": "Oft",
+        "text_en": "Often",
+        "likert": 4,
+        "next": "q11_emotions",
+        "stack_storing": "survey_teen",
+        "store_variable": { "17": 4 },
+        "speaker": "player"
+      },
+      {
+        "text_de": "Manchmal",
+        "text_en": "Sometimes",
+        "likert": 3,
+        "next": "q11_emotions",
+        "stack_storing": "survey_teen",
+        "store_variable": { "17": 3 },
+        "speaker": "player"
+      },
+      {
+        "text_de": "Selten",
+        "text_en": "Hardly ever",
+        "likert": 2,
+        "next": "q11_emotions",
+        "stack_storing": "survey_teen",
+        "store_variable": { "17": 2 },
+        "speaker": "player"
+      },
+      {
+        "text_de": "Nie",
+        "text_en": "Never",
+        "likert": 1,
+        "next": "q11_emotions",
+        "stack_storing": "survey_teen",
+        "store_variable": { "17": 1 },
+        "speaker": "player"
+      },
+      {
+        "text_de": "Möchte ich nicht sagen",
+        "text_en": "Prefer not to say",
+        "likert": 999,
+        "next": "q11_emotions",
+        "stack_storing": "survey_teen",
+        "store_variable": { "17": 999 },
+        "speaker": "player"
+      }
+    ]
+  },
+  {
+    "id": "q11_emotions",
+    "speaker": "editor",
+    "text_en": "When you watch, read, or hear news, you often feel… (select all that apply)",
+    "text_de": "Wenn du Nachrichten ansiehst, liest oder hörst, fühlst du dich oft … (wähle alle passenden Antworten)",
+    "choices_checkbox": [
+      {
+        "text_en": "Angry",
+        "text_de": "Wütend",
+        "store_variable": 1
+      },
+      {
+        "text_en": "Sad or upset",
+        "text_de": "Traurig oder aufgewühlt",
+        "store_variable": 2
+      },
+      {
+        "text_en": "Afraid",
+        "text_de": "Ängstlich",
+        "store_variable": 3
+      },
+      {
+        "text_en": "Indifferent",
+        "text_de": "Gleichgültig",
+        "store_variable": 4
+      },
+      {
+        "text_en": "Happy or hopeful",
+        "text_de": "Glücklich oder hoffnungsvoll",
+        "store_variable": 5
+      },
+      {
+        "text_en": "Motivated to act or respond",
+        "text_de": "Motiviert zu handeln oder zu reagieren",
+        "store_variable": 6
+      },
+      {
+        "text_en": "Smart or knowledgeable",
+        "text_de": "Informiert oder wissend",
+        "store_variable": 7
+      },
+      {
+        "text_en": "Prefer not to say",
+        "text_de": "Möchte ich nicht sagen",
+        "store_variable": 999
+      }
+    ],
+    "submit": {
+      "text_en": "I've selected all my responses",
+      "text_de": "Ich habe alle meine Antworten ausgewählt",
+      "next": "q_share_untrue",
+      "speaker": "player",
+      "stack_storing": "survey_teen",
+      "store_variable": "18"
+    }
+  },
+  {
+    "id": "q_share_untrue",
+    "speaker": "editor",
+    "text_en": "In the past 6 months, have you shared a news story that turned out to be untrue?",
+    "text_de": "Hast du in den letzten 6 Monaten eine Nachricht geteilt, die sich später als falsch herausgestellt hat?",
+    "choices_matrix": [
+      {
+        "text_en": "Yes",
+        "text_de": "Ja",
+        "next": "q_school",
+        "store_variable": { "19": 1 },
+        "speaker": "player",
+        "stack_storing": "survey_teen"
+      },
+      {
+        "text_en": "No",
+        "text_de": "Nein",
+        "next": "q_school",
+        "store_variable": { "19": 2 },
+        "speaker": "player",
+        "stack_storing": "survey_teen"
+      },
+      {
+        "text_en": "I don't remember",
+        "text_de": "Ich erinnere mich nicht",
+        "next": "q_school",
+        "store_variable": { "19": 3 },
+        "speaker": "player",
+        "stack_storing": "survey_teen"
+      },
+      {
+        "text_en": "Prefer not to say",
+        "text_de": "Möchte ich nicht sagen",
+        "next": "q_school",
+        "store_variable": { "19": 999 },
+        "speaker": "player",
+        "stack_storing": "survey_teen"
+      }
+    ]
+  },
+  {
+    "id": "q_school",
+    "speaker": "editor",
+    "text_en": "And finally, at school, have you had lessons that help you spot whether you can trust in news?",
+    "text_de": "Und zum Schluss: Hattest du in der Schule Unterricht, der dir hilft einzuschätzen, ob man Nachrichten vertrauen kann?",
+    "choices_matrix": [
+      {
+        "text_en": "Yes",
+        "text_de": "Ja",
+        "next": "end",
+        "store_variable": { "20": 1 },
+        "speaker": "player",
+        "stack_storing": "survey_teen",
+        "triggerApi": "survey_teen"
+      },
+      {
+        "text_en": "No",
+        "text_de": "Nein",
+        "next": "end",
+        "store_variable": { "20": 2 },
+        "speaker": "player",
+        "stack_storing": "survey_teen",
+        "triggerApi": "survey_teen"
+      },
+      {
+        "text_en": "I don't remember",
+        "text_de": "Ich erinnere mich nicht",
+        "next": "end",
+        "store_variable": { "20": 3 },
+        "speaker": "player",
+        "stack_storing": "survey_teen",
+        "triggerApi": "survey_teen"
+      },
+      {
+        "text_en": "Prefer not to say",
+        "text_de": "Möchte ich nicht sagen",
+        "next": "end",
+        "store_variable": { "20": 999 },
+        "speaker": "player",
+        "stack_storing": "survey_teen",
+        "triggerApi": "survey_teen"
+      }
+    ]
+  },
+  {
+    "id": "end",
+    "speaker": "editor",
+    "text_en": "This is it! Thank you!",
+    "text_de": "Das war’s! Vielen Dank!",
+    "choices_next_chapter": [
+      {
+        "text_en": "Show me how well I've done!",
+        "text_de": "Zeig mir, wie gut ich abgeschnitten habe!",
+        "action": true,
+        "next": "None",
+        "speaker": "player"
+      }
+    ]
+  }
+]

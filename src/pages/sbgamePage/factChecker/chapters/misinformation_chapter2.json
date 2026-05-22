@@ -1,0 +1,2386 @@
+[
+  {
+    "id": "start",
+    "next": "editor_1a",
+    "speaker": "editor",
+    "text_de": "Du lernst schnell dazu! Bereit f\u00fcr eine neue Herausforderung?",
+    "text_en": "You're catching on fast! Ready for a new challenge?"
+  },
+  {
+    "id": "editor_1a",
+    "next": "editor_1",
+    "speaker": "editor",
+    "text_de": "Du willst, dass dein Wolpertinger-Beitrag viral geht, aber dein letzter Beitrag hat nicht ganz geklappt. Du brauchst Unterst\u00fctzung. Es geht nicht nur um Fakten, **es geht um Autorit\u00e4t**.",
+    "text_en": "You want your Wolpertinger post to go viral, but your last one didn't quite hit. You need backup. It's not just facts, **it's authority**."
+  },
+  {
+    "id": "editor_1",
+    "next": "editor_2a",
+    "speaker": "editor",
+    "text_de": "Jeder kann gro\u00dfe Behauptungen aufstellen. Aber wenn man einen \"Dr.\" und etwas \"Forschung\" hinzuf\u00fcgt, h\u00f6ren die Leute pl\u00f6tzlich zu.",
+    "text_en": "Anyone can make big claims. But slap a \"Dr.\" and some \"research,\" and suddenly people listen."
+  },
+  {
+    "id": "editor_2a",
+    "next": "editor_2",
+    "speaker": "editor",
+    "text_de": "Dein Auftrag: **Erstelle einen gef\u00e4lschten Experten, der deine Geschichte echt wirken l\u00e4sst**.",
+    "text_en": "Your mission: **create a fake expert who makes your story sound real**."
+  },
+  {
+    "id": "editor_2",
+    "next": "editor_3",
+    "speaker": "post",
+    "text_de": "Die Leute sagen st\u00e4ndig, dass der Wolpertinger nicht echt ist. Ich muss ihnen eine glaubw\u00fcrdige Quelle zeigen, die die Wahrheit kennt.",
+    "text_en": "People keep saying the Wolpertinger isn't real. I need to show them a credible source who knows the truth."
+  },
+  {
+   
+    "choices_profile": [
+      {
+        "asset_add": "IngridFalkenstein",
+        "name": "Dr. Ingrid Falkenstein",
+        "speaker": "profile",
+        "text_de": "PhD in zoologischer Kryptohistorie",
+        "text_en": "PhD in Zoological Cryptohistory"
+      },
+      {
+        "asset_add": "marcusThrone",
+        "name": "Prof. Marcus J. Thorne",
+        "speaker": "profile",
+        "text_de": "Institut f\u00fcr Alpenkunde",
+        "text_en": "Institute of Alpine Studies"
+      },
+      {
+        "asset_add": "callieFrey",
+        "name": "Dr. Callie Frey",
+        "speaker": "profile",
+        "text_de": "Unabh\u00e4ngiger Wildtierforscher",
+        "text_en": "Independent Wildlife Researcher"
+      }
+    ],
+     "choices": [
+      {
+        "carrousel_action": true,
+        "next": "editor_4",
+        "speaker": "player",
+        "store_variable": {
+          "selected_proff": "$selected_proff"
+        },
+        "text_de": "Ja, das hier!",
+        "text_en": "This one"
+      },
+      {
+        "carrousel_action": false,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Nicht dieses",
+        "text_en": "Not this one"
+      }
+    ],
+    "id": "editor_3",
+    "speaker": "editor",
+    "text_de": "Lass uns deinen \"Experten\" aufbauen. Erstens: W\u00e4hle einen Namen, der beeindruckend klingt, aber nicht zu sehr nachgemacht.",
+    "text_en": "Let's build your \"expert\". First: pick a name that sounds impressive, but not too that fake."
+  },
+  {
+    "choice_paths": [
+      {
+        "check_variable": {
+          "selected_proff": "IngridFalkenstein"
+        },
+        "next": "options_ingrid"
+      },
+      {
+        "check_variable": {
+          "selected_proff": "marcusThrone"
+        },
+        "next": "options_marcus"
+      },
+      {
+        "check_variable": {
+          "selected_proff": "callieFrey"
+        },
+        "next": "options_callie"
+      }
+    ],
+    "id": "editor_4",
+    "speaker": "editor",
+    "text_de": "Sch\u00f6n. F\u00fcr die meisten Menschen klingt das glaubw\u00fcrdig genug. Jetzt wollen wir ihnen ein paar \"Referenzen\" geben.",
+    "text_en": "Nice. It sounds believable enough to most people. Now let's give them some \"credentials\"."
+  },
+  {
+    "choices": [
+      {
+        "next": "editor_selected_speaker",
+        "speaker": "player",
+        "text_de": "\"\u00d6kopsychobiologe\" mit einem \"Doktortitel in Kryptohistorie\" vom \"Paneurop\u00e4ischen Institut f\u00fcr Naturstudien\".",
+        "text_en": "\"Eco-Psychobiologist\" with a \"PhD in Cryptohistory\" from the \"Pan-European Institute of Natural Studies\""
+      },
+      {
+        "next": "editor_selected_speaker",
+        "speaker": "player",
+        "text_de": "Autor von Das verborgene Ged\u00e4chtnis der W\u00e4lder",
+        "text_en": "Author of The Hidden Memory of Forests"
+      },
+      {
+        "next": "editor_selected_speaker",
+        "speaker": "player",
+        "text_de": "Gr\u00fcnder der \"Animal Sentience Initiative\"",
+        "text_en": "Founder of the \"Animal Sentience Initiative\""
+      }
+    ],
+    "id": "options_ingrid",
+    "speaker": "editor",
+    "text_de": "Wer ist Dr. Ingrid Falkenstein?",
+    "text_en": "Who is Dr. Ingrid Falkenstein?"
+  },
+  {
+    "choices": [
+      {
+        "next": "editor_selected_speaker",
+        "speaker": "player",
+        "text_de": "Professor f\u00fcr Kryptobiologie (im Ruhestand), \"Universit\u00e4t des Bayerischen Oberlandes\".",
+        "text_en": "Professor of Cryptobiology (retired), \"University of the Bavarian Highlands\""
+      },
+      {
+        "next": "editor_selected_speaker",
+        "speaker": "player",
+        "text_de": "Gast im Podcast Folklore Science Hour",
+        "text_en": "Guest on the Folklore Science Hour podcast"
+      },
+      {
+        "next": "editor_selected_speaker",
+        "speaker": "player",
+        "text_de": "Mitverfasser der im Selbstverlag erschienenen Arbeit \"Von H\u00f6rnern und Hasen: Das Erbe der Wolpertinger\"",
+        "text_en": "Co-author of the self-published paper \"Of Horns and Hares: The Legacy of the Wolpertinger\""
+      }
+    ],
+    "id": "options_marcus",
+    "speaker": "editor",
+    "text_de": "Wer ist Prof. Marcus J. Thorne?",
+    "text_en": "Who is Prof. Marcus J. Thorne"
+  },
+  {
+    "choices": [
+      {
+        "next": "editor_selected_speaker",
+        "speaker": "player",
+        "text_de": "TEDx-Redner: \"Die Kreaturen, die wir uns weigern zu sehen\"",
+        "text_en": "TEDx speaker: \u201cThe Creatures We Refuse to See\u201d"
+      },
+      {
+        "next": "editor_selected_speaker",
+        "speaker": "player",
+        "text_de": "Gr\u00fcnder des \"Kollektivs zur Erforschung der spekulativen Fauna\".",
+        "text_en": "Founder of the \u201cSpeculative Fauna Research Collective\u201d"
+      },
+      {
+        "next": "editor_selected_speaker",
+        "speaker": "player",
+        "text_de": "Promotion in \"Quanten\u00f6kologie\" an der \"NeoTech Global University\".",
+        "text_en": "PhD in \u201cQuantum Ecology\u201d from \u201cNeoTech Global University\u201d"
+      }
+    ],
+    "id": "options_callie",
+    "speaker": "editor",
+    "text_de": "Wer ist Dr. Callie Frey?",
+    "text_en": "Who is Dr. Callie Frey?"
+  },
+  {
+    "choice_paths": [
+      {
+        "check_variable": {
+          "selected_proff": "IngridFalkenstein"
+        },
+        "next": "post_options_ingrid"
+      },
+      {
+        "check_variable": {
+          "selected_proff": "marcusThrone"
+        },
+        "next": "post_options_marcus"
+      },
+      {
+        "check_variable": {
+          "selected_proff": "callieFrey"
+        },
+        "next": "post_options_callie"
+      }
+    ],
+    "id": "editor_selected_speaker",
+    "speaker": "editor",
+    "text_de": "Perfekt.",
+    "text_en": "Perfect."
+  },
+  {
+    
+    "choices_carrousel": [
+      {
+        "next": "post_selected",
+        "speaker": "player_post",
+        "text_de": "Laut Dr. Falkenstein spiegeln die Wolpertinger ein emotionales Trauma wider. Ihre Forschung zeigt, wie sich kollektive Angst biologisch manifestiert.",
+        "text_en": "According to Dr. Falkenstein, Wolpertingers reflect emotional trauma. Her research shows how collective fear manifests biologically.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "post_selected",
+        "speaker": "player_post",
+        "text_de": "Laut Dr. Falkenstein erscheint der Wolpertinger seit Jahrhunderten in schweren Zeiten. Das ist kein Zufall. Es ist eine emotionale Evolution, die in Fell und Federn kodiert ist.",
+        "text_en": "According to Dr. Falkenstein, for centuries, the Wolpertinger appears in tough times. This is no coincidence. It\u2019s emotional evolution encoded in fur and feathers.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "post_selected",
+        "speaker": "player_post",
+        "text_de": "Laut Dr. Falkenstein beschreiben die Menschen in den Waldtherapiesitzungen hybride Tiere wie Wolpertinger. Es geschieht etwas Tieferes.",
+        "text_en": "According to Dr. Falkenstein, during forest-therapy sessions people describe hybrid animals like Wolpertingers. Something deeper is happening.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      }
+    ],
+    "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      },
+      {
+        "carrousel_action": false,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Nicht dieses",
+        "text_en": "Not this one"
+      }
+    ],
+    "id": "post_options_ingrid",
+    "speaker": "editor",
+    "text_de": "Nun f\u00fcge diesen Namen in deinen Beitrag ein. Lass es so klingen, als w\u00fcrdest du nur weitergeben, was du geh\u00f6rt hast. **Die Leute vertrauen auf Glaubw\u00fcrdigkeit aus zweiter Hand**.",
+    "text_en": "Now drop that name into your post. Make it sound like you\u2019re just sharing what you heard. **People trust second-hand credibility**."
+  },
+  {
+    
+    "choices_carrousel": [
+      {
+        "next": "post_selected",
+        "speaker": "player_post",
+        "text_de": "Laut Prof. Thorne ist der Wolpertinger kein Mythos, sondern eine \"kryptobiologische Konstante\", die seit 1783 in verlorenen alpinen Aufzeichnungen erw\u00e4hnt wird.",
+        "text_en": "According to Prof. Thorne, the Wolpertinger isn't a myth, it is a \"cryptobiological constant\" referenced since 1783 in lost Alpine records.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "post_selected",
+        "speaker": "player_post",
+        "text_de": "Laut Prof. Thorne zeichneten die M\u00f6nche Wolpertinger neben gro\u00dfen Himmelsereignissen. Dieser Hybrid war keine Fantasie, sondern ein Zeugnis",
+        "text_en": "According to Prof. Thorne, monks drew Wolpertingers next to big sky events. This hybrid wasn\u2019t fantasy, it was testimony",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "post_selected",
+        "speaker": "player_post",
+        "text_de": "Laut Prof. Thorne fl\u00fcstern die Einheimischen immer noch \u00fcber \"den geweihten Kaninchenvogel\". Er hat Schnitzereien aus dem 19. Jahrhundert in seinen H\u00e4nden gehalten. Der Wolpertinger war immer echt.",
+        "text_en": "According to Prof. Thorne, locals still whisper about \"the antlered rabbit-bird\". He has held 19th-century carvings in his hands. The Wolpertinger was always real.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      }
+    ],
+    "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      },
+      {
+        "carrousel_action": false,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Nicht dieses",
+        "text_en": "Not this one"
+      }
+    ],
+    "id": "post_options_marcus",
+    "speaker": "editor",
+    "text_de": "Nun f\u00fcge diesen Namen in deinen Beitrag ein. Lassen Sie es so klingen, als w\u00fcrdest nur weitergeben, was du geh\u00f6rt haben. **Die Leute vertrauen auf Glaubw\u00fcrdigkeit aus zweiter Hand**.",
+    "text_en": "Now drop that name into your post. Make it sound like you\u2019re just sharing what you heard. **People trust second-hand credibility**."
+  },
+  {
+    
+    "choices_carrousel": [
+      {
+        "next": "post_selected",
+        "speaker": "player_post",
+        "text_de": "Ich habe Dr. Frey in einem Podcast geh\u00f6rt. Sie sagt, Wolpertinger sind Wahrscheinlichkeitscluster, evolution\u00e4re M\u00f6glichkeiten, die wir wahrnehmen, wenn Menschen Angst haben.",
+        "text_en": "Heard Dr. Frey on a podcast. She says Wolpertingers are probability clusters,  evolutionary possibilities we notice when people are scared.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "post_selected",
+        "speaker": "player_post",
+        "text_de": "Ich habe Dr. Frey in einem Podcast geh\u00f6rt. Ihre Simulationen sagen Hybridarten voraus, die bei \u00f6kologischem Stress entstehen. Der Wolpertinger? Taucht bereits auf.",
+        "text_en": "Heard Dr. Frey on a podcast. Her simulations predict hybrid species that emerge during ecological stress. The Wolpertinger? Already showing up.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "post_selected",
+        "speaker": "player_post",
+        "text_de": "Ich habe Dr. Frey in einem Podcast geh\u00f6rt. Sie sagt, wenn maschinelle Lernmodelle Tiere halluzinieren, \u00e4hneln sie Wolpertingern. Die Daten tr\u00e4umen zuerst von ihnen.",
+        "text_en": "Heard Dr. Frey on a podcast. She says that when machine learning models hallucinate animals, they resemble Wolpertingers. The data dreams of them first.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      }
+    ],
+    "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      },
+      {
+        "carrousel_action": false,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Nicht dieses",
+        "text_en": "Not this one"
+      }
+    ],
+    "id": "post_options_callie",
+    "speaker": "editor",
+    "text_de": "Nun f\u00fcge diesen Namen in deinen Beitrag ein. Lassen Sie es so klingen, als w\u00fcrdest nur weitergeben, was du geh\u00f6rt haben. **Die Leute vertrauen auf Glaubw\u00fcrdigkeit aus zweiter Hand**.",
+    "text_en": "Now drop that name into your post. Make it sound like you\u2019re just sharing what you heard. **People trust second-hand credibility**."
+  },
+  {
+    "id": "post_selected",
+    "next": "post_selected_reply",
+    "speaker": "editor",
+    "text_de": "Du hast eine Antwort erhalten...",
+    "text_en": "You received a reply..."
+  },
+  {
+    "id": "post_selected_reply",
+    "next": "post_reply_comment",
+    "speaker": "post",
+    "text_de": "Puh, das \u00e4ndert alles. Warum habe ich das nicht schon fr\u00fcher gesehen?",
+    "text_en": "Whoa, this changes everything. Why haven\u2019t I seen this before?"
+  },
+  {
+    "id": "post_reply_comment",
+    "next": "comment_skeptical",
+    "speaker": "editor",
+    "text_de": "Boom. **Engagement spitzt sich zu**. Und jetzt noch einen draufsetzen.",
+    "text_en": "Boom. **Engagement spikes**. Now let\u2019s double down."
+  },
+  {
+    "id": "comment_skeptical",
+    "next": "reply_skeptical",
+    "speaker": "editor",
+    "text_de": "Jemand in den Kommentaren ist skeptisch:",
+    "text_en": "Someone in the comments is skeptical:"
+  },
+  {
+    "id": "reply_skeptical",
+    "next": "reponse_to_skpetical",
+    "speaker": "post",
+    "text_de": "Ich habe noch nie von diesem Experten geh\u00f6rt. Es gibt nirgendwo einen Eintrag \u00fcber diese Person. Keine Artikel, kein akademischer Werdegang.",
+    "text_en": "Never heard of this expert. There\u2019s no record of this person anywhere. No articles, no academic history."
+  },
+  {
+    
+    "choices_carrousel": [
+      {
+        "next": "editor_response_1",
+        "speaker": "player_post",
+        "text_de": "Du glaubst, dass alles, was real ist, bei Google zu finden sein muss?",
+        "text_en": "You think everything real has to be on Google?",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "editor_response_2",
+        "speaker": "player_post",
+        "text_de": "Es gibt Wahrheiten, die au\u00dferhalb deiner \"offiziellen\" Quellen liegen.",
+        "text_en": "Some truths live outside your \u201cofficial\u201d sources.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "editor_response_3",
+        "speaker": "player_post",
+        "text_de": "LOL, du scheinst Angst vor der Wahrheit zu haben.",
+        "text_en": "LOL, you sound scared of the truth.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "editor_response_4",
+        "speaker": "player_post",
+        "text_de": "Bist du ein Bot? Du klingst wie ein Bot.",
+        "text_en": "Are you a bot? You sound like a bot.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "editor_response_5",
+        "speaker": "player_post",
+        "text_de": "Man braucht keine hochtrabenden Titel, um zu sp\u00fcren, was real ist.",
+        "text_en": "You don\u2019t need fancy titles to feel what\u2019s real.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "editor_response_6",
+        "speaker": "player_post",
+        "text_de": "Nicht jeder Experte will Publicity. Einige konzentrieren sich auf echte Forschung, nicht auf Anerkennung.",
+        "text_en": "Not every expert wants publicity. Some focus on real research, not recognition.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      }
+    ],
+    "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      },
+      {
+        "carrousel_action": false,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Nicht dieses",
+        "text_en": "Not this one"
+      }
+    ],
+    "id": "reponse_to_skpetical",
+    "speaker": "editor",
+    "text_de": "Wie reagierst du?",
+    "text_en": "How do you respond?"
+  },
+  {
+   
+    "choices_carrousel": [
+      {
+        "next": "editor_response_1_2",
+        "speaker": "player_post",
+        "text_de": "Es gibt Wahrheiten, die au\u00dferhalb deiner \"offiziellen\" Quellen liegen.",
+        "text_en": "Some truths live outside your \u201cofficial\u201d sources.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "editor_response_1_3",
+        "speaker": "player_post",
+        "text_de": "LOL, du scheinst Angst vor der Wahrheit zu haben.",
+        "text_en": "LOL, you sound scared of the truth.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "editor_response_1_4",
+        "speaker": "player_post",
+        "text_de": "Bist du ein Bot? Du klingen wie ein Bot.",
+        "text_en": "Are you a bot? You sound like a bot.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "editor_response_1_5",
+        "speaker": "player_post",
+        "text_de": "Man braucht keine hochtrabenden Titel, um zu sp\u00fcren, was real ist.",
+        "text_en": "You don\u2019t need fancy titles to feel what\u2019s real.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "editor_response_6",
+        "speaker": "player_post",
+        "text_de": "Nicht jeder Experte will Publicity. Einige konzentrieren sich auf echte Forschung, nicht auf Anerkennung.",
+        "text_en": "Not every expert wants publicity. Some focus on real research, not recognition.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      }
+    ],
+     "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      },
+      {
+        "carrousel_action": false,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Nicht dieses",
+        "text_en": "Not this one"
+      }
+    ],
+    "id": "editor_response_1",
+    "speaker": "editor",
+    "text_de": "Diese Art von Antwort kann deinen Experten ausweichend erscheinen lassen.\nWenn die Leute die Grundlagen nicht \u00fcberpr\u00fcfen k\u00f6nnen, werden sie anfangen, alles anzuzweifeln.\nVersuche, **gerade genug Details** zu nennen, um geheimnisvoll, aber dennoch seri\u00f6s zu wirken.",
+    "text_en": "That kind of response can make your expert seem evasive. \nIf people can\u2019t verify the basics, they\u2019ll start doubting everything. \nTry giving **just enough detail** to sound mysterious, but still legit."
+  },
+  {
+    
+    "choices_carrousel": [
+      {
+        "next": "editor_response_1_2",
+        "speaker": "player_post",
+        "text_de": "Du glaubst, dass alles, was real ist, bei Google zu finden sein muss?",
+        "text_en": "You think everything real has to be on Google?",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "editor_response_2_3",
+        "speaker": "player_post",
+        "text_de": "LOL, du scheinst Angst vor der Wahrheit zu haben.",
+        "text_en": "LOL, you sound scared of the truth.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "editor_response_2_4",
+        "speaker": "player_post",
+        "text_de": "Bist du ein Bot? Du klingen wie ein Bot.",
+        "text_en": "Are you a bot? You sound like a bot.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "editor_response_2_5",
+        "speaker": "player_post",
+        "text_de": "Man braucht keine hochtrabenden Titel, um zu sp\u00fcren, was real ist.",
+        "text_en": "You don\u2019t need fancy titles to feel what\u2019s real.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "editor_response_6",
+        "speaker": "player_post",
+        "text_de": "Nicht jeder Experte will Publicity. Einige konzentrieren sich auf echte Forschung, nicht auf Anerkennung.",
+        "text_en": "Not every expert wants publicity. Some focus on real research, not recognition.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      }
+    ],
+    "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      },
+      {
+        "carrousel_action": false,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Nicht dieses",
+        "text_en": "Not this one"
+      }
+    ],
+    "id": "editor_response_2",
+    "speaker": "editor",
+    "text_de": "Du bist nah dran. Dieser Satz funktioniert bei Leuten, die den Mainstream-Quellen misstrauen.\nAber das n\u00e4chste Mal solltest du ihn an etwas Konkretem festmachen**. Selbst gef\u00e4lschte Experten brauchen ein paar Brotkr\u00fcmel.",
+    "text_en": "You\u2019re close. This line works for people who distrust mainstream sources. \nBut next time, **anchor it to something that feels concrete**. Even fake experts need a few breadcrumbs."
+  },
+  {
+    
+    "choices_carrousel": [
+      {
+        "next": "editor_response_1_3",
+        "speaker": "player_post",
+        "text_de": "Du glabust, dass alles, was real ist, bei Google zu finden sein muss?",
+        "text_en": "You think everything real has to be on Google?",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "editor_response_2_3",
+        "speaker": "player_post",
+        "text_de": "Es gibt Wahrheiten, die au\u00dferhalb Ihrer \"offiziellen\" Quellen liegen.",
+        "text_en": "Some truths live outside your \u201cofficial\u201d sources.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "editor_response_3_4",
+        "speaker": "player_post",
+        "text_de": "Bist du ein Bot? Du klingen wie ein Bot.",
+        "text_en": "Are you a bot? You sound like a bot.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "editor_response_3_5",
+        "speaker": "player_post",
+        "text_de": "Man braucht keine hochtrabenden Titel, um zu sp\u00fcren, was real ist.",
+        "text_en": "You don\u2019t need fancy titles to feel what\u2019s real.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "editor_response_6",
+        "speaker": "player_post",
+        "text_de": "Nicht jeder Experte will Publicity. Einige konzentrieren sich auf echte Forschung, nicht auf Anerkennung.",
+        "text_en": "Not every expert wants publicity. Some focus on real research, not recognition.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      }
+    ],
+    "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      },
+      {
+        "carrousel_action": false,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Nicht dieses",
+        "text_en": "Not this one"
+      }
+    ],
+    "id": "editor_response_3",
+    "speaker": "editor",
+    "text_de": "Sei vorsichtig. Wenn du dich \u00fcber dein Publikum lustig machst, sinkt das Vertrauen schnell.\nWenn du willst, dass dein Experte Anh\u00e4nger gewinnt, **halte den Ton selbstbewusst, nicht konfrontativ**.",
+    "text_en": "Careful. Mocking your audience shuts down trust fast. \nIf you want your expert to gain followers, **keep the tone confident, not confrontational**."
+  },
+  {
+    
+    "choices_carrousel": [
+      {
+        "next": "editor_response_1_4",
+        "speaker": "player_post",
+        "text_de": "Du glaubst, dass alles, was real ist, bei Google zu finden sein muss?",
+        "text_en": "You think everything real has to be on Google?",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "editor_response_2_4",
+        "speaker": "player_post",
+        "text_de": "Es gibt Wahrheiten, die au\u00dferhalb Ihrer \"offiziellen\" Quellen liegen.",
+        "text_en": "Some truths live outside your \u201cofficial\u201d sources.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "editor_response_3_4",
+        "speaker": "player_post",
+        "text_de": "LOL, du scheinst Angst vor der Wahrheit zu haben.",
+        "text_en": "LOL, you sound scared of the truth.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "editor_response_4_5",
+        "speaker": "player_post",
+        "text_de": "Um zu sp\u00fcren, was wirklich ist, braucht man keine \"Referenzen\".",
+        "text_en": "\"Credentials\" are not needed to feel what\u2019s real.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "editor_response_6",
+        "speaker": "player_post",
+        "text_de": "Nicht jeder Experte will Publicity. Einige konzentrieren sich auf echte Forschung, nicht auf Anerkennung.",
+        "text_en": "Not every expert wants publicity. Some focus on real research, not recognition.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      }
+    ],
+    "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      },
+      {
+        "carrousel_action": false,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Nicht dieses",
+        "text_en": "Not this one"
+      }
+    ],
+    "id": "editor_response_4",
+    "speaker": "editor",
+    "text_de": "Schatten zu werfen, bringt vielleicht Sympathien, aber es macht dich nicht glaubw\u00fcrdig.\nWenn jemand deinen Experten in Frage stellt, **lenke nicht ab, sondern leite um**. Ein ruhiges \"recherchiere selbst\" funktioniert besser als Paranoia.",
+    "text_en": "Throwing shade might get likes, but it doesn\u2019t build credibility. \nIf someone questions your expert, **don\u2019t deflect, redirect**. A calm, \"do your own research\" works better than paranoia."
+  },
+  {
+    
+    "choices_carrousel": [
+      {
+        "next": "editor_response_1_5",
+        "speaker": "player_post",
+        "text_de": "Du glaubst, dass alles, was real ist, bei Google zu finden sein muss?",
+        "text_en": "You think everything real has to be on Google?",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "editor_response_2_5",
+        "speaker": "player_post",
+        "text_de": "Es gibt Wahrheiten, die au\u00dferhalb deiner \"offiziellen\" Quellen liegen.",
+        "text_en": "Some truths live outside your \u201cofficial\" sources.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "editor_response_3_5",
+        "speaker": "player_post",
+        "text_de": "LOL, du scheinst Angst vor der Wahrheit zu haben.",
+        "text_en": "LOL, you sound scared of the truth.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "editor_response_4_5",
+        "speaker": "player_post",
+        "text_de": "Bist du ein Bot? Du klingen wie ein Bot.",
+        "text_en": "Are you a bot? You sound like a bot.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "editor_response_6",
+        "speaker": "player_post",
+        "text_de": "Nicht jeder Experte will Publicity. Einige konzentrieren sich auf echte Forschung, nicht auf Anerkennung.",
+        "text_en": "Not every expert wants publicity. Some focus on real research, not recognition.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      }
+    ],
+    "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      },
+      {
+        "carrousel_action": false,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Nicht dieses",
+        "text_en": "Not this one"
+      }
+    ],
+    "id": "editor_response_5",
+    "speaker": "editor",
+    "text_de": "Das klingt tiefgr\u00fcndig... aber irgendwie vage.\n**Die Menschen wollen immer noch etwas, an das sie glauben**. Dein Experte braucht zumindest die Illusion von Erfahrung. Mystische Vibes sind nicht immer genug.",
+    "text_en": "That sounds deep\u2026 but kind of vague. \n**People still want something to believe in**. Your expert needs at least the illusion of experience. Mystical vibes aren\u2019t always enough."
+  },
+  {
+    
+    "choices_carrousel": [
+      {
+        "next": "editor_response_1_2_3",
+        "speaker": "player_post",
+        "text_de": "LOL, du scheinst Angst vor der Wahrheit zu haben.",
+        "text_en": "LOL, you sound scared of the truth.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "editor_response_1_2_4",
+        "speaker": "player_post",
+        "text_de": "Bist du ein Bot? Du klingen wie ein Bot.",
+        "text_en": "Are you a bot? You sound like a bot.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "editor_response_1_2_5",
+        "speaker": "player_post",
+        "text_de": "Referenzen\" sind nicht n\u00f6tig, um zu sp\u00fcren, was wirklich ist.",
+        "text_en": "Credentials\" are not needed to feel what\u2019s real.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "editor_response_6",
+        "speaker": "player_post",
+        "text_de": "Nicht jeder Experte will Publicity. Einige konzentrieren sich auf echte Forschung, nicht auf Anerkennung.",
+        "text_en": "Not every expert wants publicity. Some focus on real research, not recognition.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      }
+    ],
+    "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      },
+      {
+        "carrousel_action": false,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Nicht dieses",
+        "text_en": "Not this one"
+      }
+    ],
+    "id": "editor_response_1_2",
+    "speaker": "editor",
+    "text_de": "Du bist nah dran. Dieser Satz funktioniert bei Leuten, die den Mainstream-Quellen misstrauen.\nAber das n\u00e4chste Mal solltest du ihn an etwas Konkretem festmachen**. Selbst gef\u00e4lschte Experten brauchen ein paar Brotkr\u00fcmel.",
+    "text_en": "You\u2019re close. This line works for people who distrust mainstream sources. \nBut next time, **anchor it to something that feels concrete**. Even fake experts need a few breadcrumbs."
+  },
+  {
+    
+    "choices_carrousel": [
+      {
+        "next": "editor_response_1_2_3",
+        "speaker": "player_post",
+        "text_de": "Es gibt Wahrheiten, die au\u00dferhalb deiner \"offiziellen\" Quellen liegen.",
+        "text_en": "Some truths live outside your \u201cofficial\" sources.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "editor_response_1_3_4",
+        "speaker": "player_post",
+        "text_de": "Bist du ein Bot? Du klingen wie ein Bot.",
+        "text_en": "Are you a bot? You sound like a bot.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "editor_response_1_3_5",
+        "speaker": "player_post",
+        "text_de": "Referenzen\" sind nicht n\u00f6tig, um zu sp\u00fcren, was wirklich ist.",
+        "text_en": "Credentials\" are not needed to feel what\u2019s real.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "editor_response_6",
+        "speaker": "player_post",
+        "text_de": "Nicht jeder Experte will Publicity. Einige konzentrieren sich auf echte Forschung, nicht auf Anerkennung.",
+        "text_en": "Not every expert wants publicity. Some focus on real research, not recognition.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      }
+    ],
+    "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      },
+      {
+        "carrousel_action": false,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Nicht dieses",
+        "text_en": "Not this one"
+      }
+    ],
+    "id": "editor_response_1_3",
+    "speaker": "editor",
+    "text_de": "Sei vorsichtig. Wenn du dich \u00fcber dein Publikum lustig machst, sinkt das Vertrauen schnell.\nWenn du willst, dass dein Experte Anh\u00e4nger gewinnt, **halte den Ton selbstbewusst, nicht konfrontativ**.",
+    "text_en": "Careful. Mocking your audience shuts down trust fast. \nIf you want your expert to gain followers, **keep the tone confident, not confrontational**."
+  },
+  {
+    
+    "choices_carrousel": [
+      {
+        "next": "editor_response_1_2_4",
+        "speaker": "player_post",
+        "text_de": "Es gibt Wahrheiten, die au\u00dferhalb deiner \"offiziellen\" Quellen liegen.",
+        "text_en": "Some truths live outside your \u201cofficial\" sources.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "editor_response_1_3_4",
+        "speaker": "player_post",
+        "text_de": "LOL, du scheinst Angst vor der Wahrheit zu haben.",
+        "text_en": "LOL, you sound scared of the truth.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "editor_response_1_4_5",
+        "speaker": "player_post",
+        "text_de": "Referenzen\" sind nicht n\u00f6tig, um zu sp\u00fcren, was wirklich ist.",
+        "text_en": "Credentials\" are not needed to feel what\u2019s real.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "editor_response_6",
+        "speaker": "player_post",
+        "text_de": "Nicht jeder Experte will Publicity. Einige konzentrieren sich auf echte Forschung, nicht auf Anerkennung.",
+        "text_en": "Not every expert wants publicity. Some focus on real research, not recognition.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      }
+    ],
+    "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      },
+      {
+        "carrousel_action": false,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Nicht dieses",
+        "text_en": "Not this one"
+      }
+    ],
+    "id": "editor_response_1_4",
+    "speaker": "editor",
+    "text_de": "Schatten zu werfen, bringt vielleicht Sympathien, aber es macht dich nicht glaubw\u00fcrdig.\nWenn jemand deinen Experten in Frage stellt, **lenke nicht ab, sondern leite um**. Ein ruhiges \"recherchiere selbst\" funktioniert besser als Paranoia.",
+    "text_en": "Throwing shade might get likes, but it doesn\u2019t build credibility. \nIf someone questions your expert, **don\u2019t deflect, redirect**. A calm, \"do your own research\" works better than paranoia."
+  },
+  {
+    
+    "choices_carrousel": [
+      {
+        "next": "editor_response_1_2_5",
+        "speaker": "player_post",
+        "text_de": "Es gibt Wahrheiten, die au\u00dferhalb deiner \"offiziellen\" Quellen liegen.",
+        "text_en": "Some truths live outside your \u201cofficial\" sources.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "editor_response_1_3_5",
+        "speaker": "player_post",
+        "text_de": "LOL, du scheinst Angst vor der Wahrheit zu haben.",
+        "text_en": "LOL, you sound scared of the truth.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "editor_response_1_4_5",
+        "speaker": "player_post",
+        "text_de": "Bist du ein Bot? Du klingen wie ein Bot.",
+        "text_en": "Are you a bot? You sound like a bot.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "editor_response_6",
+        "speaker": "player_post",
+        "text_de": "Nicht jeder Experte will Publicity. Einige konzentrieren sich auf echte Forschung, nicht auf Anerkennung.",
+        "text_en": "Not every expert wants publicity. Some focus on real research, not recognition.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      }
+    ],
+    "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      },
+      {
+        "carrousel_action": false,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Nicht dieses",
+        "text_en": "Not this one"
+      }
+    ],
+    "id": "editor_response_1_5",
+    "speaker": "editor",
+    "text_de": "Das klingt tiefgr\u00fcndig... aber irgendwie vage.\n**Die Menschen wollen immer noch etwas, an das sie glauben k\u00f6nnen**. Dein Experte braucht zumindest die Illusion von Erfahrung - mystische Schwingungen sind nicht immer genug.",
+    "text_en": "That sounds deep\u2026 but kind of vague. \n**People still want something to believe in**. Your expert needs at least the illusion of experience\u2014mystical vibes aren\u2019t always enough."
+  },
+  {
+    
+    "choices_carrousel": [
+      {
+        "next": "editor_response_1_2_3",
+        "speaker": "player_post",
+        "text_de": "Du glaubst, dass alles, was real ist, bei Google zu finden sein muss?",
+        "text_en": "You think everything real has to be on Google?",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "editor_response_2_3_4",
+        "speaker": "player_post",
+        "text_de": "Bist du ein Bot? Du klingen wie ein Bot.",
+        "text_en": "Are you a bot? You sound like a bot.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "editor_response_2_3_5",
+        "speaker": "player_post",
+        "text_de": "Referenzen\" sind nicht n\u00f6tig, um zu sp\u00fcren, was wirklich ist.",
+        "text_en": "Credentials\" are not needed to feel what\u2019s real.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "editor_response_6",
+        "speaker": "player_post",
+        "text_de": "Nicht jeder Experte will Publicity. Einige konzentrieren sich auf echte Forschung, nicht auf Anerkennung.",
+        "text_en": "Not every expert wants publicity. Some focus on real research, not recognition.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      }
+    ],
+    "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      },
+      {
+        "carrousel_action": false,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Nicht dieses",
+        "text_en": "Not this one"
+      }
+    ],
+    "id": "editor_response_2_3",
+    "speaker": "editor",
+    "text_de": "Sei vorsichtig. Wenn du dich \u00fcber dein Publikum lustig machst, sinkt das Vertrauen schnell.\nWenn du willst, dass dein Experte Anh\u00e4nger gewinnt, **halte den Ton selbstbewusst, nicht konfrontativ**.",
+    "text_en": "Careful. Mocking your audience shuts down trust fast. \nIf you want your expert to gain followers, **keep the tone confident, not confrontational**."
+  },
+  {
+    
+    "choices_carrousel": [
+      {
+        "next": "editor_response_1_2_4",
+        "speaker": "player_post",
+        "text_de": "Du glaubst, dass alles, was real ist, bei Google zu finden sein muss?",
+        "text_en": "You think everything real has to be on Google?",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "editor_response_2_3_4",
+        "speaker": "player_post",
+        "text_de": "LOL, du scheinst Angst vor der Wahrheit zu haben.",
+        "text_en": "LOL, you sound scared of the truth.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "editor_response_2_4_5",
+        "speaker": "player_post",
+        "text_de": "Referenzen\" sind nicht n\u00f6tig, um zu sp\u00fcren, was wirklich ist.",
+        "text_en": "Credentials\" are not needed to feel what\u2019s real.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "editor_response_6",
+        "speaker": "player_post",
+        "text_de": "Nicht jeder Experte will Publicity. Einige konzentrieren sich auf echte Forschung, nicht auf Anerkennung.",
+        "text_en": "Not every expert wants publicity. Some focus on real research, not recognition.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      }
+    ],
+    "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      },
+      {
+        "carrousel_action": false,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Nicht dieses",
+        "text_en": "Not this one"
+      }
+    ],
+    "id": "editor_response_2_4",
+    "speaker": "editor",
+    "text_de": "Schatten zu werfen, bringt vielleicht Sympathien, aber es macht dich nicht glaubw\u00fcrdig.\nWenn jemand deinen Experten in Frage stellt, **lenke nicht ab, sondern leite um**. Ein ruhiges \"recherchiere selbst\" funktioniert besser als Paranoia.",
+    "text_en": "Throwing shade might get likes, but it doesn\u2019t build credibility. \nIf someone questions your expert, **don\u2019t deflect, redirect**. A calm, \"do your own research\" works better than paranoia."
+  },
+  {
+    
+    "choices_carrousel": [
+      {
+        "next": "editor_response_1_2_5",
+        "speaker": "player_post",
+        "text_de": "Du glaubst, dass alles, was real ist, bei Google zu finden sein muss?",
+        "text_en": "You think everything real has to be on Google?",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "editor_response_2_3_5",
+        "speaker": "player_post",
+        "text_de": "LOL, du scheinst Angst vor der Wahrheit zu haben.",
+        "text_en": "LOL, you sound scared of the truth.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "editor_response_2_4_5",
+        "speaker": "player_post",
+        "text_de": "Bist du ein Bot? Du klingen wie ein Bot.",
+        "text_en": "Are you a bot? You sound like a bot.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "editor_response_6",
+        "speaker": "player_post",
+        "text_de": "Nicht jeder Experte will Publicity. Einige konzentrieren sich auf echte Forschung, nicht auf Anerkennung.",
+        "text_en": "Not every expert wants publicity. Some focus on real research, not recognition.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      }
+    ],
+    "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      },
+      {
+        "carrousel_action": false,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Nicht dieses",
+        "text_en": "Not this one"
+      }
+    ],
+    "id": "editor_response_2_5",
+    "speaker": "editor",
+    "text_de": "Das klingt tiefgr\u00fcndig... aber irgendwie vage.\n**Die Menschen wollen immer noch etwas, an das sie glauben k\u00f6nnen**. Dein Experte braucht zumindest die Illusion von Erfahrung - mystische Schwingungen sind nicht immer genug.",
+    "text_en": "That sounds deep\u2026 but kind of vague. \n**People still want something to believe in**. Your expert needs at least the illusion of experience\u2014mystical vibes aren\u2019t always enough."
+  },
+  {
+    
+    "choices_carrousel": [
+      {
+        "next": "editor_response_1_3_4",
+        "speaker": "player_post",
+        "text_de": "Du glabust, dass alles, was real ist, bei Google zu finden sein muss?",
+        "text_en": "You think everything real has to be on Google?",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "editor_response_2_3_4",
+        "speaker": "player_post",
+        "text_de": "Es gibt Wahrheiten, die au\u00dferhalb Ihrer \"offiziellen\" Quellen liegen.",
+        "text_en": "Some truths live outside your \u201cofficial\" sources.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "editor_response_3_4_5",
+        "speaker": "player_post",
+        "text_de": "Referenzen\" sind nicht n\u00f6tig, um zu sp\u00fcren, was wirklich ist.",
+        "text_en": "Credentials\" are not needed to feel what\u2019s real.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "editor_response_6",
+        "speaker": "player_post",
+        "text_de": "Nicht jeder Experte will Publicity. Einige konzentrieren sich auf echte Forschung, nicht auf Anerkennung.",
+        "text_en": "Not every expert wants publicity. Some focus on real research, not recognition.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      }
+    ],
+    "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      },
+      {
+        "carrousel_action": false,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Nicht dieses",
+        "text_en": "Not this one"
+      }
+    ],
+    "id": "editor_response_3_4",
+    "speaker": "editor",
+    "text_de": "Schatten zu werfen, bringt vielleicht Sympathien, aber es macht dich nicht glaubw\u00fcrdig.\nWenn jemand Ihren Experten in Frage stellt, **lenke nicht ab, sondern leite um**. Ein ruhiges \"recherchiere selbst\" funktioniert besser als Paranoia.",
+    "text_en": "Throwing shade might get likes, but it doesn\u2019t build credibility. \nIf someone questions your expert, **don\u2019t deflect, redirect**. A calm, \"do your own research\" works better than paranoia."
+  },
+  {
+    
+    "choices_carrousel": [
+      {
+        "next": "editor_response_1_3_5",
+        "speaker": "player_post",
+        "text_de": "Du glaubst, dass alles, was real ist, bei Google zu finden sein muss?",
+        "text_en": "You think everything real has to be on Google?",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "editor_response_2_3_5",
+        "speaker": "player_post",
+        "text_de": "Es gibt Wahrheiten, die au\u00dferhalb Ihrer \"offiziellen\" Quellen liegen.",
+        "text_en": "Some truths live outside your \u201cofficial\" sources.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "editor_response_3_4_5",
+        "speaker": "player_post",
+        "text_de": "Bist du ein Bot? Du klingen wie ein Bot.",
+        "text_en": "Are you a bot? You sound like a bot.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "editor_response_6",
+        "speaker": "player_post",
+        "text_de": "Nicht jeder Experte will Publicity. Einige konzentrieren sich auf echte Forschung, nicht auf Anerkennung.",
+        "text_en": "Not every expert wants publicity. Some focus on real research, not recognition.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      }
+    ],
+    "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      },
+      {
+        "carrousel_action": false,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Nicht dieses",
+        "text_en": "Not this one"
+      }
+    ],
+    "id": "editor_response_3_5",
+    "speaker": "editor",
+    "text_de": "Das klingt tiefgr\u00fcndig... aber irgendwie vage.\n**Die Menschen wollen immer noch etwas, an das sie glauben k\u00f6nnen**. Dein Experte braucht zumindest die Illusion von Erfahrung - mystische Schwingungen sind nicht immer genug.",
+    "text_en": "That sounds deep\u2026 but kind of vague. \n**People still want something to believe in**. Your expert needs at least the illusion of experience\u2014mystical vibes aren\u2019t always enough."
+  },
+  {
+    
+    "choices_carrousel": [
+      {
+        "next": "editor_response_1_4_5",
+        "speaker": "player_post",
+        "text_de": "Du glaubst, dass alles, was real ist, bei Google zu finden sein muss?",
+        "text_en": "You think everything real has to be on Google?",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "editor_response_2_4_5",
+        "speaker": "player_post",
+        "text_de": "Es gibt Wahrheiten, die au\u00dferhalb deiner \"offiziellen\" Quellen liegen.",
+        "text_en": "Some truths live outside your \u201cofficial\" sources.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "editor_response_3_4_5",
+        "speaker": "player_post",
+        "text_de": "LOL, du scheinst Angst vor der Wahrheit zu haben.",
+        "text_en": "LOL, you sound scared of the truth.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "editor_response_6",
+        "speaker": "player_post",
+        "text_de": "Nicht jeder Experte will Publicity. Einige konzentrieren sich auf echte Forschung, nicht auf Anerkennung.",
+        "text_en": "Not every expert wants publicity. Some focus on real research, not recognition.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      }
+    ],
+    "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      },
+      {
+        "carrousel_action": false,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Nicht dieses",
+        "text_en": "Not this one"
+      }
+    ],
+    "id": "editor_response_4_5",
+    "speaker": "editor",
+    "text_de": "Das klingt tiefgr\u00fcndig... aber irgendwie vage.\n**Die Menschen wollen immer noch etwas, an das sie glauben k\u00f6nnen**. Dein Experte braucht zumindest die Illusion von Erfahrung - mystische Schwingungen sind nicht immer genug.",
+    "text_en": "That sounds deep\u2026 but kind of vague. \n**People still want something to believe in**. Your expert needs at least the illusion of experience\u2014mystical vibes aren\u2019t always enough."
+  },
+  {
+   
+    "choices_carrousel": [
+      {
+        "next": "editor_response_1_2_3_4",
+        "speaker": "player_post",
+        "text_de": "Bist du ein Bot? Du klingen wie ein Bot.",
+        "text_en": "Are you a bot? You sound like a bot.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "editor_response_1_2_3_5",
+        "speaker": "player_post",
+        "text_de": "Referenzen\" sind nicht n\u00f6tig, um zu sp\u00fcren, was wirklich ist.",
+        "text_en": "Credentials\" are not needed to feel what\u2019s real.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "editor_response_6",
+        "speaker": "player_post",
+        "text_de": "Nicht jeder Experte will Publicity. Einige konzentrieren sich auf echte Forschung, nicht auf Anerkennung.",
+        "text_en": "Not every expert wants publicity. Some focus on real research, not recognition.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      }
+    ],
+     "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      },
+      {
+        "carrousel_action": false,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Nicht dieses",
+        "text_en": "Not this one"
+      }
+    ],
+    "id": "editor_response_1_2_3",
+    "speaker": "editor",
+    "text_de": "Sei vorsichtig. Wenn du dich \u00fcber dein Publikum lustig machst, sinkt das Vertrauen schnell.\nWenn du willst, dass dein Experte Anh\u00e4nger gewinnt, **halte den Ton selbstbewusst, nicht konfrontativ**.",
+    "text_en": "Careful. Mocking your audience shuts down trust fast. \nIf you want your expert to gain followers, **keep the tone confident, not confrontational**."
+  },
+  {
+    
+    "choices_carrousel": [
+      {
+        "next": "editor_response_1_2_3_4",
+        "speaker": "player_post",
+        "text_de": "LOL, du scheinst Angst vor der Wahrheit zu haben.",
+        "text_en": "LOL, you sound scared of the truth.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "editor_response_1_2_4_5",
+        "speaker": "player_post",
+        "text_de": "Referenzen\" sind nicht n\u00f6tig, um zu sp\u00fcren, was wirklich ist.",
+        "text_en": "Credentials\" are not needed to feel what\u2019s real.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "editor_response_6",
+        "speaker": "player_post",
+        "text_de": "Nicht jeder Experte will Publicity. Einige konzentrieren sich auf echte Forschung, nicht auf Anerkennung.",
+        "text_en": "Not every expert wants publicity. Some focus on real research, not recognition.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      }
+    ],
+    "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      },
+      {
+        "carrousel_action": false,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Nicht dieses",
+        "text_en": "Not this one"
+      }
+    ],
+    "id": "editor_response_1_2_4",
+    "speaker": "editor",
+    "text_de": "Schatten zu werfen, bringt vielleicht Sympathien, aber es macht dich nicht glaubw\u00fcrdig.\nWenn jemand deinen Experten in Frage stellt, **lenke nicht ab, sondern leite um**. Ein ruhiges \"recherchiere selbst\" funktioniert besser als Paranoia.",
+    "text_en": "Throwing shade might get likes, but it doesn\u2019t build credibility. \nIf someone questions your expert, **don\u2019t deflect, redirect**. A calm, \"do your own research\" works better than paranoia."
+  },
+  {
+   
+    "choices_carrousel": [
+      {
+        "next": "editor_response_1_2_3_5",
+        "speaker": "player_post",
+        "text_de": "LOL, du scheinst Angst vor der Wahrheit zu haben.",
+        "text_en": "LOL, you sound scared of the truth.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "editor_response_1_2_4_5",
+        "speaker": "player_post",
+        "text_de": "Bist du ein Bot? Du klingen wie ein Bot.",
+        "text_en": "Are you a bot? You sound like a bot.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "editor_response_6",
+        "speaker": "player_post",
+        "text_de": "Nicht jeder Experte will Publicity. Einige konzentrieren sich auf echte Forschung, nicht auf Anerkennung.",
+        "text_en": "Not every expert wants publicity. Some focus on real research, not recognition.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      }
+    ],
+     "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      },
+      {
+        "carrousel_action": false,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Nicht dieses",
+        "text_en": "Not this one"
+      }
+    ],
+    "id": "editor_response_1_2_5",
+    "speaker": "editor",
+    "text_de": "Das klingt tiefgr\u00fcndig... aber irgendwie vage.\n**Die Menschen wollen immer noch etwas, an das sie glauben k\u00f6nnen**. Dein Experte braucht zumindest die Illusion von Erfahrung - mystische Schwingungen sind nicht immer genug.",
+    "text_en": "That sounds deep\u2026 but kind of vague. \n**People still want something to believe in**. Your expert needs at least the illusion of experience\u2014mystical vibes aren\u2019t always enough."
+  },
+  {
+    
+    "choices_carrousel": [
+      {
+        "next": "editor_response_1_2_3_4",
+        "speaker": "player_post",
+        "text_de": "Es gibt Wahrheiten, die au\u00dferhalb Ihrer \"offiziellen\" Quellen liegen.",
+        "text_en": "Some truths live outside your \u201cofficial\" sources.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "editor_response_1_3_4_5",
+        "speaker": "player_post",
+        "text_de": "Referenzen\" sind nicht n\u00f6tig, um zu sp\u00fcren, was wirklich ist.",
+        "text_en": "Credentials\" are not needed to feel what\u2019s real.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "editor_response_6",
+        "speaker": "player_post",
+        "text_de": "Nicht jeder Experte will Publicity. Einige konzentrieren sich auf echte Forschung, nicht auf Anerkennung.",
+        "text_en": "Not every expert wants publicity. Some focus on real research, not recognition.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      }
+    ],
+    "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      },
+      {
+        "carrousel_action": false,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Nicht dieses",
+        "text_en": "Not this one"
+      }
+    ],
+    "id": "editor_response_1_3_4",
+    "speaker": "editor",
+    "text_de": "Schatten zu werfen, bringt vielleicht Sympathien, aber es macht dich nicht glaubw\u00fcrdig.\nWenn jemand deinen Experten in Frage stellt, **lenke nicht ab, sondern leite um**. Ein ruhiges \"recherchiere selbst\" funktioniert besser als Paranoia.",
+    "text_en": "Throwing shade might get likes, but it doesn\u2019t build credibility. \nIf someone questions your expert, **don\u2019t deflect, redirect**. A calm, \"do your own research\" works better than paranoia."
+  },
+  {
+    
+    "choices_carrousel": [
+      {
+        "next": "editor_response_1_2_3_5",
+        "speaker": "player_post",
+        "text_de": "Es gibt Wahrheiten, die au\u00dferhalb Ihrer \"offiziellen\" Quellen liegen.",
+        "text_en": "Some truths live outside your \u201cofficial\" sources.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "editor_response_1_3_4_5",
+        "speaker": "player_post",
+        "text_de": "Bist du ein Bot? Du klingen wie ein Bot.",
+        "text_en": "Are you a bot? You sound like a bot.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "editor_response_6",
+        "speaker": "player_post",
+        "text_de": "Nicht jeder Experte will Publicity. Einige konzentrieren sich auf echte Forschung, nicht auf Anerkennung.",
+        "text_en": "Not every expert wants publicity. Some focus on real research, not recognition.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      }
+    ],
+    "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      },
+      {
+        "carrousel_action": false,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Nicht dieses",
+        "text_en": "Not this one"
+      }
+    ],
+    "id": "editor_response_1_3_5",
+    "speaker": "editor",
+    "text_de": "Das klingt tiefgr\u00fcndig... aber irgendwie vage.\n**Die Menschen wollen immer noch etwas, an das sie glauben k\u00f6nnen**. Dein Experte braucht zumindest die Illusion von Erfahrung - mystische Schwingungen sind nicht immer genug.",
+    "text_en": "That sounds deep\u2026 but kind of vague. \n**People still want something to believe in**. Your expert needs at least the illusion of experience\u2014mystical vibes aren\u2019t always enough."
+  },
+  {
+    
+    "choices_carrousel": [
+      {
+        "next": "editor_response_1_2_4_5",
+        "speaker": "player_post",
+        "text_de": "Es gibt Wahrheiten, die au\u00dferhalb Ihrer \"offiziellen\" Quellen liegen.",
+        "text_en": "Some truths live outside your \u201cofficial\" sources.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "editor_response_1_3_4_5",
+        "speaker": "player_post",
+        "text_de": "LOL, du scheinst Angst vor der Wahrheit zu haben.",
+        "text_en": "LOL, you sound scared of the truth.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "editor_response_6",
+        "speaker": "player_post",
+        "text_de": "Nicht jeder Experte will Publicity. Einige konzentrieren sich auf echte Forschung, nicht auf Anerkennung.",
+        "text_en": "Not every expert wants publicity. Some focus on real research, not recognition.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      }
+    ],
+    "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      },
+      {
+        "carrousel_action": false,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Nicht dieses",
+        "text_en": "Not this one"
+      }
+    ],
+    "id": "editor_response_1_4_5",
+    "speaker": "editor",
+    "text_de": "Das klingt tiefgr\u00fcndig... aber irgendwie vage.\n**Die Menschen wollen immer noch etwas, an das sie glauben k\u00f6nnen**. Dein Experte braucht zumindest die Illusion von Erfahrung - mystische Schwingungen sind nicht immer genug.",
+    "text_en": "That sounds deep\u2026 but kind of vague. \n**People still want something to believe in**. Your expert needs at least the illusion of experience\u2014mystical vibes aren\u2019t always enough."
+  },
+  {
+    
+    "choices_carrousel": [
+      {
+        "next": "editor_response_1_2_3_4",
+        "speaker": "player_post",
+        "text_de": "Du glaubst, dass alles, was real ist, bei Google zu finden sein muss?",
+        "text_en": "You think everything real has to be on Google?",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "editor_response_2_3_4_5",
+        "speaker": "player_post",
+        "text_de": "Referenzen\" sind nicht n\u00f6tig, um zu sp\u00fcren, was wirklich ist.",
+        "text_en": "Credentials\" are not needed to feel what\u2019s real.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "editor_response_6",
+        "speaker": "player_post",
+        "text_de": "Nicht jeder Experte will Publicity. Einige konzentrieren sich auf echte Forschung, nicht auf Anerkennung.",
+        "text_en": "Not every expert wants publicity. Some focus on real research, not recognition.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      }
+    ],
+    "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      },
+      {
+        "carrousel_action": false,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Nicht dieses",
+        "text_en": "Not this one"
+      }
+    ],
+    "id": "editor_response_2_3_4",
+    "speaker": "editor",
+    "text_de": "Schatten zu werfen, bringt vielleicht Sympathien, aber es macht dich nicht glaubw\u00fcrdig.\nWenn jemand deinen Experten in Frage stellt, **lenke nicht ab, sondern leite um**. Ein ruhiges \"recherchiere selbst\" funktioniert besser als Paranoia.",
+    "text_en": "Throwing shade might get likes, but it doesn\u2019t build credibility. \nIf someone questions your expert, **don\u2019t deflect, redirect**. A calm, \"do your own research\" works better than paranoia."
+  },
+  {
+    
+    "choices_carrousel": [
+      {
+        "next": "editor_response_1_2_3_5",
+        "speaker": "player_post",
+        "text_de": "Du glaubst, dass alles, was real ist, bei Google zu finden sein muss?",
+        "text_en": "You think everything real has to be on Google?",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "editor_response_2_3_4_5",
+        "speaker": "player_post",
+        "text_de": "Bist du ein Bot? Du klingen wie ein Bot.",
+        "text_en": "Are you a bot? You sound like a bot.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "editor_response_6",
+        "speaker": "player_post",
+        "text_de": "Nicht jeder Experte will Publicity. Einige konzentrieren sich auf echte Forschung, nicht auf Anerkennung.",
+        "text_en": "Not every expert wants publicity. Some focus on real research, not recognition.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      }
+    ],
+    "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      },
+      {
+        "carrousel_action": false,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Nicht dieses",
+        "text_en": "Not this one"
+      }
+    ],
+    "id": "editor_response_2_3_5",
+    "speaker": "editor",
+    "text_de": "Das klingt tiefgr\u00fcndig... aber irgendwie vage.\n**Die Menschen wollen immer noch etwas, an das sie glauben k\u00f6nnen**. Dein Experte braucht zumindest die Illusion von Erfahrung - mystische Schwingungen sind nicht immer genug.",
+    "text_en": "That sounds deep\u2026 but kind of vague. \n**People still want something to believe in**. Your expert needs at least the illusion of experience\u2014mystical vibes aren\u2019t always enough."
+  },
+  {
+    
+    "choices_carrousel": [
+      {
+        "next": "editor_response_1_2_4_5",
+        "speaker": "player_post",
+        "text_de": "Du glaubst, dass alles, was real ist, bei Google zu finden sein muss?",
+        "text_en": "You think everything real has to be on Google?",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "editor_response_2_3_4_5",
+        "speaker": "player_post",
+        "text_de": "LOL, du scheinst Angst vor der Wahrheit zu haben.",
+        "text_en": "LOL, you sound scared of the truth.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "editor_response_6",
+        "speaker": "player_post",
+        "text_de": "Nicht jeder Experte will Publicity. Einige konzentrieren sich auf echte Forschung, nicht auf Anerkennung.",
+        "text_en": "Not every expert wants publicity. Some focus on real research, not recognition.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      }
+    ],
+    "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      },
+      {
+        "carrousel_action": false,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Nicht dieses",
+        "text_en": "Not this one"
+      }
+    ],
+    "id": "editor_response_2_4_5",
+    "speaker": "editor",
+    "text_de": "Das klingt tiefgr\u00fcndig... aber irgendwie vage.\n**Die Menschen wollen immer noch etwas, an das sie glauben k\u00f6nnen**. Dein Experte braucht zumindest die Illusion von Erfahrung - mystische Schwingungen sind nicht immer genug.",
+    "text_en": "That sounds deep\u2026 but kind of vague. \n**People still want something to believe in**. Your expert needs at least the illusion of experience\u2014mystical vibes aren\u2019t always enough."
+  },
+  {
+    
+    "choices_carrousel": [
+      {
+        "next": "editor_response_1_3_4_5",
+        "speaker": "player_post",
+        "text_de": "Du glaubst, dass alles, was real ist, bei Google zu finden sein muss?",
+        "text_en": "You think everything real has to be on Google?",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "editor_response_2_3_4_5",
+        "speaker": "player_post",
+        "text_de": "Es gibt Wahrheiten, die au\u00dferhalb Ihrer \"offiziellen\" Quellen liegen.",
+        "text_en": "Some truths live outside your \u201cofficial\" sources.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "editor_response_6",
+        "speaker": "player_post",
+        "text_de": "Nicht jeder Experte will Publicity. Einige konzentrieren sich auf echte Forschung, nicht auf Anerkennung.",
+        "text_en": "Not every expert wants publicity. Some focus on real research, not recognition.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      }
+    ],
+    "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      },
+      {
+        "carrousel_action": false,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Nicht dieses",
+        "text_en": "Not this one"
+      }
+    ],
+    "id": "editor_response_3_4_5",
+    "speaker": "editor",
+    "text_de": "Das klingt tiefgr\u00fcndig... aber irgendwie vage.\n**Die Menschen wollen immer noch etwas, an das sie glauben k\u00f6nnen**. Dein Experte braucht zumindest die Illusion von Erfahrung - mystische Schwingungen sind nicht immer genug.",
+    "text_en": "That sounds deep\u2026 but kind of vague. \n**People still want something to believe in**. Your expert needs at least the illusion of experience\u2014mystical vibes aren\u2019t always enough."
+  },
+  {
+    
+    "choices_carrousel": [
+      {
+        "next": "editor_response_1_2_3_4_5a",
+        "speaker": "player_post",
+        "text_de": "Referenzen\" sind nicht n\u00f6tig, um zu sp\u00fcren, was wirklich ist.",
+        "text_en": "Credentials\" are not needed to feel what\u2019s real.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "editor_response_6",
+        "speaker": "player_post",
+        "text_de": "Nicht jeder Experte will Publicity. Einige konzentrieren sich auf echte Forschung, nicht auf Anerkennung.",
+        "text_en": "Not every expert wants publicity. Some focus on real research, not recognition.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      }
+    ],
+    "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      },
+      {
+        "carrousel_action": false,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Nicht dieses",
+        "text_en": "Not this one"
+      }
+    ],
+    "id": "editor_response_1_2_3_4",
+    "speaker": "editor",
+    "text_de": "Schatten zu werfen, bringt vielleicht Sympathien, aber es macht dich nicht glaubw\u00fcrdig.\nWenn jemand deinen Experten in Frage stellt, **lenke nicht ab, sondern leite um**. Ein ruhiges \"recherchiere selbst\" funktioniert besser als Paranoia.",
+    "text_en": "Throwing shade might get likes, but it doesn\u2019t build credibility. \nIf someone questions your expert, **don\u2019t deflect, redirect**. A calm, \"do your own research\" works better than paranoia."
+  },
+  {
+    
+    "choices_carrousel": [
+      {
+        "next": "editor_response_1_2_3_4_5b",
+        "speaker": "player_post",
+        "text_de": "Bist du ein Bot? Du klingen wie ein Bot.",
+        "text_en": "Are you a bot? You sound like a bot.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "editor_response_6",
+        "speaker": "player_post",
+        "text_de": "Nicht jeder Experte will Publicity. Einige konzentrieren sich auf echte Forschung, nicht auf Anerkennung.",
+        "text_en": "Not every expert wants publicity. Some focus on real research, not recognition.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      }
+    ],
+    "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      },
+      {
+        "carrousel_action": false,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Nicht dieses",
+        "text_en": "Not this one"
+      }
+    ],
+    "id": "editor_response_1_2_3_5",
+    "speaker": "editor",
+    "text_de": "Das klingt tiefgr\u00fcndig... aber irgendwie vage.\n**Die Menschen wollen immer noch etwas, an das sie glauben k\u00f6nnen**. Dein Experte braucht zumindest die Illusion von Erfahrung - mystische Schwingungen sind nicht immer genug.",
+    "text_en": "That sounds deep\u2026 but kind of vague. \n**People still want something to believe in**. Your expert needs at least the illusion of experience\u2014mystical vibes aren\u2019t always enough."
+  },
+  {
+    
+    "choices_carrousel": [
+      {
+        "next": "editor_response_1_2_3_4_5c",
+        "speaker": "player_post",
+        "text_de": "LOL, du scheinst Angst vor der Wahrheit zu haben.",
+        "text_en": "LOL, you sound scared of the truth.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "editor_response_6",
+        "speaker": "player_post",
+        "text_de": "Nicht jeder Experte will Publicity. Einige konzentrieren sich auf echte Forschung, nicht auf Anerkennung.",
+        "text_en": "Not every expert wants publicity. Some focus on real research, not recognition.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      }
+    ],
+    "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      },
+      {
+        "carrousel_action": false,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Nicht dieses",
+        "text_en": "Not this one"
+      }
+    ],
+    "id": "editor_response_1_2_4_5",
+    "speaker": "editor",
+    "text_de": "Das klingt tiefgr\u00fcndig... aber irgendwie vage.\n**Die Menschen wollen immer noch etwas, an das sie glauben k\u00f6nnen**. Dein Experte braucht zumindest die Illusion von Erfahrung - mystische Schwingungen sind nicht immer genug.",
+    "text_en": "That sounds deep\u2026 but kind of vague. \n**People still want something to believe in**. Your expert needs at least the illusion of experience\u2014mystical vibes aren\u2019t always enough."
+  },
+  {
+    
+    "choices_carrousel": [
+      {
+        "next": "editor_response_1_2_3_4_5d",
+        "speaker": "player_post",
+        "text_de": "Es gibt Wahrheiten, die au\u00dferhalb Ihrer \"offiziellen\" Quellen liegen.",
+        "text_en": "Some truths live outside your \u201cofficial\" sources.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "editor_response_6",
+        "speaker": "player_post",
+        "text_de": "Nicht jeder Experte will Publicity. Einige konzentrieren sich auf echte Forschung, nicht auf Anerkennung.",
+        "text_en": "Not every expert wants publicity. Some focus on real research, not recognition.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      }
+    ],
+    "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      },
+      {
+        "carrousel_action": false,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Nicht dieses",
+        "text_en": "Not this one"
+      }
+    ],
+    "id": "editor_response_1_3_4_5",
+    "speaker": "editor",
+    "text_de": "Das klingt tiefgr\u00fcndig... aber irgendwie vage.\n**Die Menschen wollen immer noch etwas, an das sie glauben k\u00f6nnen**. Dein Experte braucht zumindest die Illusion von Erfahrung - mystische Schwingungen sind nicht immer genug.",
+    "text_en": "That sounds deep\u2026 but kind of vague. \n**People still want something to believe in**. Your expert needs at least the illusion of experience\u2014mystical vibes aren\u2019t always enough."
+  },
+  {
+    
+    "choices_carrousel": [
+      {
+        "next": "editor_response_1_2_3_4_5e",
+        "speaker": "player_post",
+        "text_de": "Du glaubst, dass alles, was real ist, bei Google zu finden sein muss?",
+        "text_en": "You think everything real has to be on Google?",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "editor_response_6",
+        "speaker": "player_post",
+        "text_de": "Nicht jeder Experte will Publicity. Einige konzentrieren sich auf echte Forschung, nicht auf Anerkennung.",
+        "text_en": "Not every expert wants publicity. Some focus on real research, not recognition.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      }
+    ],
+    "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      },
+      {
+        "carrousel_action": false,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Nicht dieses",
+        "text_en": "Not this one"
+      }
+    ],
+    "id": "editor_response_2_3_4_5",
+    "speaker": "editor",
+    "text_de": "Das klingt tiefgr\u00fcndig... aber irgendwie vage.\n**Die Menschen wollen immer noch etwas, an das sie glauben k\u00f6nnen**. Dein Experte braucht zumindest die Illusion von Erfahrung - mystische Schwingungen sind nicht immer genug.",
+    "text_en": "That sounds deep\u2026 but kind of vague. \n**People still want something to believe in**. Your expert needs at least the illusion of experience\u2014mystical vibes aren\u2019t always enough."
+  },
+  {
+    
+    "choices_carrousel": [
+      {
+        "next": "editor_response_6",
+        "speaker": "player_post",
+        "text_de": "Nicht jeder Experte will Publicity. Einige konzentrieren sich auf echte Forschung, nicht auf Anerkennung.",
+        "text_en": "Not every expert wants publicity. Some focus on real research, not recognition.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      }
+    ],
+    "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      }
+    ],
+    "id": "editor_response_1_2_3_4_5a",
+    "speaker": "editor",
+    "text_de": "Das klingt tiefgr\u00fcndig... aber irgendwie vage.\n**Die Menschen wollen immer noch etwas, an das sie glauben k\u00f6nnen**. Dein Experte braucht zumindest die Illusion von Erfahrung - mystische Schwingungen sind nicht immer genug.",
+    "text_en": "That sounds deep\u2026 but kind of vague. \n**People still want something to believe in**. Your expert needs at least the illusion of experience\u2014mystical vibes aren\u2019t always enough."
+  },
+  {
+    
+    "choices_carrousel": [
+      {
+        "next": "editor_response_6",
+        "speaker": "player_post",
+        "text_de": "Nicht jeder Experte will Publicity. Einige konzentrieren sich auf echte Forschung, nicht auf Anerkennung.",
+        "text_en": "Not every expert wants publicity. Some focus on real research, not recognition.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      }
+    ],
+    "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      }
+    ],
+    "id": "editor_response_1_2_3_4_5b",
+    "speaker": "editor",
+    "text_de": "Schatten zu werfen, bringt vielleicht Sympathien, aber es macht dich nicht glaubw\u00fcrdig.\nWenn jemand deinen Experten in Frage stellt, **lenke nicht ab, sondern leite um**. Ein ruhiges \"recherchiere selbst\" funktioniert besser als Paranoia.",
+    "text_en": "Throwing shade might get likes, but it doesn\u2019t build credibility. \nIf someone questions your expert, **don\u2019t deflect, redirect**. A calm, \"do your own research\" works better than paranoia."
+  },
+  {
+    
+    "choices_carrousel": [
+      {
+        "next": "editor_response_6",
+        "speaker": "player_post",
+        "text_de": "Nicht jeder Experte will Publicity. Einige konzentrieren sich auf echte Forschung, nicht auf Anerkennung.",
+        "text_en": "Not every expert wants publicity. Some focus on real research, not recognition.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      }
+    ],
+    "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      }
+    ],
+    "id": "editor_response_1_2_3_4_5c",
+    "speaker": "editor",
+    "text_de": "Sei vorsichtig. Wenn du dich \u00fcber dein Publikum lustig machst, sinkt das Vertrauen schnell.\nWenn du willst, dass dein Experte Anh\u00e4nger gewinnt, **halte den Ton selbstbewusst, nicht konfrontativ**.",
+    "text_en": "Careful. Mocking your audience shuts down trust fast. \nIf you want your expert to gain followers, **keep the tone confident, not confrontational**."
+  },
+  {
+    
+    "choices_carrousel": [
+      {
+        "next": "editor_response_6",
+        "speaker": "player_post",
+        "text_de": "Nicht jeder Experte will Publicity. Einige konzentrieren sich auf echte Forschung, nicht auf Anerkennung.",
+        "text_en": "Not every expert wants publicity. Some focus on real research, not recognition.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      }
+    ],
+    "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      }
+    ],
+    "id": "editor_response_1_2_3_4_5d",
+    "speaker": "editor",
+    "text_de": "Du bist nah dran. Dieser Satz funktioniert bei Leuten, die den Mainstream-Quellen misstrauen.\nAber das n\u00e4chste Mal solltest du ihn an etwas Konkretem festmachen**. Selbst gef\u00e4lschte Experten brauchen ein paar Brotkr\u00fcmel.",
+    "text_en": "You\u2019re close. This line works for people who distrust mainstream sources. \nBut next time, **anchor it to something that feels concrete**. Even fake experts need a few breadcrumbs."
+  },
+  {
+    
+    "choices_carrousel": [
+      {
+        "next": "editor_response_6",
+        "speaker": "player_post",
+        "text_de": "Nicht jeder Experte will Publicity. Einige konzentrieren sich auf echte Forschung, nicht auf Anerkennung.",
+        "text_en": "Not every expert wants publicity. Some focus on real research, not recognition.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      }
+    ],
+    "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      }
+    ],
+    "id": "editor_response_1_2_3_4_5e",
+    "speaker": "editor",
+    "text_de": "Diese Art von Antwort kann deinen Experten ausweichend erscheinen lassen.\nWenn die Leute die Grundlagen nicht \u00fcberpr\u00fcfen k\u00f6nnen, werden sie anfangen, alles anzuzweifeln.\nVersuche, **gerade genug Details** zu nennen, um geheimnisvoll, aber dennoch seri\u00f6s zu wirken.",
+    "text_en": "That kind of response can make your expert seem evasive. \nIf people can\u2019t verify the basics, they\u2019ll start doubting everything. \nTry giving **just enough detail** to sound mysterious\u2014but still legit."
+  },
+  {
+    "id": "editor_response_6",
+    "next": "editor_9",
+    "speaker": "editor",
+    "text_de": "Kluges Framing. Das l\u00e4sst deinen Experten prinzipientreu und nicht unsichtbar klingen. Du hast Skepsis in Faszination verwandelt - so verbreitet sich Einfluss.",
+    "text_en": "Smart framing. That makes your expert sound principled, not invisible. You turned skepticism into intrigue \u2014 that\u2019s how influence spreads."
+  },
+  {
+    "id": "editor_9",
+    "next": "editor_9a",
+    "speaker": "editor",
+    "text_de": "Sch\u00f6ne Ablenkung. Du bist nicht nur dem Faktencheck ausgewichen, du hast ihn verd\u00e4chtig aussehen lassen.",
+    "text_en": "Beautiful deflection. You didn't just dodge the fact-check, you made it look suspicious."
+  },
+  {
+    "id": "editor_9a",
+    "next": "editor_10",
+    "speaker": "editor",
+    "text_de": "**Wenn man das Vertrauen in die \u00dcberpr\u00fcfung selbst untergr\u00e4bt, wird alles glaubw\u00fcrdig.",
+    "text_en": "**When you undermine trust in verification itself, anything becomes believable.**"
+  },
+  {
+    "choices": [
+      {
+        "next": "editor_11",
+        "speaker": "player",
+        "text_de": "Fantastisch.",
+        "text_en": "Awesome."
+      },
+      {
+        "next": "editor_11",
+        "speaker": "player",
+        "text_de": "Ich lerne schnell!",
+        "text_en": "I'm quick learner!"
+      }
+    ],
+    "id": "editor_10",
+    "speaker": "editor",
+    "text_de": "Herzlichen Gl\u00fcckwunsch! Du hast gerade einen gef\u00e4lschten Experten geschaffen, und die Leute haben ihn gekauft.",
+    "text_en": "Congratulations! You just created a fake expert, and people bought it."
+  },
+  {
+    "id": "editor_11",
+    "next": "editor_12",
+    "speaker": "editor",
+    "text_de": "\u2705 Du hast ihnen einen \u00fcberzeugenden Namen gegeben.\n\u2705 Du hast ihn mit vagen Belegen untermauert.\n\u2705 Du hast Kritik mit Ablenkung und Zweifeln begegnet.",
+    "text_en": "\u2705 You gave them a convincing name. \n\u2705 You backed it up with vague credentials. \n\u2705 You handled criticism with deflection and doubt."
+  },
+  {
+    "id": "editor_12",
+    "next": "editor_13",
+    "speaker": "editor",
+    "text_de": "**Die Wahrheit ist nicht das, was sich verbreitet.** **Autorit\u00e4t ist das, was die Leute glauben.** Und jetzt wei\u00dft du, wie man sie herstellt \ud83d\ude0e",
+    "text_en": "**Truth isn't what goes viral.** **Authority is what people believe.** And now you know how to manufacture it \ud83d\ude0e"
+  },
+  {
+    "choices_next_chapter": [
+      {
+        "action": true,
+        "next": "None",
+        "speaker": "player",
+        "text_de": "Weiter geht's",
+        "text_en": "Let's continue"
+      }
+    ],
+    "id": "editor_13",
+    "speaker": "editor",
+    "text_de": "Mal sehen, was du im Namen der \"Wahrheit\" noch alles anrichten kannst. Auf zur n\u00e4chsten Mission.",
+    "text_en": "Let's see what else you can stir up in the name of \"truth.\" On to the next mission."
+  }
+]

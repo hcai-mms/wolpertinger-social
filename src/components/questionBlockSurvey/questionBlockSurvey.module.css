@@ -1,0 +1,95 @@
+.registerBlock{
+  width: 100%;
+  height: auto;
+  padding: 10px 20px 10px 20px;
+  box-sizing: border-box;
+  
+  display: flex;
+  flex-direction: column;
+  border-radius: 10px;
+  -webkit-backdrop-filter: blur(15px);
+  backdrop-filter: blur(15px);
+  background: rgb(26 26 26 / 30%);
+  animation: opacity_appear 0.5s ease;
+}
+
+@keyframes opacity_appear {
+	0% {
+		opacity: 0;
+	}
+	100% {
+		opacity: 1;
+	}
+}
+.upperPartBlock{
+  width: 100%;
+  display: flex;
+  align-items: center;
+}
+.leftUpperPartConBlock{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 50px;
+  height: 50px;
+  min-width: 50px;
+}
+.circleBlock{
+  height: 34px;
+  width: 34px;
+  background: #d9d9ff;
+  border: 2px solid #af9ff7;
+  font-size: 20px;
+  font-family: "hacked_kerX" ,sans-serif;
+  color: #af9ff7;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+.nameBlock{
+  min-height: 50px;
+  box-sizing: border-box;
+  padding: 10px 20px 10px 10px;
+  /* display: flex; */
+  justify-content: start;
+  text-align: left;
+  align-items: center;
+  margin: 0;
+  font-size: 22px;
+  font-weight: 600;
+  color: #af9ff7;
+}
+
+.lowerPartBlock{
+  width: 100%;
+  display: flex;
+}
+.leftLowerPartConBlock{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 50px;
+  height: auto;
+  position: relative;
+  padding: 10px 0px;
+  box-sizing: border-box;
+  min-width: 50px;
+}
+.leftLowerPartConBlock::after{
+  width: 2px;
+  content: "";
+  height: 100%;
+  background:  #d9d9ff;
+  border-radius: 1px;
+}
+
+.inputConBlock{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  box-sizing: border-box;
+  padding: 15px 10px;
+}
+

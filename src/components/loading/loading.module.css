@@ -1,0 +1,52 @@
+.typingContainer {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 10px 15px;
+  background-color: var(--speaker-color);
+  border-radius: 0px 10px 10px 10px;
+  max-width: 70%;
+  position: relative;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: #c42525;
+  animation: blink 1.2s infinite ease-in-out both;
+}
+
+.dot:nth-child(2) {
+  animation-delay: 0.2s;
+  background-color: #c42525;
+}
+
+.dot:nth-child(3) {
+  animation-delay: 0.4s;
+  background-color: #c42525;
+}
+
+@keyframes blink {
+  0%,
+  80%,
+  100% {
+    transform: scale(0.8);
+    opacity: 0.3;
+  }
+  40% {
+    transform: scale(1.2);
+    opacity: 1;
+  }
+}
+
+.messageRow {
+  display: flex;
+  margin: 10px 0;
+  width: 100%;
+}
+
+.left {
+  justify-content: flex-start;
+}

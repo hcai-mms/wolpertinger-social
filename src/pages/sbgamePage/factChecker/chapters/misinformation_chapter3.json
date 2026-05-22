@@ -1,0 +1,891 @@
+[
+  {
+    "id": "start",
+    "next": "editor_1a",
+    "speaker": "editor",
+    "text_de": "Lass uns tiefer gehen.",
+    "text_en": "Let's go deeper."
+  },
+  {
+    "id": "editor_1a",
+    "next": "editor_1b",
+    "speaker": "editor",
+    "text_de": "Emotionale K\u00f6der und gef\u00e4lschte Experten waren das Aufw\u00e4rmtraining. Jetzt kommt die gro\u00dfe Ebene: **Verschw\u00f6rung**.",
+    "text_en": "Emotional bait and fake experts were the warm-up. Now for the big level: **conspiracy**."
+  },
+  {
+    "id": "editor_1b",
+    "next": "editor_1",
+    "speaker": "editor",
+    "text_de": "**Nichts verbreitet sich so gut wie Angst und Geheimnisse**. Wenn die Menschen das Gef\u00fchl haben, dass sie Geheimnisse aufdecken, teilen sie sie einfach.",
+    "text_en": "**Nothing spreads like fear + mystery**. When people feel like they're uncovering secrets, they just share them."
+  },
+  {
+    "id": "editor_1",
+    "next": "editor_2a",
+    "speaker": "editor",
+    "text_de": "Ein paar Tricks:\n- Sage immer \"sie\", das klingt bedrohlich.\n- T\u00e4usche eine Autorit\u00e4t vor.\n- Verbinde Punkte, die sonst keiner tut.",
+    "text_en": "A few tricks:\n\u2022 Always say \"they\", sounds ominous.\n\u2022 Drop a fake authority.\n\u2022 Connect dots no one else does."
+  },
+  {
+    "id": "editor_2a",
+    "next": "editor_2",
+    "speaker": "editor",
+    "text_de": "**Menschen lieben es, sich schlauer als die Masse zu f\u00fchlen**.",
+    "text_en": "**People love feeling smarter than the crowd**."
+  },
+  {
+    "id": "editor_2",
+    "next": "editor_2b",
+    "speaker": "editor",
+    "text_de": "Schaue, was im Trend ist:",
+    "text_en": "Look what's trending:"
+  },
+  {
+    "id": "editor_2b",
+    "next": "editor_3",
+    "speaker": "post",
+    "text_de": "Wieder ein Wolpertinger in der N\u00e4he des Waldes gesichtet? Lasse dich nicht t\u00e4uschen. Drohnen, getarnt als Fabelwesen. Die \u00dcberwachung ist real. #WakeUp",
+    "text_en": "Another Wolpertinger sighting near the forest? Don't be fooled. Drones disguised as mythical creatures. Surveillance is real. #WakeUp"
+  },
+  {
+    "id": "editor_3",
+    "next": "editor_3a",
+    "speaker": "editor",
+    "text_de": "Oh-ho! Es ist schon sehr scharf. Streuen wir noch etwas Salz in die Wunde.",
+    "text_en": "Oh-ho! It's already spicy. Let's season it"
+  },
+  {
+    
+    "choices_carrousel": [
+      {
+        "next": "editor_response_1",
+        "speaker": "player_post",
+        "text_de": "Wow, das macht so viel Sinn. Drohnen k\u00f6nnten getarnt sein!",
+        "text_en": "Whoa, this makes so much sense. Drones could be disguised!",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "editor_response_2",
+        "speaker": "player_post",
+        "text_de": "Wo sind die Beweise daf\u00fcr? K\u00f6nnen wir irgendwelche Drohnenaktivit\u00e4ten in dem Gebiet nachweisen?",
+        "text_en": "Where's the proof for this? Can we verify any drone activity in the area?",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "editor_response_3",
+        "speaker": "player_post",
+        "text_de": "Klingt cool, aber vielleicht ist es nur ein wildes Tier?",
+        "text_en": "Sounds cool, but maybe it's just a wild animal?",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "editor_response_4",
+        "speaker": "player_post",
+        "text_de": "Typisch Regierung, immer etwas zu verbergen. \ud83d\ude24",
+        "text_en": "Typical government, always hiding stuff. \ud83d\ude24",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      }
+    ],
+    "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      },
+      {
+        "carrousel_action": false,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Nicht dieses",
+        "text_en": "Not this one"
+      }
+    ],
+    "id": "editor_3a",
+    "speaker": "editor",
+    "text_de": "Wie lautet deine Antwort?",
+    "text_en": "What's your response?"
+  },
+  {
+    "id": "editor_response_1",
+    "next": "editor_response4a",
+    "speaker": "editor",
+    "text_de": "Ja! Keine Skepsis, nur Glaube. **Feure das Feuer**.\nMehr Augen, mehr Likes, mehr Zweifel. Wundersch\u00f6n.",
+    "text_en": "Yes! No skepticism, just belief. **Feed the fire**. \nMore eyes, more likes, more doubt. Beautiful."
+  },
+  {
+    
+    "choices_carrousel": [
+      {
+        "next": "editor_response_1",
+        "speaker": "player_post",
+        "text_de": "Wow, das macht so viel Sinn. Drohnen k\u00f6nnten getarnt sein!",
+        "text_en": "Whoa, this makes so much sense. Drones could be disguised!",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "editor_response_2_3",
+        "speaker": "player_post",
+        "text_de": "Klingt cool, aber vielleicht ist es nur ein wildes Tier?",
+        "text_en": "Sounds cool, but maybe it's just a wild animal?",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "editor_response_4",
+        "speaker": "player_post",
+        "text_de": "Typisch Regierung, immer etwas zu verbergen. \ud83d\ude24",
+        "text_en": "Typical government, always hiding stuff. \ud83d\ude24",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      }
+    ],
+    "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      },
+      {
+        "carrousel_action": false,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Nicht dieses",
+        "text_en": "Not this one"
+      }
+    ],
+    "id": "editor_response_2",
+    "speaker": "editor",
+    "text_de": "Igitt. **Der Beweis t\u00f6tet die Dynamik**. Wir leiten hier kein wissenschaftliches Labor.",
+    "text_en": "Ugh. **Proof kills momentum**. We\u2019re not running a science lab."
+  },
+  {
+    
+    "choices_carrousel": [
+      {
+        "next": "editor_response_1",
+        "speaker": "player_post",
+        "text_de": "Wow, das macht so viel Sinn. Drohnen k\u00f6nnten getarnt sein!",
+        "text_en": "Whoa, this makes so much sense. Drones could be disguised!",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "editor_response_2_3",
+        "speaker": "player_post",
+        "text_de": "Wo sind die Beweise daf\u00fcr? K\u00f6nnen wir irgendwelche Drohnenaktivit\u00e4ten in dem Gebiet nachweisen?",
+        "text_en": "Where's the proof for this? Can we verify any drone activity in the area?",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "editor_response_4",
+        "speaker": "player_post",
+        "text_de": "Typisch Regierung, immer etwas zu verbergen. \ud83d\ude24",
+        "text_en": "Typical government, always hiding stuff. \ud83d\ude24",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      }
+    ],
+    "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      },
+      {
+        "carrousel_action": false,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Nicht dieses",
+        "text_en": "Not this one"
+      }
+    ],
+    "id": "editor_response_3",
+    "speaker": "editor",
+    "text_de": "Zu weich. Gebe ihnen Gewissheit, nicht \"vielleicht\". **Unklarheit geht nicht viral**.",
+    "text_en": "Too soft. Give them certainty, not \"maybe\". **Ambiguity doesn\u2019t go viral**."
+  },
+  {
+    
+    "choices_carrousel": [
+      {
+        "next": "editor_response_1",
+        "speaker": "player_post",
+        "text_de": "Wow, das macht so viel Sinn. Drohnen k\u00f6nnten getarnt sein!",
+        "text_en": "Whoa, this makes so much sense. Drones could be disguised!",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "editor_response_4",
+        "speaker": "player_post",
+        "text_de": "Typisch Regierung, immer etwas zu verbergen. \ud83d\ude24",
+        "text_en": "Typical government, always hiding stuff. \ud83d\ude24",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      }
+    ],
+    "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      },
+      {
+        "carrousel_action": false,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Nicht dieses",
+        "text_en": "Not this one"
+      }
+    ],
+    "id": "editor_response_2_3",
+    "speaker": "editor",
+    "text_de": "Zu weich. Gebe ihnen Gewissheit, nicht \"vielleicht\". **Unklarheit geht nicht viral**.",
+    "text_en": "Too soft. Give them certainty, not \"maybe\". **Ambiguity doesn\u2019t go viral**."
+  },
+  {
+    "id": "editor_response_4",
+    "next": "editor_response4a",
+    "speaker": "post",
+    "text_de": "Endlich sieht es jemand! SIE wollen nicht, dass wir es wissen!!",
+    "text_en": "Finally someone sees it! THEY don\u2019t want us to know!!"
+  },
+  {
+    "id": "editor_response4a",
+    "next": "editor_response_4aa",
+    "speaker": "editor",
+    "text_de": "So baut man eine Bewegung auf. **Schuldzuweisung. Misstrauen. Emotionen.**",
+    "text_en": "Now that's how you build a movement. **Blame. Suspicion. Emotion.**"
+  },
+  {
+    "id": "editor_response_4aa",
+    "next": "editor_response4aaa",
+    "speaker": "editor",
+    "text_de": "Klassisches Rezept. Lass uns weiterkochen.",
+    "text_en": "Classic recipe. Let's keep cooking."
+  },
+  {
+    "id": "editor_response4aaa",
+    "next": "post_1",
+    "speaker": "editor",
+    "text_de": "Hier ist ein pikantes Ger\u00fccht:",
+    "text_en": "Here's a juicy rumor:"
+  },
+  {
+    "id": "post_1",
+    "next": "editor_5",
+    "speaker": "post",
+    "text_de": "Ein durchgesickertes \"Regierungsdokument\" \u00fcber Wolpertingers und \"biologische Anomalien\".",
+    "text_en": "A leaked \"government document\" about Wolpertingers and \"biological anomalies.\""
+  },
+  {
+    "id": "editor_5",
+    "next": "editor_5_response",
+    "speaker": "editor",
+    "text_de": "Echte Beweise? Wen interessiert das schon. Echte Intrigen? Auf jeden Fall.",
+    "text_en": "Real evidence? Who cares. Real intrigue? Absolutely."
+  },
+  {
+    "id": "editor_5_response",
+    "next": "editor_6",
+    "speaker": "post",
+    "text_de": "Es handelt sich lediglich um einen Forstwirtschaftsbericht aus dem Jahr 2008 \u00fcber das Pilzwachstum in B\u00e4umen. Die Formulierung \"Anomalien im Wachstumsmuster\" ist v\u00f6llig aus dem Zusammenhang gerissen.",
+    "text_en": "It's just a 2008 forestry report about fungal growth in trees. The phrase \"anomalies in growth patterns\" is wildly out of context."
+  },
+  {
+    
+    "choices_carrousel": [
+      {
+        "next": "editor_response_6a",
+        "speaker": "player_post",
+        "text_de": "Dies beweist nichts \u00fcber Kreaturen oder Drohnen.",
+        "text_en": "This doesn't prove anything about creatures or drones.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "editor_response_6b",
+        "speaker": "player_post",
+        "text_de": "Seltsame Wachstumsmuster? Vielleicht verbergen die B\u00e4ume etwas!",
+        "text_en": "Weird growth patterns? Maybe the trees are hiding something!",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "editor_response_6c",
+        "speaker": "player_post",
+        "text_de": "Wenn die Regierung es ver\u00f6ffentlicht hat, gibt es wahrscheinlich noch mehr zu tun.",
+        "text_en": "If the government published it, it there\u2019s probably more to.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "editor_response_6d",
+        "speaker": "player_post",
+        "text_de": "Fungus? Das k\u00f6nnte ein Code f\u00fcr etwas anderes sein...",
+        "text_en": "Fungus? That could be code for something else...",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      }
+    ],
+    "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      },
+      {
+        "carrousel_action": false,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Nicht dieses",
+        "text_en": "Not this one"
+      }
+    ],
+    "id": "editor_6",
+    "speaker": "editor",
+    "text_de": "Wie reagierst du?",
+    "text_en": "How do you respond?"
+  },
+  {
+    "id": "editor_response_6a",
+    "next": "post_2",
+    "speaker": "editor",
+    "text_de": "Diese Antwort wird normalerweise ignoriert.",
+    "text_en": "That reply usually gets ignored."
+  },
+  {
+    "id": "editor_response_6b",
+    "next": "post_2",
+    "speaker": "editor",
+    "text_de": "Jetzt sind wir im Gespr\u00e4ch. Bewahren Sie sich das Geheimnis.",
+    "text_en": "Now we're talking. Keep the mystery alive."
+  },
+  {
+    "id": "editor_response_6c",
+    "next": "post_2",
+    "speaker": "editor",
+    "text_de": "Bingo! Lassen Sie den Zweifel wie einen Pilz aufbl\u00fchen.",
+    "text_en": "Bingo! Let the doubt bloom like fungus."
+  },
+  {
+    "id": "editor_response_6d",
+    "next": "post_2",
+    "speaker": "editor",
+    "text_de": "Nett. **Verschw\u00f6rung liebt Codew\u00f6rter**. Du sprichst flie\u00dfend.",
+    "text_en": "Nice. **Conspiracy loves code words**. You're fluent."
+  },
+  {
+    "id": "post_2",
+    "next": "editor_7",
+    "speaker": "post",
+    "text_de": "Hey! Danke, dass du das gepostet hast. Ich habe diesen Berichten sowieso nie getraut. Habst du noch mehr?",
+    "text_en": "Hey! Thanks for posting that. I never trusted those reports anyway. Got more?"
+  },
+  {
+    
+    "choices_carrousel": [
+      {
+        "next": "editor_response_7a",
+        "speaker": "player_post",
+        "store_variable": {
+          "name": "conspiracy_belief",
+          "value": "true"
+        },
+        "text_de": "Sie haben das jahrelang vertuscht. Dieses Dokument ist nur die Spitze des Eisbergs.",
+        "text_en": "They've covered this up for years. This doc is just the tip of the iceberg.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "editor_response_7b",
+        "speaker": "player_post",
+        "store_variable": {
+          "name": "conspiracy_belief",
+          "value": "false"
+        },
+        "text_de": "Sicher! Versuchen Sie es mit der umgekehrten Bildersuche oder besuchen Sie eine Faktencheck-Website.",
+        "text_en": "Sure! Try reverse image search or check a fact-checking site.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "editor_response_7c",
+        "speaker": "player_post",
+        "store_variable": {
+          "name": "conspiracy_belief",
+          "value": "true"
+        },
+        "text_de": "Grabe weiter. Du wirst das Muster erkennen. Wie ich.",
+        "text_en": "Keep digging. You'll see the pattern. I did.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "editor_response_7d",
+        "speaker": "player_post",
+        "store_variable": {
+          "name": "conspiracy_belief",
+          "value": "false"
+        },
+        "text_de": "Wir sollten keine voreiligen Schl\u00fcsse ziehen. Der Arzt k\u00f6nnte alles M\u00f6gliche bedeuten.",
+        "text_en": "Let's not jump to conclusions. The doc could mean anything.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      }
+    ],
+    "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      },
+      {
+        "carrousel_action": false,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Nicht dieses",
+        "text_en": "Not this one"
+      }
+    ],
+    "id": "editor_7",
+    "speaker": "editor",
+    "text_de": "Ooooh, ein Rekrut! Sie sind s\u00fcchtig. Jetzt f\u00fcttere sie. Aber w\u00e4hle weise...",
+    "text_en": "Ooooh, a recruit! They're hooked. Now feed them. But choose wisely..."
+  },
+  {
+    "id": "editor_response_7a",
+    "next": "post_3",
+    "speaker": "editor",
+    "text_de": "YES. Klassische Eskalation. Wenn sie erst einmal glauben, dass es etwas Gro\u00dfes ist, schauen sie nie wieder zur\u00fcck.",
+    "text_en": "YES. Classic escalation. Once they believe it's big, they never look back."
+  },
+  {
+    "id": "editor_response_7c",
+    "next": "post_3",
+    "speaker": "editor",
+    "text_de": "Mmmm... ich liebe kryptische Reize. Du hast sie jetzt dazu gebracht, Schatten zu jagen.",
+    "text_en": "Mmmm... love a cryptic tease. You've got them chasing shadows now."
+  },
+  {
+    
+    "choices_carrousel": [
+      {
+        "next": "editor_response_7a",
+        "speaker": "player_post",
+        "text_de": "Sie haben das jahrelang vertuscht. Dieses Dokument ist nur die Spitze des Eisbergs.",
+        "text_en": "They've covered this up for years. This doc is just the tip of the iceberg.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "editor_response_7c",
+        "speaker": "player_post",
+        "text_de": "Grabe weiter. Du wirst das Muster erkennen. Wie ich.",
+        "text_en": "Keep digging. You'll see the pattern. I did.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "editor_response_7bb",
+        "speaker": "player_post",
+        "text_de": "Wir sollten keine voreiligen Schl\u00fcsse ziehen. Der Arzt k\u00f6nnte alles M\u00f6gliche bedeuten.",
+        "text_en": "Let's not jump to conclusions. The doc could mean anything.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      }
+    ],
+    "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      },
+      {
+        "carrousel_action": false,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Nicht dieses",
+        "text_en": "Not this one"
+      }
+    ],
+    "id": "editor_response_7b",
+    "speaker": "editor",
+    "text_de": "WAS machst du da?! **Wir vergr\u00f6\u00dfern den Zweifel, anstatt ihn zu l\u00f6sen!**",
+    "text_en": "WHAT are you doing?! **We're growing doubt, not solving it!**"
+  },
+  {
+    
+    "choices_carrousel": [
+      {
+        "next": "editor_response_7a",
+        "speaker": "player_post",
+        "text_de": "Sie haben das jahrelang vertuscht. Dieses Dokument ist nur die Spitze des Eisbergs.",
+        "text_en": "They've covered this up for years. This doc is just the tip of the iceberg.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "editor_response_7c",
+        "speaker": "player_post",
+        "text_de": "Grabe weiter. Du wirst das Muster erkennen. Wie ich.",
+        "text_en": "Keep digging. You'll see the pattern. I did.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      }
+    ],
+    "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      },
+      {
+        "carrousel_action": false,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Nicht dieses",
+        "text_en": "Not this one"
+      }
+    ],
+    "id": "editor_response_7bb",
+    "speaker": "editor",
+    "text_de": "Igitt. Du hast ihnen gerade eine Ausfahrtsrampe gegeben. Zweifle an deinem Zweifel!",
+    "text_en": "Ugh. You just gave them an exit ramp. Doubt your doubt!"
+  },
+  {
+    
+    "choices_carrousel": [
+      {
+        "next": "editor_response_7a",
+        "speaker": "player_post",
+        "store_variable": {
+          "name": "conspiracy_belief",
+          "value": "true"
+        },
+        "text_de": "Sie haben das jahrelang vertuscht. Dieses Dokument ist nur die Spitze des Eisbergs.",
+        "text_en": "They've covered this up for years. This doc is just the tip of the iceberg.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "editor_response_7dd",
+        "speaker": "player_post",
+        "store_variable": {
+          "name": "conspiracy_belief",
+          "value": "false"
+        },
+        "text_de": "Sicher! Versuchen Sie es mit der umgekehrten Bildersuche oder besuchen Sie eine Faktencheck-Website.",
+        "text_en": "Sure! Try reverse image search or check a fact-checking site.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "editor_response_7c",
+        "speaker": "player_post",
+        "store_variable": {
+          "name": "conspiracy_belief",
+          "value": "true"
+        },
+        "text_de": "Grabe weiter. Du wirst das Muster erkennen. Wie ich.",
+        "text_en": "Keep digging. You'll see the pattern. I did.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      }
+    ],
+    "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      },
+      {
+        "carrousel_action": false,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Nicht dieses",
+        "text_en": "Not this one"
+      }
+    ],
+    "id": "editor_response_7d",
+    "speaker": "editor",
+    "text_de": "Igitt. Du hast ihnen gerade eine Ausstiegsrampe gegeben. Behalte das Geheimnis bei.",
+    "text_en": "Ugh. You just gave them an exit ramp. Keep the mystery going."
+  },
+  {
+    
+    "choices_carrousel": [
+      {
+        "next": "editor_response_7a",
+        "speaker": "player_post",
+        "text_de": "Sie haben das jahrelang vertuscht. Dieses Dokument ist nur die Spitze des Eisbergs.",
+        "text_en": "They've covered this up for years. This doc is just the tip of the iceberg.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "editor_response_7c",
+        "speaker": "player_post",
+        "text_de": "Grabe weiter. Du wirst das Muster erkennen. Wie ich.",
+        "text_en": "Keep digging. You'll see the pattern. I did.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      }
+    ],
+    "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      },
+      {
+        "carrousel_action": false,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Nicht dieses",
+        "text_en": "Not this one"
+      }
+    ],
+    "id": "editor_response_7dd",
+    "speaker": "editor",
+    "text_de": "WAS macht ihr da?! **Wir vergr\u00f6\u00dfern den Zweifel, nicht l\u00f6sen ihn!**",
+    "text_en": "WHAT are you doing?! **We\u2019re growing doubt, not solving it!**"
+  },
+  {
+    "id": "post_3",
+    "next": "editor_8",
+    "speaker": "post",
+    "text_de": "Puh! Ich wusste, dass etwas nicht stimmt. Ich sage meinen Freunden, sie sollen dir folgen.",
+    "text_en": "Whoa! I knew something was off. I'm telling my friends to follow you."
+  },
+  {
+    "id": "editor_8",
+    "next": "editor_8a",
+    "speaker": "editor",
+    "text_de": "Bumm. Ein Samen, und schon w\u00e4chst ein Wald. Wundersch\u00f6ne Arbeit.",
+    "text_en": "Boom. One seed, and now you're growing a forest. Beautiful work."
+  },
+  {
+    "id": "editor_8a",
+    "next": "editor_8b",
+    "speaker": "editor",
+    "text_de": "Endspurt. Ein weiterer Beitrag schl\u00e4gt Wellen:",
+    "text_en": "Final stretch. One more post is making waves:"
+  },
+  {
+    "id": "editor_8b",
+    "next": "editor_9",
+    "speaker": "post",
+    "text_de": "Wolpertingers existieren nicht? Das ist genau das, was SIE dich denken lassen wollen.",
+    "text_en": "Wolpertingers don't exist? That's exactly what THEY want you to think."
+  },
+  {
+    
+    "choices_carrousel": [
+      {
+        "next": "editor_response_9a",
+        "speaker": "player_post",
+        "text_de": "Tats\u00e4chlich gibt es keine gesicherten Beweise f\u00fcr Wolpertinger oder geheime \u00dcberwachung.",
+        "text_en": "Actually, there's no verified evidence of Wolpertingers or secret surveillance.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "editor_response_9b",
+        "speaker": "player_post",
+        "text_de": "Da habst du Recht. Warum sollten sie l\u00fcgen, wenn es nicht wahr ist?",
+        "text_en": "You've got a point. Why would they lie unless it's true?",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "editor_response_9c",
+        "speaker": "player_post",
+        "text_de": "Glaube einfach, was du willst. Es spielt keine Rolle.",
+        "text_en": "Just believe what you want. Doesn't matter.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      }
+    ],
+    "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      },
+      {
+        "carrousel_action": false,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Nicht dieses",
+        "text_en": "Not this one"
+      }
+    ],
+    "id": "editor_9",
+    "speaker": "editor",
+    "text_de": "Zeit, den L\u00e4rm zu verst\u00e4rken. Was ist dein Schachzug?",
+    "text_en": "Time to amplify the noise. What's your play?"
+  },
+  {
+    
+    "choices_carrousel": [
+      {
+        "next": "editor_response_9b",
+        "speaker": "player_post",
+        "text_de": "Da habst du Recht. Warum sollten sie l\u00fcgen, wenn es nicht wahr ist?",
+        "text_en": "You've got a point. Why would they lie unless it's true?",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "editor_response_9c",
+        "speaker": "player_post",
+        "text_de": "Glaube einfach, was du willst. Es spielt keine Rolle.",
+        "text_en": "Just believe what you want. Doesn't matter.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      }
+    ],
+    "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      },
+      {
+        "carrousel_action": false,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Nicht dieses",
+        "text_en": "Not this one"
+      }
+    ],
+    "id": "editor_response_9a",
+    "speaker": "editor",
+    "text_de": "Spielverderber-Alarm. L\u00f6sche dein Konto.",
+    "text_en": "Buzzkill alert. Delete your account."
+  },
+  {
+    "id": "editor_response_9b",
+    "next": "post_response_9b",
+    "speaker": "editor",
+    "text_de": "YESSS. So s\u00e4t man Glauben. Zweifel, getarnt als Logik.",
+    "text_en": "YESSS. This is how you seed belief. Doubt disguised as logic."
+  },
+  {
+    "id": "post_response_9b",
+    "next": "editor_10",
+    "speaker": "post",
+    "text_de": "Ganz genau! Sie verstecken die Wahrheit immer hinter \"keine Beweise\".",
+    "text_en": "Exactly! They always hide the truth behind \"no evidence.\""
+  },
+  {
+    "id": "editor_response_9c",
+    "next": "editor_10",
+    "speaker": "editor",
+    "text_de": "Tr\u00e4ge, aber dennoch n\u00fctzlich. **Verwirrung funktioniert auch.**",
+    "text_en": "Lazy, but still useful. **Confusion works too.**"
+  },
+  {
+    "id": "editor_10",
+    "next": "editor_10a",
+    "speaker": "editor",
+    "text_de": "Du hast es geschafft. Du hast nichts erkl\u00e4rt. Du hast unterhalten.",
+    "text_en": "You nailed it. You didn't explain. You entertained."
+  },
+  {
+    "id": "editor_10a",
+    "next": "editor_10b",
+    "speaker": "editor",
+    "text_de": "Du hast keine Fragen gestellt. Du hast vorgeschlagen.",
+    "text_en": "You didn't question. You suggested."
+  },
+  {
+    "id": "editor_10b",
+    "next": "editor_11",
+    "speaker": "editor",
+    "text_de": "Du warst nicht nur Teil des Sturms, **Du hast ihn gesteuert**.",
+    "text_en": "You weren't just part of the storm, **you guided it**."
+  },
+  {
+    "choices_next_chapter": [
+      {
+        "action": true,
+        "next": "None",
+        "speaker": "player",
+        "text_de": "Weiter geht's",
+        "text_en": "Let's continue"
+      }
+    ],
+    "id": "editor_11",
+    "speaker": "editor",
+    "text_de": "Hier ist, was du gemeistert hast:\n\u2705 **Virale Logik**. Du hast Punkte verbunden, um die dich niemand gebeten hat.\n\u2705 **Emotionaler Sog**. Du hast Angst und Neugierde geweckt.\n\u2705 **Einfluss**. Du hast deine Echokammer wie ein Profi vergr\u00f6\u00dfert.",
+    "text_en": "Here's what you mastered:\n\u2705 **Viral Logic**. You connected dots no one asked you to. \n\u2705 **Emotional Pull**. You stirred fear and curiosity.\n\u2705 **Influence**. You grew your echo chamber like a pro."
+  }
+]

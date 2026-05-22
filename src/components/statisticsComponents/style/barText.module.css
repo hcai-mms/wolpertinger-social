@@ -1,0 +1,73 @@
+.timerBarCon{
+  width: 100%;
+  box-sizing: border-box;
+  padding: 20px 10px 10px 10px;
+  bottom: 0;
+  /* position: absolute; */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 10px;
+
+
+  border: 2px solid rgba(255, 255, 255, 0.1);
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 15px;
+  box-sizing: border-box;
+}
+
+.timerBar{
+  width: 100%;
+  background: #fffcfc;
+  height: 5px;
+  border-radius: 2px;
+  display: flex;
+  align-items: center;
+}
+.timerBar::after{
+  content: " ";
+  background: #101010;
+  height: 10px;
+  width: 4px;
+  border-radius: 2px;
+  margin-left: -2px;
+}
+.timerDone{
+  height: 100%;
+  width: 50%;
+  background: #00ff73;
+  border-radius: 2px;
+}
+.timerBarText{
+  color: #fffcfc;
+  font-size: 12px;
+  text-align: center;
+  font-family: "hacked_kerX" ,sans-serif;
+  margin: 0;
+  /* padding-top: 10px; */
+}
+.percentageCrowd{
+  color: #c43535;
+}
+
+/* phones and small tablets */
+@media only screen and (max-width: 600px) {
+  .timerBar{
+    height: 6px;
+    border-radius: 4px;
+  }
+  .timerBar::after{
+    height: 10px;
+    width: 5px;
+  }
+  .timerDone{
+    height: 100%;
+    width: 50%;
+    background: #00ff73;
+    border-radius: 2px;
+  }
+  .timerBarText{
+    font-size: 16px;
+  }
+}

@@ -1,0 +1,209 @@
+.messageRow {
+  display: flex;
+  margin: 100px 0;
+  width: 100%;
+  justify-content: center;
+}
+
+.summaryBox{
+  width: 600px;
+  border-radius: 10px;
+
+  /* background: rgb(99 99 99); */
+
+  background: rgb(200 200 200 / 50%);
+  backdrop-filter: invert(90%) blur(6px);
+
+  position: relative;
+  padding: 25px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+.imgContainer_summaryBox{
+  position: absolute;
+  z-index: -1;
+  height: 100%;
+  width: 100%;
+  overflow: hidden;
+  box-sizing: border-box;
+  top: 0;
+  left: 0;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.img_summaryBox{
+  height: 80%;
+  object-fit: cover;
+  opacity: 0.4;
+  filter: blur(10px);
+}
+
+
+.pieChart{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+.pie {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  transition: 2s;
+  /* background-image: conic-gradient( transparent 0% 32%, rgb(41 148 41 / 60%) 32% 100%); */
+  -webkit-mask-image: radial-gradient(circle, transparent 0 55%, black 55% 100%);
+  mask-image: radial-gradient(circle, transparent 0 55%, black 55% 100%);
+  -webkit-mask-composite: destination-out;
+  mask-composite: exclude;
+}
+.statistics{
+  width: 100%;
+  box-sizing: border-box;
+  border-radius: 5px; 
+  background: rgba(0, 0, 0, 0.4);
+  padding: 25px 60px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.leftStatistics{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.imgStatistics{
+  object-fit: cover;
+  height: 215px;
+}
+
+.results{
+  height: 65px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  font-size: 26px;
+  color: white;
+  position: absolute;
+}
+.middleResults{
+  width: 3px;
+  height: 40px;
+  background: white;
+  transform: rotate(45deg);
+  position: absolute;
+}
+.upperResults{
+  display: flex;
+  align-self: flex-start;
+}
+.lowerResults{
+  display: flex;
+  align-self: flex-end;
+  
+}
+.textResults{
+  font-size: 26px;
+  color: white;
+  font-weight: bold;
+  padding-top: 10px;
+}
+
+
+.playerPost{
+  display: flex;
+  flex-direction: column;
+  background-color: #d9d9ffcf;
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+  gap: 15px;
+
+  padding: 22px 22px;
+  transition: width 0.3s, opacity 0.3s ease-in, padding 0.1s, margin-bottom 0.3s;
+  width: 100%;
+  border-radius: 5px;
+  max-width: 900px;
+  box-sizing: border-box;
+}
+
+.spaceBetween{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.topText{
+  color: white;
+  font-weight: bold;
+  font-size: 26px;
+  padding-left:10px ;
+  padding-right:10px ;
+  margin: 12px 0;
+}
+.purpleText{
+  color:rgba(175, 159, 247, 1);
+  padding: 8px 15px;
+  border-radius: 5px;
+  background-color: rgba(0, 0, 0, 0.25);
+}
+
+.midText{
+  margin: 10px 2px;
+  font-size: calc(18px * var(--text-size));
+  color: white;
+}
+
+.aswerBrackets{
+  padding: 20px;
+  margin: 2px 0;
+  border-radius: 10px;
+  box-sizing: border-box;
+  width: 100%;
+  background: rgba(175, 159, 247, 0.8);
+  font-size: calc(18px * var(--text-size));
+  color: rgb(0, 0, 0);
+}
+
+/* phones */
+@media only screen and (max-width: 650px) {
+  .summaryBox {
+    width: 100%;
+  }
+  .statistics{
+    padding: 15px 0px;
+    justify-content: space-around;
+    /* flex-direction: column; */
+  }
+  .imgStatistics{
+    object-fit: cover;
+    height: auto;
+    width: 30vw;
+  }
+  .pie {
+    width: 28vw;
+    height: 28vw;
+  }
+  .results{
+    height: 60px;
+    font-size: 22px;
+  }
+  .textResults{
+    font-size: 22px;
+    padding-top: 5px;
+  }
+  .messageRow {
+    margin: 60px 0;
+  }
+  .playerPost{
+    width: 100%;
+    box-shadow: 0 4px 9px 3px rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+  }
+  .spaceBetween{
+    flex-direction: column;
+  }
+}

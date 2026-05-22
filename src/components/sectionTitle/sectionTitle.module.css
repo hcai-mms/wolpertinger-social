@@ -1,0 +1,105 @@
+.conSectionTitle{
+  display: flex;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 3;
+  justify-content: center;
+}
+.sectionTitle {
+  font-size: calc(18px * var(--text-size));
+  
+  padding: 25px;
+  box-sizing: border-box;
+  width: 95%;
+  max-width: 950px;
+  border-radius: 0 0px 20px 20px;
+  font-weight: bold;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+
+  color: white ;
+  background: var(--header-color);
+  backdrop-filter: invert(90%) blur(5px);
+  -webkit-backdrop-filter: invert(90%) blur(5px);
+
+}
+
+.abortGameCon{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: absolute;
+  right: 20px;
+  gap: 10px;
+}
+.abortGame {
+  width: 36px;
+  height: 36px;
+  overflow: hidden;
+  border-radius: 50%;
+  border: 2px solid#af9ff7;
+  background: #d9d9ff;
+  transition: 0.4s;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.cross{
+  border: 2px solid rgba(195, 58, 48, 0.5);
+}
+.cross:before, .cross:after {
+  position: absolute;
+  content: ' ';
+  height: 22px;
+  width: 2px;
+  background-color: rgba(195, 58, 48, 0.5);
+  transition: 0.4s;
+}
+.cross:before {
+  transform: rotate(45deg);
+}
+.cross:after {
+  transform: rotate(-45deg);
+}
+
+.abortGame:hover {
+  border-color: #d9d9ff;
+  background: #af9ff7;
+}
+.cross:hover::before,
+.cross:hover::after {
+  background: #d9d9ff;
+}
+.image{
+  height: 75%;
+  object-fit: cover;
+  object-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: 0.3s;
+}
+.abortGame:hover .image{
+  filter: invert(100%);
+  -webkit-filter: invert(100%);
+}
+/* phones */
+@media only screen and (max-width: 600px) {
+  .sectionTitle{
+    padding: 16px;
+  }
+  .abortGameCon{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    right: 8px;
+    gap: 8px;
+  }
+}

@@ -1,0 +1,568 @@
+[
+  {
+    "id": "start",
+    "next": "editor_1aa",
+    "speaker": "editor",
+    "text_de": "Sieh mal, wer sich gerade eingeloggt hat. Bereit, die Dinge zu ver\u00e4ndern?",
+    "text_en": "Look who just logged in. Ready to shake things up?"
+  },
+  {
+    "id": "editor_1aa",
+    "next": "editor_1a",
+    "speaker": "editor",
+    "text_de": "Willkommen auf der anderen Seite von **Wolpertinger Social**.",
+    "text_en": "Welcome to the other side of **Wolpertinger Social**."
+  },
+  {
+    "id": "editor_1a",
+    "next": "editor_1bb",
+    "speaker": "editor",
+    "text_de": "W\u00e4hrend die Faktenpr\u00fcfer der Wahrheit nachjagen, bist du hier, um **schnell zu handeln, klug zu posten und den Feed zu verdrehen**.",
+    "text_en": "While fact-checkers chase the truth, you're here to **move quick, post smart, and twist the feed**."
+  },
+  {
+    "id": "editor_1bb",
+    "next": "editor_1b",
+    "speaker": "editor",
+    "text_de": "Du spielst nicht in der Verteidigung. **Du leitest das Spiel**.",
+    "text_en": "You're not playing defense. **You're running the game**."
+  },
+  {
+    "id": "editor_1b",
+    "next": "editor_1bsticker",
+    "speaker": "editor",
+    "text_de": "Hast du schon einmal einen Beitrag im Internet gesehen und gedacht: \"**Das k\u00f6nnte ich besser machen**\"?",
+    "text_en": "Ever seen a post blow up online and thought, \"**I could do better than that**\"?"
+  },
+  {
+    "asset": "shout",
+    "choices": [
+      {
+        "next": "editor_everytime",
+        "speaker": "player",
+        "text_de": "Die ganze Zeit. Ich weiß genau, wie ich Menschen zum Reagieren bringe.",
+        "text_en": "All the time. I know exactly how to make people react."
+      },
+      {
+        "next": "editor_sometime",
+        "speaker": "player",
+        "text_de": "Manchmal. Ich habe schon verrückte Sachen geteilt, nur um zu sehen, was passiert.",
+        "text_en": "Sometimes. I've shared wild stuff just to see what happens."
+      },
+      {
+        "next": "editor_rarely",
+        "speaker": "player",
+        "text_de": "Nicht wirklich, aber ich habe gesehen, wie Leute auf die verrücktesten Dinge reinfallen.",
+        "text_en": "Not really, but I've seen people fall for the weirdest things."
+      },
+      {
+        "next": "editor_never",
+        "speaker": "player",
+        "text_de": "Ich bleibe lieber im Hintergrund.",
+        "text_en": "I prefer to stay behind the scenes."
+      }
+    ],
+    "id": "editor_1bsticker",
+    "speaker": "sticker"
+  },
+  {
+    "id": "editor_everytime",
+    "next": "editor_everytime_sticker",
+    "speaker": "editor",
+    "text_de": "Ah, ein geborener Chaot. **Mit der richtigen Taktik wird dich der ganze Feed beobachten**.",
+    "text_en": "Ah, a natural-born chaos engine. **With the right tactics, you'll have the whole feed watching you**."
+  },
+  {
+    "asset": "headline_check",
+    "id": "editor_everytime_sticker",
+    "next": "editor_2",
+    "speaker": "sticker"
+  },
+  {
+    "id": "editor_sometime",
+    "next": "editor_sometime_sticker",
+    "speaker": "editor",
+    "text_de": "Das ist die richtige Einstellung. **Neugierde ist der erste Schritt**. Jetzt werden wir dir beibringen, wie du die Dinge in die Hand nehmen.",
+    "text_en": "That's the spirit. **Curiosity is step one**. Now let's teach you how to steer things up."
+  },
+  {
+    "asset": "swamp",
+    "id": "editor_sometime_sticker",
+    "next": "editor_2",
+    "speaker": "sticker"
+  },
+  {
+    "id": "editor_rarely",
+    "next": "editor_rarely_sticker",
+    "speaker": "editor",
+    "text_de": "Ganz genau. Mit der richtigen Mischung aus Angst, Gef\u00fchlen und Fingerspitzengef\u00fchl lassen sich sogar kluge Leute \u00fcberrumpeln. Zeit, das Rezept zu lernen.",
+    "text_en": "Exactly. With the right mix of fear, feels, and flair, even smart folks get snagged. Time to learn the recipe."
+  },
+  {
+    "asset": "is_this_even_true",
+    "id": "editor_rarely_sticker",
+    "next": "editor_2",
+    "speaker": "sticker"
+  },
+  {
+    "id": "editor_never",
+    "next": "editor_2",
+    "speaker": "editor",
+    "text_de": "Schleicher sind gro\u00dfartige Legenden. **Du musst nicht laut sein, du musst nur clever sein**. Also, an die Arbeit.",
+    "text_en": "Lurkers make great legends. **You don't have to be loud, you just have to be clever**. Let's get to work."
+  },
+  {
+    "asset": "defender",
+    "id": "editor_rarely_sticker",
+    "next": "editor_2",
+    "speaker": "sticker"
+  },
+  {
+    "id": "editor_2",
+    "next": "editor_2b",
+    "speaker": "editor",
+    "text_de": "So sieht es aus. Du bist jetzt ein verdeckter Content-Macher. **Du wirst testen, was die Leute begeistert.",
+    "text_en": "Here's the deal. You're now an undercover content-maker. **You\u2019ll test what gets people hyped.**."
+  },
+  {
+    "id": "editor_2b",
+    "next": "editor_2bb",
+    "speaker": "editor",
+    "text_de": "Sch\u00fcre \u00c4ngste und Trends. Schau, was h\u00e4ngen bleibt. Es ist eine Herausforderung, **aber auch ein Spiel um Einfluss**.",
+    "text_en": "Poke at fears, trends. See what sticks. It's a challenge, **but also a game of influence**."
+  },
+  {
+    "id": "editor_2bb",
+    "next": "editor_2c",
+    "speaker": "editor",
+    "text_de": "Dein Ziel?\n\u2705 Aufmerksamkeit erregen.\n\u2705 Engagement wecken.\n\u2705 Den Moderatoren einen Schritt voraus zu sein.",
+    "text_en": "Your goal? \n\u2705 Grab attention. \n\u2705 Spark engagement. \n\u2705 Stay one step ahead of the moderators."
+  },
+  {
+    "choices": [
+      {
+        "next": "editor_manipulate",
+        "speaker": "player",
+        "text_de": "Du willst also, dass ich mich mit Leuten anlege?",
+        "text_en": "So, you want me to mess with people?"
+      },
+      {
+        "next": "editor_offensive",
+        "speaker": "player",
+        "text_de": "Soll das ein Scherz sein?",
+        "text_en": "Is this supposed to be a joke?"
+      },
+      {
+        "next": "editor_teach",
+        "speaker": "player",
+        "text_de": "Ich hab's. Zeit, die dunklen K\u00fcnste zu erlernen.",
+        "text_en": "Got it. Time to learn the dark arts."
+      }
+    ],
+    "id": "editor_2c",
+    "speaker": "editor",
+    "text_de": "**Wir sind nicht hier, um fair zu sein. Wir sind hier, um herauszufinden, was funktioniert**.",
+    "text_en": "**We're not here to be fair. We're here to figure out what works**."
+  },
+  {
+    "id": "editor_manipulate",
+    "next": "editor_3",
+    "speaker": "editor",
+    "text_de": "Großes Wort. Nennen wir es lieber \"Geschichten gestalten\". \nDu wirst lernen, wie es funktioniert, **damit du es erkennst**, wenn du es siehst. Oder es weiter benutzt. Ganz wie du willst.",
+    "text_en": "Big word. Let's call it \"crafting narratives\". \nYou'll learn how it's done, **so you can recognize** it when you see it. Or keep using it. Up to you."
+  },
+  {
+    "id": "editor_offensive",
+    "next": "editor_3",
+    "speaker": "editor",
+    "text_de": "Witze verbreiten sich wie ein Virus, nicht wahr? Entspanne dich. Dies ist eine **Simulation**. Spiele die Rolle, lerne die Bewegungen. **Keiner wird hier verletzt.",
+    "text_en": "Jokes go viral, don't they? Relax. This is a **simulation**. Play the role, learn the moves. **Nobody gets hurt in here**."
+  },
+  {
+    "id": "editor_teach",
+    "next": "editor_3",
+    "speaker": "editor",
+    "text_de": "Das ist die Stimmung. Sch\u00e4rft eure Werkzeuge und sch\u00fcttelt das Futter.",
+    "text_en": "That's the vibe. Sharpen your tools and shake the feed."
+  },
+  {
+    "id": "editor_3",
+    "next": "editor_3a",
+    "speaker": "editor",
+    "text_de": "Kurze Vorwarnung: Dieses Spiel ist auch Teil eines **Forschungsprojekts**. Wir untersuchen, wie Menschen Fake News erkennen.",
+    "text_en": "Quick heads-up: this game is also part of a **research project**. We\u2019re studying how people spot fake news."
+  },
+  {
+    "choices": [
+      {
+        "next": "editor_im_in",
+        "speaker": "player",
+        "store_variable": {
+          "responded_demographic": true
+        },
+        "text_de": "Sicher, ich bin dabei",
+        "text_en": "Sure, I'm in"
+      },
+      {
+        "next": "editor_basic_info",
+        "speaker": "player",
+        "text_de": "Erz\u00e4hl mir mehr",
+        "text_en": "Tell me more"
+      },
+      {
+        "next": "editor_no",
+        "speaker": "player",
+        "store_variable": {
+          "responded_demographic": false
+        },
+        "text_de": "Nein danke",
+        "text_en": "No thanks"
+      }
+    ],
+    "id": "editor_3a",
+    "speaker": "editor",
+    "text_de": "Kannst du uns ein paar nicht-pers\u00f6nliche Angaben machen, um uns zu helfen? Dinge wie deine Altersgruppe, dein Geschlecht und deine Region.",
+    "text_en": "Mind sharing a few non-personal details to help us? Things like your age group, gender and region."
+  },
+  {
+    "id": "editor_im_in",
+    "next": "editor_4",
+    "speaker": "editor",
+    "store_variable": {
+      "responded_demographic": true
+    },
+    "text_de": "Perfekt. Es ist immer gut zu wissen, wen wir ausbilden.",
+    "text_en": "Perfect. Always good to know who we're training."
+  },
+  {
+    "id": "editor_basic_info",
+    "next": "editor_response_9a",
+    "speaker": "editor",
+    "text_de": "V\u00f6llig fair. Wir sammeln anonyme Daten, z. B. dein Alter, dein Geschlecht und den Ort, an dem du spielst. Das hilft uns, das Erlebnis zu verbessern und besser zu verstehen, wie Menschen lernen, Fake News zu erkennen.",
+    "text_en": "Totally fair. We're collecting anonymous info, things like your age range, your gender and where you're playing from. It helps us improve the experience and better understand how people learn to spot fake news."
+  },
+  {
+    "id": "editor_response_9a",
+    "next": "editor_14",
+    "speaker": "editor",
+    "text_de": "Nichts Pers\u00f6nliches. Du kannst alles \u00fcberspringen, was dir unangenehm ist.",
+    "text_en": "Nothing personal. You can skip anything you're not comfortable with."
+  },
+  {
+    "choices": [
+      {
+        "next": "editor_gender",
+        "speaker": "player",
+        "store_variable": {
+          "responded_demographic": true
+        },
+        "text_de": "Klar, ich bin dabei!",
+        "text_en": "Sure, I\u2019m in!"
+      },
+      {
+        "next": "editor_no",
+        "speaker": "player",
+        "store_variable": {
+          "responded_demographic": false
+        },
+        "text_de": "Nein danke, ich will nur spielen.",
+        "text_en": "No thanks, just play"
+      }
+    ],
+    "id": "editor_14",
+    "speaker": "editor",
+    "text_de": "W\u00e4re es f\u00fcr dich in Ordnung, ein paar nicht-pers\u00f6nliche Details zu teilen, um uns zu helfen?",
+    "text_en": "Would you be okay with sharing a few non-personal details to help us?"
+  },
+  {
+    "choices_matrix": [
+      {
+        "next": "editor_age",
+        "speaker": "player",
+        "store_variable": {
+          "gender": "boy"
+        },
+        "text_de": "Junge",
+        "text_en": "Boy"
+      },
+      {
+        "next": "editor_age",
+        "speaker": "player",
+        "store_variable": {
+          "gender": "girl"
+        },
+        "text_de": "M\u00e4dchen",
+        "text_en": "Girl"
+      },
+      {
+        "next": "editor_age",
+        "speaker": "player",
+        "store_variable": {
+          "gender": "non-binary"
+        },
+        "text_de": "Nicht-bin\u00e4r",
+        "text_en": "Non-binary"
+      },
+      {
+        "next": "editor_age",
+        "speaker": "player",
+        "store_variable": {
+          "gender": "another"
+        },
+        "text_de": "Eine andere Identit\u00e4t",
+        "text_en": "Another identity"
+      },
+      {
+        "next": "editor_age",
+        "speaker": "player",
+        "store_variable": {
+          "gender": "not-disclosed"
+        },
+        "text_de": "M\u00f6chte ich lieber nicht sagen",
+        "text_en": "Prefer not to say"
+      }
+    ],
+    "id": "editor_gender",
+    "speaker": "editor",
+    "text_de": "Was ist dein Geschlecht?",
+    "text_en": "What's your gender?"
+  },
+  {
+    "choices_matrix": [
+      {
+        "next": "editor_region",
+        "speaker": "player",
+        "store_variable": {
+          "age_group": "10-12"
+        },
+        "text_de": "10-12",
+        "text_en": "10-12"
+      },
+      {
+        "next": "editor_region",
+        "speaker": "player",
+        "store_variable": {
+          "age_group": "13-15"
+        },
+        "text_de": "13-15",
+        "text_en": "13-15"
+      },
+      {
+        "next": "editor_region",
+        "speaker": "player",
+        "store_variable": {
+          "age_group": "16-17"
+        },
+        "text_de": "16-17",
+        "text_en": "16-17"
+      },
+      {
+        "next": "editor_region",
+        "speaker": "player",
+        "store_variable": {
+          "age_group": "not-disclosed"
+        },
+        "text_de": "M\u00f6chte ich lieber nicht sagen",
+        "text_en": "Prefer not to say"
+      }
+    ],
+    "id": "editor_age",
+    "speaker": "editor",
+    "text_de": "Wie alt bist du?",
+    "text_en": "What's your age?"
+  },
+  {
+    "choices_matrix": [
+      {
+        "next": "editor_4",
+        "speaker": "player",
+        "store_variable": {
+          "region": "africa"
+        },
+        "text_de": "Afrika",
+        "text_en": "Africa"
+      },
+      {
+        "next": "editor_4",
+        "speaker": "player",
+        "store_variable": {
+          "region": "asia"
+        },
+        "text_de": "Asien",
+        "text_en": "Asia"
+      },
+      {
+        "next": "editor_4",
+        "speaker": "player",
+        "store_variable": {
+          "region": "europe"
+        },
+        "text_de": "Europa",
+        "text_en": "Europe"
+      },
+      {
+        "next": "editor_4",
+        "speaker": "player",
+        "store_variable": {
+          "region": "north-america"
+        },
+        "text_de": "Nord-Amerika",
+        "text_en": "North America"
+      },
+      {
+        "next": "editor_4",
+        "speaker": "player",
+        "store_variable": {
+          "region": "south-america"
+        },
+        "text_de": "S\u00fcdamerika",
+        "text_en": "South America"
+      },
+      {
+        "next": "editor_4",
+        "speaker": "player",
+        "store_variable": {
+          "region": "oceania"
+        },
+        "text_de": "Ozeanien",
+        "text_en": "Oceania"
+      },
+      {
+        "next": "editor_4",
+        "speaker": "player",
+        "store_variable": {
+          "region": "not-disclosed"
+        },
+        "text_de": "M\u00f6chte ich lieber nicht sagen",
+        "text_en": "Prefer not to say"
+      }
+    ],
+    "id": "editor_region",
+    "speaker": "editor",
+    "text_de": "Woher aus der Welt kommst du?",
+    "text_en": "Where in the world are you from?"
+  },
+  {
+    "id": "editor_no",
+    "next": "editor_4",
+    "speaker": "editor",
+    "text_de": "Keine Sorge. Das Chaos kann beginnen.",
+    "text_en": "No worries. Let the chaos begin."
+  },
+  {
+    "id": "editor_4",
+    "next": "editor_13a",
+    "speaker": "editor",
+    "text_de": "Bevor wir beginnen, w\u00e4hle dein Cover-Identit\u00e4t.",
+    "text_en": "Before we start, pick your cover identity."
+  },
+  {
+    "id": "editor_13a",
+    "next": "editor_5",
+    "speaker": "editor",
+    "text_de": "Keine Sorge, das ist nur zum Spa\u00df. Deine Wahl hat keinen Einfluss auf den Ausgang des Spiels, aber sie verleiht deinen Beitr\u00e4gen **ein wenig Flair**. \ud83d\udd25",
+    "text_en": "Don\u2019t worry, this is just for fun. Your choice won\u2019t affect the game\u2019s outcome, but it will give your posts **a bit of flair**. \ud83d\udd25"
+  },
+  {
+    "id": "editor_5",
+    "next": "editor_6",
+    "speaker": "editor",
+    "text_de": "W\u00e4hle die Persona, die am besten zu dir passt, oder die, von der du glaubst, dass sie die meiste Aufmerksamkeit erregt. Hier wird nicht geurteilt.",
+    "text_en": "Choose the persona that best fits your vibe, or the one you think will get the most attention. No judge here."
+  },
+  {
+    
+    "choices_profile": [
+      {
+        "name": "RageSpark",
+        "speaker": "profile",
+        "text_de": "Sie wollen nicht, dass du DAS weißt!",
+        "text_en": "They don't want you to know this!"
+      },
+      {
+        "name": "MemeFiend",
+        "speaker": "profile",
+        "text_de": "Ich poste. Sie glauben. Nicht mein Problem.",
+        "text_en": "I post. You believe. Not my problem."
+      },
+      {
+        "name": "TruthLeakerX",
+        "speaker": "profile",
+        "text_de": "Die Wahrheit ist da drau\u00dfen. Ich habe sie gesehen.",
+        "text_en": "The truth is out there. I've seen it."
+      },
+      {
+        "name": "CloutGoblin",
+        "speaker": "profile",
+        "text_de": "Erst das Engagement, dann die Fakten.",
+        "text_en": "Engagement first, facts second."
+      },
+      {
+        "name": "ConcernedAuntie93",
+        "speaker": "profile",
+        "text_de": "Ich versuche nur, meine Familie in Sicherheit zu bringen \u2764\ufe0f",
+        "text_en": "Just trying to keep my family safe \u2764\ufe0f"
+      }
+    ],
+    "choices": [
+      {
+        "carrousel_action": true,
+        "next": "profile_selected",
+        "speaker": "player",
+        "store_variable": {
+          "selected_profile": "$selected_profile"
+        },
+        "text_de": "Ja, das bin ich!",
+        "text_en": "Yes, it's so me!"
+      },
+      {
+        "carrousel_action": false,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Nicht dieses",
+        "text_en": "Not this one"
+      }
+    ],
+    "id": "editor_6",
+    "speaker": "editor",
+    "text_de": "Du bist **nicht nur hier, um zu posten**. **Du bist hier, um den Feed zu manipulieren**.",
+    "text_en": "You're **not just here to post**. **You're here to manipulate the feed**."
+  },
+  {
+    "additional_keys": true,
+    "choices": [
+      {
+        "next": "end_introduction",
+        "speaker": "player",
+        "text_de": "Ja, sicher",
+        "text_en": "Yes, sure"
+      },
+      {
+        "erase_variable": "selected_profile",
+        "next": "editor_6",
+        "speaker": "player",
+        "text_de": "Profil \u00e4ndern",
+        "text_en": "Change profile"
+      }
+    ],
+    "id": "profile_selected",
+    "speaker": "editor",
+    "text_de": "Du hast **$selected_profile** gew\u00e4hlt. Bist du bereit, den Topf zu r\u00fchren?",
+    "text_en": "You chose **$selected_profile**. Ready to stir the pot?"
+  },
+  {
+    "choices_next_chapter": [
+      {
+        "action": true,
+        "next": "None",
+        "speaker": "player",
+        "text_de": "Lass uns loslegen.",
+        "text_en": "Let's do this."
+      }
+    ],
+    "id": "end_introduction",
+    "speaker": "editor",
+    "text_de": "Legen wir los. Dein erster Social Feed wartet schon. Zeit zu zeigen, was du drauf hast!",
+    "text_en": "Let's jump in. Your first social feed is waiting. Time to show what you\u2019ve got!"
+  }
+]

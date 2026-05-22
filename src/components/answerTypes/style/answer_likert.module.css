@@ -1,0 +1,45 @@
+.choices {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 10px;
+}
+.upperChoices{
+  padding: 10px 0px;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  box-sizing: border-box;
+  flex-wrap: wrap;
+}
+.choiceButton:hover {
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+.lowerChoices{
+  padding: 0px 20px;
+  width: 100%;
+  display: flex;
+  justify-content: end;
+  align-items: start;
+  flex-wrap: wrap;
+  box-sizing: border-box;
+}
+.prefernotButton{
+  font-size: medium;
+  color: var(--white-color);
+  font-weight: bolder;
+  padding: 12px 20px;
+  box-sizing: border-box;
+  border-radius: 4px;
+  background: var(--primary-color);
+  text-align: center;
+  box-sizing: border-box;
+  border: none;
+  transition: 0.4s;
+}
+.prefernotButton:hover{
+  color: var(--primary-color);
+  background: var(--white-color);
+  cursor: pointer;
+}
+

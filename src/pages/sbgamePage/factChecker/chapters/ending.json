@@ -1,0 +1,143 @@
+[
+  {
+    "id": "start",
+    "next": "final_2",
+    "speaker": "editor",
+    "text_de": "Du hast es geschafft! Danke f\u00fcrs Spielen **Wolpertinger Social**",
+    "text_en": "You Made It! Thanks for playing **Wolpertinger Social**"
+  },
+  {
+    "id": "final_2",
+    "next": "final_3",
+    "speaker": "editor",
+    "text_de": "Du bist Ger\u00fcchten auf den Grund gegangen, bist Verschw\u00f6rungen ausgewichen und hast den Durchblick behalten, wenn es brenzlig wurde.",
+    "text_en": "You sifted through rumors, dodged conspiracies, and stayed sharp when things got weird."
+  },
+  {
+    "id": "final_3",
+    "next": "final_5",
+    "speaker": "editor",
+    "text_de": "Ganz gleich, ob du einen \"falschen Experten\" befragt hast oder diese hinterh\u00e4ltigen emotionalen Tricks durchschaut haben, Du hast gerade Ihre F\u00e4higkeiten zum kritischen Denken gesch\u00e4rft.",
+    "text_en": "Whether you questioned a \"fake expert\" or spotted those sneaky emotional tricks, you just leveled up your critical thinking skills."
+  },
+  {
+    "id": "final_5",
+    "next": "final_6",
+    "speaker": "editor",
+    "text_de": "Aber **das ist nicht nur ein Spiel**.",
+    "text_en": "But **this isn\u2019t just a game**."
+  },
+  {
+    "id": "final_6",
+    "next": "final_6a",
+    "speaker": "editor",
+    "text_de": "Der n\u00e4chste Beitrag, den du siehst? Der n\u00e4chste Kommentar-Krieg? Die n\u00e4chste \"Wahrheitsbombe\"?",
+    "text_en": "The next post you see? The next comment war? The next \"truth bomb\"?"
+  },
+  {
+    "id": "final_6a",
+    "next": "final_7",
+    "speaker": "editor",
+    "text_de": "**Du wirst bereit sein**.",
+    "text_en": "**You\u2019ll be ready**."
+  },
+  {
+    "asset": "leveled_up",
+    "id": "final_7",
+    "next": "final_end",
+    "speaker": "sticker"
+  },
+  {
+    "id": "final_end",
+    "next": "summary",
+    "speaker": "editor",
+    "text_de": "Denn jetzt **bl\u00e4tterst du nicht mehr nur, sondern denkt**.",
+    "text_en": "Because now, **you don\u2019t just scroll \u2014 you think**."
+  },
+  {
+    "choices_next_chapter": [
+      {
+        "action": false,
+        "choice_urls": "/",
+        "speaker": "player",
+        "text_de": "Geh zu der Startseite!",
+        "text_en": "Go to the home page!"
+      }
+    ],
+    "id": "summary",
+    "speaker": "summary",
+    "summary_de": {
+      "CautiousExplorer": {
+        "description": "Du bist vorsichtig, aber nicht verschlossen. Du prüfst lieber alles doppelt, bevor du etwas glaubst.",
+        "message": "Neugierig bleiben und hinterfragen – genau so bleibt man wachsam.",
+        "name": "Der Vorsichtige Entdecker",
+        "short_explanation": "Offen, aber kritisch – du lässt dich nicht so leicht täuschen."
+      },
+      "CuriousBeliever": {
+        "description": "Du bist neugierig und lässt dich schnell faszinieren. Wenn etwas überzeugend klingt, hörst du genauer hin.",
+        "message": "Neugier ist stark – vergiss nicht, manchmal einen Schritt zurückzutreten.",
+        "name": "Der Neugierige Gläubige",
+        "short_explanation": "Du glaubst gerne, bleibst aber offen für neue Infos."
+      },
+      "GullibleSharer": {
+        "description": "Du vertraust schnell und teilst lieber einmal zu viel als zu wenig – vor allem, wenn es wie echte News aussieht.",
+        "message": "Nicht alles, was wie Wahrheit aussieht, ist auch welche.",
+        "name": "Der Leichtgläubige Teiler",
+        "short_explanation": "Schnell überzeugt – aber Vorsicht vor Fake News."
+      },
+      "SharpEyedAnalyst": {
+        "description": "Du bleibst cool, auch wenn die Schlagzeilen laut schreien. Du prüfst Fakten, bevor du glaubst.",
+        "message": "Deine Skepsis schützt dich – bleib kritisch.",
+        "name": "Der Scharfsichtige Analytiker",
+        "short_explanation": "Du lässt dich nicht so leicht austricksen."
+      },
+      "uncategorized": {
+        "description": "Du passt in keine klare Schublade – manchmal skeptisch, manchmal offen, aber immer neugierig.",
+        "message": "Dein Blickwinkel ist vielseitig – das macht dich schwer einschätzbar.",
+        "name": "Der Unkategorisierte",
+        "short_explanation": "Mal kritisch, mal überzeugt – aber immer interessiert."
+      },
+      "header": "Dein Profil:",
+      "question1": "Wie groß ist die Chance, dass du glaubst, der Wolpertinger ist echt?",
+      "question2": [
+        "Du hast ",
+        " Posts erstellt, um andere zu überzeugen! Aber hast du dich selbst überzeugt?"
+      ],
+      "text": "Schlagzeilen"
+    },
+    "summary_en": {
+      "CautiousExplorer": {
+        "answer_q1": "Not sure \u2014 sometimes you\u2019d believe it, sometimes you\u2019d doubt. You keep both doors open.",
+        "answer_q2": "Asking is better than assuming.",
+        "name": "The Cautious Explorer"
+      },
+      "CuriousBeliever": {
+        "answer_q1": "Quite possible \u2014 unusual details and convincing images make you pause and consider the Wolpertinger.",
+        "answer_q2": "Look closer \u2014 not everything is as it seems.",
+        "name": "The Curious Believer"
+      },
+      "GullibleSharer": {
+        "answer_q1": "Pretty high \u2014 if it looks like news, you\u2019re inclined to trust it.",
+        "answer_q2": "If it\u2019s too shocking to be true\u2026 maybe it isn\u2019t.",
+        "name": "The Gullible Sharer"
+      },
+      "MixedScanner": {
+        "answer_q1": "Uncertain \u2014 some headlines nudged you toward belief, others left you skeptical.",
+        "answer_q2": "Between doubt and belief lies growth.",
+        "name": "The Mixed Scanner"
+      },
+      "SharpEyedAnalyst": {
+        "answer_q1": "Low \u2014 emotional hooks and conspiracies don\u2019t sway you; the Wolpertinger doesn\u2019t pass your test.",
+        "answer_q2": "Trustworthiness is your compass.",
+        "name": "The Sharp-Eyed Analyst"
+      },
+      "header": "Your profile:",
+      "question1": "What are the chances you'd believe the Wolpertinger is real?",
+      "question2": [
+        "You have posted ",
+        " posts to persuade others! But have you persuaded yourself?"
+      ],
+      "text": "Headlines"
+    }
+  }
+]

@@ -1,0 +1,294 @@
+/* BOX */
+@keyframes headerPopBox {
+  0%   { opacity: 0; transform: translateY(50px) scale(0.86); filter: blur(3px); }
+  60%  { opacity: 1; transform: translateY(-5px) scale(1.04); filter: blur(0.5px); }
+  100% { opacity: 1; transform: translateY(0) scale(1); filter: blur(0); }
+}
+.boxModeSelector{
+  -webkit-box-shadow: 0px 0px 20px -5px rgba(66, 68, 90, 1);
+  -moz-box-shadow: 0px 0px 20px -5px rgba(66, 68, 90, 1);
+  box-shadow: 0px 0px 20px -5px rgba(66, 68, 90, 1);
+  padding: 28px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-radius: 5px;
+  /* background: white; */
+  background: rgba(44, 62, 80, 0.85);
+  animation: headerPopBox 700ms var(--hdelay, 0ms) forwards;
+  /* animation: floatBackgroundSafe 3s ease-in-out infinite; */
+  z-index: 3;
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  color: #fffcfc;
+
+  opacity: 0;
+  margin-bottom: 30px;
+}
+.callToActionBox{
+  font-size: 26px;
+  font-weight: 600;
+  margin: 15px 0 25px 0;
+  text-align: center;
+  width: 100%;
+  padding: 0px 20px;
+  box-sizing: border-box;
+  max-width: 505px;
+}
+.subCallToActionBox{
+  font-size: 18px;
+  color: #f2f2f2;
+  opacity: 0.9;
+  font-weight: 600;
+  margin: 0px 0 25px 0;
+  text-align: center;
+  width: 100%;
+  box-sizing: border-box;
+  max-width: 450px;
+}
+.gameModesContainer{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.optionGame{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 30px 50px;
+  margin: 5px 10px;
+  gap: 22px;
+  border: 4px solid rgba(16, 16, 16, 0.4);
+  border-radius: 5px;
+  box-shadow: 0px 0px 24px -15px rgba(66, 68, 90, 1);
+  transition: 0.4s;
+  position: relative;
+  outline: none;
+  -webkit-tap-highlight-color: transparent;
+  cursor: pointer;
+}
+.circleSelected{
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  background: #979af7;
+  position: absolute;
+  right: -15px;
+  bottom: -15px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: 0.4s;
+
+  transform: scale(0.4);
+  opacity: 0;
+}
+.circleSelected::before{
+  content: "";
+  display: inline-block;
+  transform: rotate(45deg);
+  height: 12px;
+  width: 5px;
+  border-bottom: 3px solid #ffffff;
+  border-right: 3px solid #ffffff;
+  margin-bottom: 4px;
+}
+.activeCircleSelected{
+  transform: scale(0.8);
+  opacity: 1;
+}
+.imageOptionGame{
+  width: 135px;
+  height: 135px;
+  object-fit: cover;
+  object-position: center;
+}
+.textOptionGame{
+  margin: 0;
+  padding: 0;
+  text-align: center;
+  font-weight: 600;
+  font-size: 20px;
+}
+.settingsMainCon{
+  gap: 16px;
+  display: flex;
+  align-items: end;
+  flex-direction: column;
+}
+.settingsItem{
+  gap: 16px;
+  border: 4px solid rgba(16, 16, 16, 0.4);
+  border-radius: 5px;
+  box-shadow: 0px 0px 24px -15px rgba(66, 68, 90, 1);
+  display: flex;
+  padding: 15px 25px;
+  position: relative;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  width: 405px;
+  max-width: 405px;
+  flex-wrap: wrap;
+}
+.settingsItemName{
+  width: 100%;
+  text-align: start;
+  font-size: 22px;
+  color: #fffcfc;
+  display: flex;
+  justify-content: space-between;
+}
+.settingsItemContainer{
+  display: flex;
+  justify-content: start;
+  flex-wrap: wrap;
+  width: 100%;
+  align-items: center;
+  gap: 12px;
+}
+.noAnswerContainer{
+  width: 100%;
+  gap: 12px;
+  display: flex;
+  justify-content: end;
+  width: 100%;
+  align-items: center;
+}
+.settingsItemContainerChoice{
+  background: rgba(0, 0, 0, 0.1);
+  padding: 12px 8px;
+  border: 3px solid rgba(16, 16, 16, 0.1);
+  border-radius: 5px;
+  min-width: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  font-size: 18px;
+  transition: 0.4s;
+  flex: 1 1 30%; /* Up to 4 items per row */
+  box-sizing: border-box;
+  min-width: 30%;
+  height: 55px;
+  cursor: pointer;
+  outline: none;
+  -webkit-tap-highlight-color: transparent;
+}
+.settingsChoiceAge{
+  height: 100px;
+  padding: 12px 12px;
+  font-size: 20px;
+}
+.settingAgeIcon{
+  opacity: 0.4;
+  object-fit: cover;
+  height: 75%;
+  position: absolute;
+  z-index: -1;
+  filter: blur(1px) invert(40%);
+}
+.settingsItemContainerChoice:hover{
+  border-color:#d9d9ff;
+}
+.buttonExplanationBox{
+  padding: 15px 25px;
+  color: rgba(0, 0, 0, 0.7);
+  height: 20px;
+  width: 100px;
+  background: #979af7;
+  box-sizing: content-box;
+  border-radius: 5px;
+  border: none;
+  font-size: 18px;
+  z-index: 1;
+  margin: 0px;
+  cursor: pointer;
+}
+.activeMode{
+  border-color:#d9d9ff;
+  box-shadow: 0px 0px 28px -14px rgba(66, 68, 90, 1);
+}
+.activeMode .circleSelected{
+  transform: scale(0.8) !important;
+  opacity: 1 !important;
+}
+.settingItemIcon{
+  height: 30px;
+  object-fit: cover;
+  object-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  opacity: 0.9;
+  filter: invert(100%);
+  -webkit-filter: invert(100%);
+}
+
+
+@media only screen and (max-width: 650px) {
+  .boxModeSelector{
+    width: 500px;
+  }
+  .settingsMainCon{
+    width:  100%;
+    max-width:  100%;
+    box-sizing: border-box;
+    padding: 0px 0px;
+  }
+  .settingsItem{
+    gap: 18px;
+  }
+  .settingsItemContainer{
+    gap: 12px;
+  }
+  .settingsItemContainerChoice{
+    flex: 1 1 44%; /* Up to 4 items per row */
+    box-sizing: border-box;
+    min-width: 40%;
+    height: 55px;
+  }
+  .callToActionBox{
+    font-size: 24px;
+    font-weight: 600;
+    margin: 12px 0 18px 0;
+    text-align: center;
+    width: 100%;
+    padding: 0px 6px;
+    box-sizing: border-box;
+    max-width: 505px;
+  }
+  .subCallToActionBox{
+    font-size: 16px;
+    color: #f2f2f2;
+    opacity: 0.9;
+    font-weight: 600;
+    margin: 0px 0 18px 0;
+    padding: 0px 4px;
+    text-align: center;
+    width: 100%;
+    box-sizing: border-box;
+    max-width: 450px;
+  }
+}
+
+@media only screen and (max-width: 550px) {
+  .boxModeSelector{
+    width: calc(100vw - 40px);
+  }
+  .boxModeSelector{
+    padding: 15px;
+    margin-bottom: 20px;
+  }
+  .settingsItem{
+    gap: 12px;
+    box-sizing: border-box;
+    padding: 12px 18px;
+    width: 100%;
+    flex-wrap: wrap;
+  }
+
+}

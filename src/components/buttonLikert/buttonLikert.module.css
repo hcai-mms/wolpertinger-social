@@ -1,0 +1,126 @@
+/* Connected buttons */
+.choiceItem{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: 0.2s;
+  flex: 1 1 20%;
+  min-width: 20%;
+  box-sizing: border-box;
+  margin: 40px 0px;
+}
+.choiceButtonWrapper{
+  background: none;
+  outline: none;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.choiceButtonWrapper:hover .choiceButton{
+  opacity: 1;
+}
+.choiceButtonWrapper:hover .background_paragraphButton{
+  opacity: 1;
+}
+
+.choiceButton{
+  padding: 15px 35px;
+  cursor: pointer;
+  border: none;
+  background-color: #ff8212;
+  box-sizing: border-box;
+  min-width: 27%;
+  border-radius: 15px 15px 0px 0;
+  transition: 0.3s;
+  flex: 1 1 23%; /* Up to 4 items per row */
+  margin: 5px;
+  font-size: 13px;
+  opacity: 0.9;
+  margin-bottom: 0;
+}
+.imageButton{
+  /* height: 55px; */
+  width: 55px;
+  object-fit: cover;
+  overflow: hidden;
+}
+
+/* Buttons not black */
+.paragraphButton{
+  font-size: medium;
+  color: white;
+  font-weight: bolder;
+  padding: 12px 4px;
+  box-sizing: border-box;
+  border-radius: 0px  0px 15px 15px;
+  transition: 0.3s;
+
+  width: 125px;
+  text-align: center;
+  backdrop-filter: blur(3px);
+  -webkit-backdrop-filter: blur(3px);
+  margin-top: 0;
+  
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  font-size: 13px;
+}
+
+.background_paragraphButton{
+  width: 100%;
+  height: 100%;
+  opacity: 0.7;
+  z-index: -1;
+  position: absolute;
+  transition: 0.3s;
+}
+
+
+/* Colors for different buttons */
+.key1{
+  background: #ff8212;
+}
+.key2{
+  background: #ffc46f;
+}
+.key3{
+  background: #ffbef2;
+}
+.key4{
+  background: #da9dff;
+}
+.key5{
+  background: #0faa58;
+}
+
+
+
+
+/* phones */
+@media only screen and (max-width: 650px) {
+  .choiceButton{
+    padding: 10px 15px;
+
+    min-width: 27%;
+
+
+    flex: 1 1 23%; /* Up to 4 items per row */
+    margin: 0;
+  }
+  .imageButton{
+    width: 8vw;
+  }
+  .paragraphButton{
+    padding: 5px 15px;
+    width: calc(8vw + 30px);
+    box-sizing: border-box;
+    font-size: 12px;
+  }
+}

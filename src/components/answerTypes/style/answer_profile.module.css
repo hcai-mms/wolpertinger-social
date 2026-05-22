@@ -1,0 +1,152 @@
+.carrousel_inner_con{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding: 30px 0px;
+  z-index: -10;
+  opacity: 0;
+  width: 0px;
+  box-sizing: border-box;
+  height: 400px;
+  transition: width 0.3s, opacity 0.1s ease-in;
+}
+.image{
+  object-fit: cover;
+  object-position: center;
+  height: 250px;
+  width: 250px;
+  border-radius: 50%;
+}
+.activeClass{
+  opacity: 1;
+  z-index: 1;
+  width: 460px;
+  transition: width 0.3s, opacity 0.3s ease-in;
+}
+.name{
+  font-size: calc(18px * var(--text-size));
+  color: #3f29a1;
+  font-weight: bold;
+  margin: 15px;
+  width: 400px;
+  align-items: center;
+  text-align: center;
+  box-sizing: border-box;
+}
+.slogan{
+  margin: 0px;
+  width: 100%;
+  align-items: center;
+  text-align: center;
+  box-sizing: border-box;
+  padding: 0 10px;
+  width: 400px;
+  font-size: calc(16px * var(--text-size));
+}
+.center{
+  display: flex;
+  margin: 120px;
+  align-items: center;
+  flex-direction: column;
+}
+
+.carrousel_outer{
+  display: flex;
+  padding: 15px;
+  border-radius: 10px;
+  justify-content: center;
+  align-items: center;
+  align-self: center;
+  /* background: var( --speaker-color); */
+  background: var(--primary-color);
+}
+.carrousel{
+  display: flex;
+  width: 100%;
+  border-radius: 10px;
+  justify-content: center;
+  align-items: center;
+  align-self: center;
+  position: relative;
+  width: 460px;
+  /* This is a part for free repeating pattern */
+  background-image: radial-gradient(#c2c3cd 1px, transparent 1px), radial-gradient(#a7a9d0 1px, var( --speaker-color) 1px);
+  /* background-image: radial-gradient(#444cf7 0.5px, transparent 0.5px), radial-gradient(#444cf7 0.5px, #e5e5f7 0.5px); */
+  background-size: 20px 20px;
+  background-position: 0 0, 10px 10px;
+  /* This is a part for free repeating pattern */
+
+  
+  
+}
+.carrousel_inner_con{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding: 30px 0px;
+  z-index: -10;
+  opacity: 0;
+  width: 0px;
+  box-sizing: border-box;
+  height: 400px;
+  transition: width 0.3s, opacity 0.1s ease-in;
+}
+.image{
+  object-fit: cover;
+  object-position: center;
+  height: 250px;
+  width: 250px;
+  border-radius: 50%;
+}
+.activeClass{
+  opacity: 1;
+  z-index: 1;
+  width: 460px;
+  transition: width 0.3s, opacity 0.3s ease-in;
+}
+
+.center{
+  display: flex;
+  justify-content: center;
+  margin: 120px 0;
+  overflow: hidden;
+  padding-bottom: 5px;
+}
+
+/* phones */
+@media only screen and (max-width: 650px) {
+  .activeClass{
+    width: 100%;
+  }
+  .carrousel{
+    width: 100%;
+  }
+  .carrousel_outer{
+    padding: 15px;
+    width: 85%;
+  }
+  .image{
+    height: 68%;
+    width: auto;
+  }
+  .carrousel_inner_con{
+    height: 400px;
+    justify-content: space-around;
+    padding: 35px 0px;
+    box-sizing: border-box;
+  }
+  .center{
+    display: flex;
+    justify-content: center;
+    margin: 30px 0;
+    padding-bottom: 5px;
+  }
+  .slogan{
+    width: 250px;
+  }
+  .name{
+    width: 250px;
+  }
+}

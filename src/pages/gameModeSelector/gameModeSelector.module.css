@@ -1,0 +1,538 @@
+/* ========== VIEWPORT CONTAINER ========== */
+.wrapper {
+  --phoneW: clamp(260px, 28vw, 520px);
+  width: 100%;
+  min-height: 100vh;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  padding: clamp(20px, 4vw, 60px);
+  background-color: #101010;
+  overflow: hidden;
+}
+/* ========== SAFE ARTBOARD SIZING (NO iOS CROPPING) ========== */
+:root { --vh: 100vh; }
+@supports (height: 100dvh) { :root { --vh: 100dvh; } }
+
+:root{
+  /* scene scale: 1 = max that fits; lower on phones below */
+  --heroScale: 1.1;
+
+  /* base ratio 9:16 — change if your artwork differs */
+  --heroH: calc(min(var(--vh), 100vw * 16 / 9) * var(--heroScale));
+  --heroW: calc(var(--heroH) * 9 / 16);
+
+  /* unified pin vertical tweak (final knob, per-breakpoint below) */
+  --pinExtraVH: 0vh;
+}
+
+/* vertical gutter around centered artboard (top and bottom) */
+:root { --heroPadVH: calc((var(--vh) - var(--heroH)) / 2); }
+
+@keyframes floatBackgroundSafe {
+  0%, 100% { transform: translate(-50%, -50%) translateY(0); }
+  50%      { transform: translate(-50%, -50%) translateY(-1.2vh); }
+}
+
+/* ========== PINS ARTBOARD (centered, proportional) ========== */
+.modePinsOverHero {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  width: var(--heroW);
+  height: var(--heroH);
+  transform: translate(-50%, -50%);
+  aspect-ratio: var(--art-ratio, 9/16);
+  z-index: 2;
+  pointer-events: none;
+
+  /* base pin layout (relative to artboard) */
+  --ts-left: 36%;
+  --ts-top:  50%;
+  --ts-w:    26%;
+  --ch-left: 64%;
+  --ch-top:  50%;
+  --ch-w:    26%;
+
+  /* auto offset: keep pins below header based on available gutter */
+  --pinAutoVH: clamp(0vh, calc(var(--heroPadVH) * 0.9), 8vh);
+  --pinTotalVH: calc(var(--pinAutoVH) + var(--pinExtraVH));
+
+  /* global pin scaling (2 = double size) */
+  --pinScale: 2;
+}
+
+/* positioned wrapper that aligns PNG + hitbox + label */
+.pinWrap {
+  margin-top: 120px;
+  opacity: 0.5;
+  z-index: 2;
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  display: grid;
+  grid-template-rows: max-content max-content;
+  justify-items: center;
+  align-items: start;
+  pointer-events: none; /* inner button re-enables */
+  animation: floatButtons 5s ease-in-out infinite;
+}
+
+@keyframes floatButtons {
+  0%, 100% { transform: translate(-50%, -50%) translateY(0); }
+  50%      { transform: translate(-50%, -50%) translateY(-1vh); }
+}
+
+/* per-pin placement + width (relative to artboard; scaled) */
+.pinTruth {
+  left: var(--ts-left);
+  top:  calc(var(--ts-top) + var(--pinTotalVH));
+  width: calc(var(--ts-w) * var(--pinScale));
+}
+.pinChaos {
+  left: var(--ch-left);
+  top:  calc(var(--ch-top) + var(--pinTotalVH));
+  width: calc(var(--ch-w) * var(--pinScale));
+}
+
+/* PNG fills wrapper */
+.pinImg {
+  grid-row: 1;
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  user-select: none;
+  pointer-events: none;
+  opacity: 0;
+  animation: slideUpPin 1000ms cubic-bezier(.22,.61,.36,1) var(--delay, 500ms) forwards;
+}
+
+@keyframes slideUpPin {
+  0%   { opacity: 0; transform: translateY(12vh); }
+  60%  { opacity: 1; transform: translateY(-6px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+/* HIT AREAS (match PNG region, touch-friendly) */
+.pinHit {
+  position: absolute;
+  /* defaults for left pin; override per pin below */
+  --t: 70%; --r: 55%; --b: 1%; --l: 5%;
+  top: var(--t); right: var(--r); bottom: var(--b); left: var(--l);
+  background: rgba(255,255,255,0);
+  border: 0;
+  cursor: pointer;
+  pointer-events: auto;
+
+  /* generous tap targets that scale with viewport */
+  min-width:  max(24vmin, calc(24vmin * (var(--pinScale) / 1.2)));
+  min-height: max(14vmin, calc(14vmin * (var(--pinScale) / 1.2)));
+}
+
+/* per-pin hitbox insets */
+.pinTruth .pinHit { --t: 72%; --r: 55%; --b: 0%; --l: 0%; }
+.pinChaos .pinHit { --t: 72%; --r: 0%;  --b: 0%; --l: 52%; }
+
+@media (max-width: 650px) {
+  .pinChaos .pinHit { --t: 60%; --r: 8%; --b: 8%; --l: 50%; }
+}
+
+/* LABELS (sit under PNG, centered; safe wrapping) */
+.pinLabel {
+  grid-row: 2;
+  position: relative;
+  max-inline-size: 92%;
+  overflow-wrap: anywhere;
+  text-align: center;
+  font-size: clamp(12px, 1.9vw, 18px);
+  line-height: 1.2;
+  color: #fff;
+  text-shadow: 0 2px 6px rgba(0,0,0,.6);
+  margin-top: clamp(6px, 1.2vw, 12px);
+  pointer-events: none;
+  opacity: 0;
+  animation: slideUpPinLabel 1000ms cubic-bezier(.22,.61,.36,1) var(--delay, 500ms) forwards;
+  transform: translateX(var(--labelShiftX, 0));
+}
+
+@keyframes slideUpPinLabel {
+  0%   { opacity: 0; transform: translateX(var(--labelShiftX, 0)) translateY(12vh); }
+  60%  { opacity: 1; transform: translateX(var(--labelShiftX, 0)) translateY(-6px); }
+  100% { opacity: 1; transform: translateX(var(--labelShiftX, 0)) translateY(0); }
+}
+
+/* gentle, viewport-safe label nudges */
+:root {
+  --labelShiftDesktopL: -2vmin;   /* Truth Seeker */
+  --labelShiftDesktopR:  2vmin;   /* Chaos Mode  */
+}
+.pinTruth { --labelShiftX: var(--labelShiftDesktopL); }
+.pinChaos { --labelShiftX: var(--labelShiftDesktopR); }
+
+@media (max-width: 1024px) { /* tablets: smaller nudges */
+  :root { --labelShiftDesktopL: -1.2vmin; --labelShiftDesktopR: 1.2vmin; }
+}
+@media (max-width: 650px) {  /* phones: center */
+  :root { --labelShiftDesktopL: 0vmin; --labelShiftDesktopR: 0vmin; }
+}
+
+/* responsive tweaks for narrow phones */
+@media (max-width: 650px) {
+  .wrapper { padding: 40px; }
+}
+@media (max-width: 550px) {
+  .wrapper { padding: 20px; min-height: 100vh; height: auto; }
+}
+
+/* ========== MISC ANIM / STATES ========== */
+.disappearBox {
+  opacity: 0;
+  transform: scale(0.92);
+  transition: opacity 220ms ease, transform 220ms ease;
+}
+@media (prefers-reduced-motion: reduce) {
+  .pinImg { animation: none; opacity: 1; }
+  .pinLabel { animation: none; opacity: 1; }
+  .disappearBox { transition: none; }
+}
+
+/* ========== PHONE-SPECIFIC SCENE SIZE & PINS ========== */
+@media (max-width: 650px) {
+  :root { --heroScale: 0.92; }           /* smaller bg on phones */
+  .modePinsOverHero { --pinExtraVH: 10vh; } /* push pins a bit down */
+}
+@media (max-width: 420px) {
+  :root { --heroScale: 0.90; }           /* very small phones */
+  .modePinsOverHero { --pinExtraVH: 5vh; }
+}
+
+/* ========== TABLET & DESKTOP: BIGGER + LOWER PINS ========== */
+@media (min-width: 651px) and (max-width: 1024px) {   /* tablets */
+  .modePinsOverHero { --pinExtraVH: 6vh; }            /* lower */
+}
+@media (min-width: 1025px) {                          /* desktops */
+  .modePinsOverHero { --pinExtraVH: 10vh; }
+}
+
+/* ===== CSS-only labels (unchanged) ===== */
+.pinLabel { display: none !important; }
+:root { --labelGap: 1.6vmin; }
+@keyframes slideUpPinLabel {
+  0%   { opacity: 0; transform: translateX(calc(-50% + var(--labelShiftInline, 0))) translateY(12vh); }
+  60%  { opacity: 1; transform: translateX(calc(-50% + var(--labelShiftInline, 0))) translateY(-6px); }
+  100% { opacity: 1; transform: translateX(calc(-50% + var(--labelShiftInline, 0))) translateY(0); }
+}
+@media (max-width: 1024px) {
+  .pinTruth { --labelShiftInline: -11vmin; }
+  .pinChaos { --labelShiftInline:  11vmin; }
+}
+@media (max-width: 650px) {
+  .pinTruth, .pinChaos { --labelShiftInline: 0vmin; }
+  :root { --labelGap: 1.2vmin; }
+}
+.pinWrap::after { content: var(--labelText, ""); }
+.pinTruth { --labelText: "Truth Seeker"; }
+.pinChaos { --labelText: "Chaos Mode"; }
+@media (max-width: 650px) {
+  :root { --tsLabelShiftPhone: -11vmin; --chLabelShiftPhone: 11vmin; --labelGapPhone: 1.4vmin; }
+  .pinTruth { --labelShiftInline: var(--tsLabelShiftPhone); }
+  .pinChaos { --labelShiftInline: var(--chLabelShiftPhone); }
+  .pinWrap::after { top: calc(100% + var(--labelGapPhone)); }
+}
+
+/* === Smaller clickable areas (override) === */
+@media (min-width: 1025px) {
+  .pinTruth .pinHit { --t: 78%; --r: 60%; --b: 4%; --l: -2%; }
+  .pinChaos .pinHit { --t: 78%; --r: 10%; --b: 4%; --l: 50%; }
+  .pinHit { min-width: 16vmin; min-height: 9vmin; }
+}
+@media (min-width: 651px) and (max-width: 1024px) {
+  .pinTruth .pinHit { --t: 76%; --r: 58%; --b: 3%; --l: 3%; }
+  .pinChaos .pinHit { --t: 76%; --r: 8%;  --b: 3%; --l: 54%; }
+  .pinHit { min-width: 18vmin; min-height: 10vmin; }
+}
+@media (max-width: 650px) {
+  .pinTruth .pinHit { --t: 74%; --r: 60%; --b: 2%; --l: -10%; }
+  .pinChaos .pinHit { --t: 74%; --r: 20%;  --b: 2%; --l: 40%; }
+  .pinHit { min-width: 32vmin; min-height: 18vmin; }
+}
+
+@media (max-width: 650px) {
+  .modePinsOverHero { --pinExtraVH: -3.5vh; }
+  .pinTruth { --ts-top: 55%; }
+  .pinChaos { --ch-top: 55%; }
+}
+@media (min-width: 1025px) {
+  .modePinsOverHero { --pinExtraVH: -2.5vh; }
+  .pinTruth { --ts-top: 55%; }
+  .pinChaos { --ch-top: 55%; }
+}
+
+/* default (desktop & tablet) */
+.pinTruth, .pinChaos { --labelGap: 0.4vmin; }
+@media (max-width: 650px) {
+  .pinTruth, .pinChaos { --labelGap: 0.6vmin; }
+}
+.pinWrap::after { top: calc(100% + var(--labelGap, 0.8vmin)); }
+
+@keyframes headerPop {
+  0%   { opacity: 0; transform: translate(-50%, -50%) scale(0.86); filter: blur(3px); }
+  60%  { opacity: 1; transform: translate(-50%, -50%) scale(1.04); filter: blur(0.5px); }
+  100% { opacity: 1; transform: translate(-50%, -50%) scale(1); filter: blur(0); }
+}
+.boxModeSelector{
+  -webkit-box-shadow: 0px 0px 20px -5px rgba(66, 68, 90, 1);
+  -moz-box-shadow: 0px 0px 20px -5px rgba(66, 68, 90, 1);
+  box-shadow: 0px 0px 20px -5px rgba(66, 68, 90, 1);
+  padding: 28px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-radius: 5px;
+  /* background: white; */
+  background: rgba(44, 62, 80, 0.85);
+  animation: headerPopBox 700ms var(--hdelay, 0ms) forwards;
+  /* animation: floatBackgroundSafe 3s ease-in-out infinite; */
+  z-index: 3;
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  color: #fffcfc;
+
+  opacity: 0;
+}
+
+@keyframes headerPopBox {
+  0%   { opacity: 0; transform: translateY(50px) scale(0.86); filter: blur(3px); }
+  60%  { opacity: 1; transform: translateY(-5px) scale(1.04); filter: blur(0.5px); }
+  100% { opacity: 1; transform: translateY(0) scale(1); filter: blur(0); }
+}
+
+.disappearBox{
+    opacity: 0;
+    transform: scale(0.5);
+}
+.callToActionBox{
+  font-size: 26px;
+  font-weight: 600;
+  margin: 15px 0 25px 0;
+  text-align: center;
+  width: 100%;
+  padding: 0px 20px;
+  box-sizing: border-box;
+  max-width: 505px;
+
+}
+.subCallToActionBox{
+  font-size: 18px;
+  color: #f2f2f2;
+  opacity: 0.9;
+  font-weight: 600;
+  margin: 0px 0 25px 0;
+  text-align: center;
+  width: 100%;
+  padding: 0px 20px;
+  box-sizing: border-box;
+  max-width: 505px;
+}
+.gameModesContainer{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.optionGame{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 30px 50px;
+  margin: 5px 10px;
+  gap: 22px;
+  border: 4px solid rgba(16, 16, 16, 0.4);
+  border-radius: 5px;
+  box-shadow: 0px 0px 24px -15px rgba(66, 68, 90, 1);
+  transition: 0.4s;
+  position: relative;
+  outline: none;
+  -webkit-tap-highlight-color: transparent;
+  cursor: pointer;
+}
+.activeMode{
+  border-color:#d9d9ff;
+  box-shadow: 0px 0px 28px -14px rgba(66, 68, 90, 1);
+}
+.activeMode .circleSelected{
+  transform: scale(1) !important;
+  opacity: 1 !important;
+}
+.circleSelected{
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  background: #979af7;
+  position: absolute;
+  right: -15px;
+  bottom: -15px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: 0.4s;
+
+  transform: scale(0.7);
+  opacity: 0;
+}
+.circleSelected::before{
+  content: "";
+  display: inline-block;
+  transform: rotate(45deg);
+  height: 12px;
+  width: 5px;
+  border-bottom: 3px solid #ffffff;
+  border-right: 3px solid #ffffff;
+  margin-bottom: 4px;
+}
+.activeCircleSelected{
+  transform: scale(1);
+  opacity: 1;
+}
+.explanationBox{
+  max-width: 505px;
+}
+.imageOptionGame{
+  width: 135px;
+  height: 135px;
+  object-fit: cover;
+  object-position: center;
+}
+.textOptionGame{
+  margin: 0;
+  padding: 0;
+  text-align: center;
+  font-weight: 600;
+  font-size: 20px;
+  max-width: 155px;
+}
+.confirmationExplanationBox{
+  font-size: 18px;
+}
+.textExplanationBox{
+  font-size: 18px;
+  width: 100%;
+  margin-bottom: 5px;
+}
+
+.lowerExplanationBox{
+  display: flex;
+  flex-direction: column;
+  align-items: end;
+  gap: 15px;
+}
+.buttonExplanationBox{
+  padding: 15px 25px;
+  color: rgba(0, 0, 0, 0.7);
+  height: 20px;
+  width: 100px;
+  background: #979af7;
+  box-sizing: content-box;
+  border-radius: 5px;
+  border: none;
+  font-size: 18px;
+  z-index: 1;
+  margin: 0px;
+  cursor: pointer;
+}
+
+@keyframes floatBg {
+	0% {
+		transform: translatey(0px) scale(1) rotate(0deg);
+    filter: blur(0px);
+    -webkit-filter: blur(0px);
+	}
+  75% {
+		transform: translatey(-30px) scale(1.08) rotate(4deg);
+	}
+	50% {
+		transform:  translatey(-60px) scale(1.16) rotate(0deg);
+    filter: blur(8px);
+    -webkit-filter: blur(8px);
+	}
+  75% {
+		transform: translatey(-30px) scale(1.08) rotate(-4deg);
+	}
+	100% {
+		transform: translatey(0px) scale(1) rotate(0deg);
+    filter: blur(0px);
+    -webkit-filter: blur(0px);
+	}
+}
+
+
+.bgImg{
+  object-fit: cover;
+  object-position: center;
+  width: 100vw;
+  min-height: 100vh;
+  position: absolute;
+  z-index: -3;
+  opacity: 0.5;
+  animation: floatBg 10s ease-in-out infinite;
+  z-index: 1;
+}
+
+@media only screen and (max-width: 650px) {
+  .wrapper{
+    padding: 40px;
+  }
+  .imageOptionGame{
+    width: 20dvw;
+    height: 20dvw;
+  }
+  .optionGame{
+    padding: 30px 45px;
+    gap: 20px;
+    flex-direction: column;
+  }
+  .boxModeSelector{
+    width: 100%;
+  }
+}
+
+@media only screen and (max-width: 550px) {
+  .wrapper{
+    padding: 20px;
+  }
+  .boxModeSelector{
+    width: 100%;
+  }
+  .imageOptionGame{
+    width: 36dvw;
+    height: 36dvw;
+  }
+  .optionGame{
+    padding: 30px 45px;
+    gap: 20px;
+    flex-direction: column;
+  }
+  .textOptionGame{
+    font-size: 16px;
+  }
+  .gameModesContainer{
+    flex-direction: column;
+    gap: 15px;
+  }
+  .lowerExplanationBox{
+    flex-direction: column;
+  }
+  .wrapper {
+    min-height: 100vh;
+    height: auto;
+  }
+  .callToActionBox{
+    margin: 25px 0;
+  }
+}

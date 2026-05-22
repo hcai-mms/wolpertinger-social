@@ -1,0 +1,28 @@
+{
+    "game_modes": [ {
+        "name_en": "Truth Seeker",
+        "description_en": "Outsmart sneaky posts designed to pull your strings. Spot emotional traps, debunk fake authority, and cut through conspiracy noise to keep the feed clean.",
+        "button_en": "Play!",
+        "mode": "factChecker",
+        "name_de": " ",
+        "description_de": " ",
+        "button_de": " ",
+        "asset": "truth_seeker_mode"
+    },
+    {
+        "name_en": "Chaos Mode",
+        "description_en": "Play the villain. Emotions? Weaponize them. Fake experts? Create them. Conspiracies? Make them go viral. Unleash chaos and watch the feed spiral out of control.",
+        "button_en": "Play!",
+        "mode": "chaosMode",
+        "name_de": " ",
+        "description_de": " ",
+        "button_de": " ",
+        "asset": "chaos_mode"
+    }],
+    "confirmation_en": "You have choosen:",
+    "confirmation_de": " ",
+    "title_en": "Choose Your Path",
+    "title_de": " ",
+    "subtitle_en": "Will you hunt for the truth or unleash the chaos of misinformation — the choice is yours.",
+    "subtitle_de": ""
+}

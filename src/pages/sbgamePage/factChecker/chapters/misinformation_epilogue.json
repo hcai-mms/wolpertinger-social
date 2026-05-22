@@ -1,0 +1,327 @@
+[
+  {
+    "id": "start",
+    "next": "editor_1",
+    "speaker": "editor",
+    "text_de": "Emotionen? Aufgetaucht. \"Experten\"? In Frage gestellt. Das System? Etwas ersch\u00fcttert.",
+    "text_en": "Emotions? Turned up. \"Experts\"? Questioned. The system? Kinda shook."
+  },
+  {
+    "id": "editor_1",
+    "next": "editor_2",
+    "speaker": "editor",
+    "text_de": "**Du hast nicht nur eine Geschichte verbreitet, sondern eine ganze Welle ausgel\u00f6st** Sch\u00f6nes Chaos.",
+    "text_en": "**You didn't just spread a story, you started a whole wave.** Beautiful chaos."
+  },
+  {
+    "id": "editor_2",
+    "next": "editor_3",
+    "speaker": "editor",
+    "text_de": "Hier ist, was du aufgeschnappt hast:\n\u2705 Viral \u2260 Wahr.\n\u2705 Gro\u00dfe Gef\u00fchle k\u00f6nnen dein Urteilsverm\u00f6gen tr\u00fcben.\n\u2705 Falsche Experten = echte Manipulation.\n\u2705 \"Autorit\u00e4t\" ist nicht immer verdient.\n\u2705 Verschw\u00f6rungen verwirren absichtlich.\n\u2705 Fakten kl\u00e4ren auf (auch wenn sie irgendwie langweilig sind)",
+    "text_en": "Here's what you picked up:\n\u2705 Viral \u2260 True. \n\u2705 Big feelings can cloud your judgment. \n\u2705 Fake Experts = Real Manipulation. \n\u2705 \"Authority\" isn't always earned. \n\u2705 Conspiracies confuse on purpose. \n\u2705 Facts clear things up (even if they\u2019re kinda boring)"
+  },
+  {
+    "id": "editor_3",
+    "next": "editor_3a",
+    "speaker": "editor",
+    "text_de": "Also gut, Zeit, diese F\u00e4higkeiten zu testen. Diese Schlagzeilen kursieren im Internet, und **nicht alle sind das, was sie scheinen**.",
+    "text_en": "Alright, time test those skills. These headlines are floating around online, and **not all of them are what they seem**."
+  },
+  {
+    "id": "editor_3a",
+    "next": "editor_4",
+    "speaker": "editor",
+    "text_de": "Einige sind darauf ausgelegt, **zu verwirren, Emotionen zu wecken oder einfach nur zu verwirren**.",
+    "text_en": "Some are designed to **mislead, stir emotion, or just confuse**."
+  },
+  {
+    "choices": [
+      {
+        "next": "editor_epilogue6",
+        "speaker": "player",
+        "text_de": "Ich bin bereit! \ud83d\udcaa",
+        "text_en": "I'm ready! \ud83d\udcaa"
+      }
+    ],
+    "id": "editor_4",
+    "speaker": "editor",
+    "text_de": "Deine Aufgabe? Erkenne die Tricks, nenne die Taktiken und entscheide, was falsch ist (oder nicht).",
+    "text_en": "Your job? Spot the tricks, call out the tactics, and decide what\u2019s off (or not)."
+  },
+  {
+    "id": "editor_epilogue6",
+    "next": "editor_epilogue6a",
+    "speaker": "editor",
+    "text_de": "Noch eine kurze Frage, bevor wir loslegen: D\u00fcrfen wir deine Antworten speichern, um das Spiel zu verbessern?",
+    "text_en": "One quick thing before we dive in, mind if we save your responses to help us improve the game? "
+  },
+  {
+    "choices": [
+      {
+        "action": false,
+        "choice_paths": [
+          {
+            "check_variable": {
+              "responded_demographic": false
+            },
+            "next": "consent_yes_missing_demography"
+          },
+          {
+            "check_variable": {
+              "responded_demographic": true
+            },
+            "next": "epilogue_editor_13"
+          }
+        ],
+        "next": "consent_yes_missing_demography",
+        "speaker": "player",
+        "store_variable": {
+          "consent_responses": true,
+          "responded_demographic": true
+        },
+        "text_de": "Ja, ich helfe gerne!",
+        "text_en": "Yes, happy to help!"
+      },
+      {
+        "action": false,
+        "next": "epilogue_editor_13",
+        "speaker": "player",
+        "store_variable": {
+          "consent_responses": false
+        },
+        "text_de": "Nein danke, ich bin nur zum Spielen hier.",
+        "text_en": "No thanks, just here to play."
+      }
+    ],
+    "id": "editor_epilogue6a",
+    "speaker": "editor",
+    "text_de": "Es ist v\u00f6llig anonym und hilft uns zu lernen, was funktioniert (und was nicht).",
+    "text_en": "It\u2019s totally anonymous, and helps us learn what works (and what doesn\u2019t)."
+  },
+  {
+    "id": "consent_yes_missing_demography",
+    "next": "consent_yes_missing_demographya",
+    "speaker": "editor",
+    "text_de": "Danke! Es hilft uns wirklich zu sehen, wie verschiedene Menschen \u00fcber Fehlinformationen denken.",
+    "text_en": "Thanks! It really helps us see how different people think about misinformation."
+  },
+  {
+    "id": "consent_yes_missing_demographya",
+    "next": "epilogue_editor_10",
+    "speaker": "editor",
+    "text_de": "Wir werden es kurz und anonym halten, versprochen. Nur ein paar Fragen, bevor wir eintauchen.",
+    "text_en": "We\u2019ll keep it quick and anonymous, promise. Just a few questions before we dive in."
+  },
+  {
+    "choices_matrix": [
+      {
+        "next": "epilogue_editor_11",
+        "speaker": "player",
+        "stack_storing": "demographic",
+        "store_variable": {
+          "gender": "boy"
+        },
+        "text_de": "Junge",
+        "text_en": "Boy"
+      },
+      {
+        "next": "epilogue_editor_11",
+        "speaker": "player",
+        "stack_storing": "demographic",
+        "store_variable": {
+          "gender": "girl"
+        },
+        "text_de": "M\u00e4dchen",
+        "text_en": "Girl"
+      },
+      {
+        "next": "epilogue_editor_11",
+        "speaker": "player",
+        "stack_storing": "demographic",
+        "store_variable": {
+          "gender": "non-binary"
+        },
+        "text_de": "Nicht-bin\u00e4r",
+        "text_en": "Non-binary"
+      },
+      {
+        "next": "epilogue_editor_11",
+        "speaker": "player",
+        "stack_storing": "demographic",
+        "store_variable": {
+          "gender": "another"
+        },
+        "text_de": "Eine andere Identit\u00e4t",
+        "text_en": "Another identity"
+      },
+      {
+        "next": "epilogue_editor_11",
+        "speaker": "player",
+        "stack_storing": "demographic",
+        "store_variable": {
+          "gender": "not-disclosed"
+        },
+        "text_de": "M\u00f6chte ich lieber nicht sagen",
+        "text_en": "Prefer not to say"
+      }
+    ],
+    "id": "epilogue_editor_10",
+    "speaker": "editor",
+    "text_de": "Was ist dein Geschlecht?",
+    "text_en": "What's your gender?"
+  },
+  {
+    "choices_matrix": [
+      {
+        "next": "epilogue_editor_12",
+        "speaker": "player",
+        "stack_storing": "demographic",
+        "store_variable": {
+          "age_group": "10-12"
+        },
+        "text_de": "10-12",
+        "text_en": "10-12"
+      },
+      {
+        "next": "epilogue_editor_12",
+        "speaker": "player",
+        "stack_storing": "demographic",
+        "store_variable": {
+          "age_group": "13-15"
+        },
+        "text_de": "13-15",
+        "text_en": "13-15"
+      },
+      {
+        "next": "epilogue_editor_12",
+        "speaker": "player",
+        "stack_storing": "demographic",
+        "store_variable": {
+          "age_group": "16-17"
+        },
+        "text_de": "16-17",
+        "text_en": "16-17"
+      },
+      {
+        "next": "epilogue_editor_12",
+        "speaker": "player",
+        "stack_storing": "demographic",
+        "store_variable": {
+          "age_group": "not-disclosed"
+        },
+        "text_de": "M\u00f6chte ich lieber nicht sagen",
+        "text_en": "Prefer not to say"
+      }
+    ],
+    "id": "epilogue_editor_11",
+    "speaker": "editor",
+    "text_de": "Wie alt bist du?",
+    "text_en": "What's your age?"
+  },
+  {
+    "choices_matrix": [
+      {
+        "next": "epilogue_editor_13",
+        "speaker": "player",
+        "stack_storing": "demographic",
+        "store_variable": {
+          "region": "africa"
+        },
+        "text_de": "Afrika",
+        "text_en": "Africa",
+        "triggerApi": "demographic"
+      },
+      {
+        "next": "epilogue_editor_13",
+        "speaker": "player",
+        "stack_storing": "demographic",
+        "store_variable": {
+          "region": "asia"
+        },
+        "text_de": "Asien",
+        "text_en": "Asia",
+        "triggerApi": "demographic"
+      },
+      {
+        "next": "epilogue_editor_13",
+        "speaker": "player",
+        "stack_storing": "demographic",
+        "store_variable": {
+          "region": "europe"
+        },
+        "text_de": "Europa",
+        "text_en": "Europe",
+        "triggerApi": "demographic"
+      },
+      {
+        "next": "epilogue_editor_13",
+        "speaker": "player",
+        "stack_storing": "demographic",
+        "store_variable": {
+          "region": "north-america"
+        },
+        "text_de": "Nord-Amerika",
+        "text_en": "North America",
+        "triggerApi": "demographic"
+      },
+      {
+        "next": "epilogue_editor_13",
+        "speaker": "player",
+        "stack_storing": "demographic",
+        "store_variable": {
+          "region": "south-america"
+        },
+        "text_de": "S\u00fcdamerika",
+        "text_en": "South America",
+        "triggerApi": "demographic"
+      },
+      {
+        "next": "epilogue_editor_13",
+        "speaker": "player",
+        "stack_storing": "demographic",
+        "store_variable": {
+          "region": "oceania"
+        },
+        "text_de": "Ozeanien",
+        "text_en": "Oceania",
+        "triggerApi": "demographic"
+      },
+      {
+        "next": "epilogue_editor_13",
+        "speaker": "player",
+        "stack_storing": "demographic",
+        "store_variable": {
+          "region": "not-disclosed"
+        },
+        "text_de": "M\u00f6chte ich lieber nicht sagen",
+        "text_en": "Prefer not to say",
+        "triggerApi": "demographic"
+      }
+    ],
+    "id": "epilogue_editor_12",
+    "speaker": "editor",
+    "text_de": "Woher aus der Welt kommst du?",
+    "text_en": "Where in the world are you from?"
+  },
+  {
+    "id": "epilogue_editor_13",
+    "next": "epilogue_editor_13a",
+    "speaker": "editor",
+    "text_de": "Bist du bereit? Lasst uns das Drama entschl\u00fcsseln.",
+    "text_en": "Ready? Let\u2019s decode the drama."
+  },
+  {
+    "asset": "headline_check",
+    "choices_next_chapter": [
+      {
+        "action": true,
+        "next": "None",
+        "speaker": "player",
+        "text_en": "I'm ready!",
+        "text_de": "Ich bin bereit!"
+      }
+    ],
+    "id": "epilogue_editor_13a",
+    "speaker": "sticker"
+  }
+]

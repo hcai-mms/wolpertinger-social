@@ -1,0 +1,44 @@
+stages:
+  - build
+  - deploy 
+  - deploy_dev
+
+build:
+  stage: build
+  image: gitlab.cp.jku.at:5050/cp/dockerfiles/website-build:latest
+  script:
+    - git submodule update --init --recursive
+    - yarn install
+    - CI=false yarn build
+    - du -sh build
+  artifacts:
+    paths:
+      - build
+
+deploy:
+  stage: deploy
+  image: gitlab.cp.jku.at:5050/cp/dockerfiles/rsync-deploy:latest
+  script:
+    - echo "${SSH_PRIVATE_KEY}" > id_ed25519
+    - chmod 700 id_ed25519
+    - mkdir "${HOME}/.ssh"
+    - echo "${SSH_HOST_KEY}" > "${HOME}/.ssh/known_hosts"
+    - ls -la
+    - rsync -at --quiet --delete --delete-delay --delay-updates --chown=root:apache -e 'ssh -i id_ed25519' build/ "${SSH_USER_HOST1}:${LOCATION}"
+    - rsync -at --quiet --delete --delete-delay --delay-updates --chown=root:apache -e 'ssh -i id_ed25519' build/ "${SSH_USER_HOST2}:${LOCATION}"
+  only:
+    - main
+
+deploy_dev:
+  stage: deploy_dev
+  image: gitlab.cp.jku.at:5050/cp/dockerfiles/rsync-deploy:latest
+  script:
+    - echo "${SSH_DEV_PRIVATE_KEY}" > id_ed25519
+    - chmod 700 id_ed25519
+    - mkdir "${HOME}/.ssh"
+    - echo "${SSH_HOST_KEY}" > "${HOME}/.ssh/known_hosts"
+    - ls -la
+    - rsync -avt --quiet --delete --delete-delay --delay-updates --chown=root:apache -e 'ssh -i id_ed25519' build/ "${SSH_USER_HOST1}:${DEV_LOCATION}"
+    - rsync -avt --quiet --delete --delete-delay --delay-updates --chown=root:apache -e 'ssh -i id_ed25519' build/ "${SSH_USER_HOST2}:${DEV_LOCATION}"
+  only:
+    - dev

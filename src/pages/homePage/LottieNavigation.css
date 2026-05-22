@@ -1,0 +1,148 @@
+@font-face {
+  font-family: "hacked_kerX";
+  src: url("./hacked-kerX.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+.overlay-button {
+  position: absolute;
+  bottom: 7vh;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 10;
+  display: flex;
+  justify-content: center;
+  padding: 12px 24px;
+  background: rgba(255, 255, 255, 0.1);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 3vw;
+  cursor: pointer;
+  font-family: "hacked_kerX";
+  overflow: hidden;
+  opacity: 0;                /* start invisible */
+  /* transform: scale(0.95); */
+  transition: opacity 5s ease;
+  /* transition: background-color 3.8s ease; */
+}
+.overlay-button.fade-in {
+  opacity: 1;
+  /* transform: scale(1); */
+}
+
+@media (max-aspect-ratio: 3/4) {
+  .overlay-button {
+    bottom: 18vh;
+  }
+}
+
+@media (min-aspect-ratio: 3/4) and (max-aspect-ratio: 5/4) {
+  .overlay-button {
+    bottom: 8vh;
+  }
+}
+
+@media (min-aspect-ratio: 5/4) {
+  .overlay-button {
+    bottom: 6vh;
+  }
+}
+
+.overlay-button:hover {
+  background-color: rgb(255, 255, 255, 0.3);
+}
+
+.nav-button {
+  position: fixed;
+  bottom: 4%;
+  right: 5%;
+  width: clamp(10vh, 12vh, 10vh);
+  height: clamp(5vh, 5vh, 18vh);
+  border-radius: 25% / 50%;
+  border: none;
+  background-color: rgb(198, 50, 50);
+  cursor: pointer;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: clamp(4vh, 5vh, 6vh);
+  color: white;
+  outline: none;
+  user-select: none;
+  transition: background-color 0.3s ease;
+  line-height: 1;
+  padding-bottom: 0.2rem;
+}
+
+.nav-button:hover {
+  background-color: rgb(240, 50, 50);
+}
+
+.dot-indicator-container {
+  position: fixed;
+  bottom: 4vh;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: clamp(0.8vw, 2vw, 1.5vh);
+  z-index: 2;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.dot {
+  width: clamp(0.8vw, 2vw, 1.5vh);
+  height: clamp(0.8vw, 2vw, 1.5vh);
+  border-radius: 50%;
+  opacity: 0.9;
+  background-color: black;
+}
+
+.dot.active {
+  background-color: rgb(198, 50, 50);
+}
+
+.lottie-main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  width: 100vw;
+  height: 400vh;
+  min-height: 100vh;
+  padding-top: 3vh;
+  padding-bottom: 20vh;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+.lottie-text-container {
+  font-family: "hacked_kerX", sans-serif;
+  margin-top: 2vw;
+  text-align: center;
+  color: rgb(198, 5, 5);
+  padding: 1vw;
+  /* max-width: 600px; */
+  z-index: 100;
+  user-select: none;
+}
+
+.lottie-text-title {
+  font-size: clamp(2rem, 6vw, 4rem);
+  color: rgb(198, 50, 50);
+  font-weight: bold;
+  margin-top: 3vh;
+  margin-bottom: 2rem;
+  user-select: none;
+}
+
+.lottie-text-subtitle {
+  font-size: clamp(1.5rem, 4.5vw, 1.5rem);
+  color: rgb(10, 10, 10);
+  opacity: 0.9;
+  user-select: none;
+  padding: 1vw;
+}

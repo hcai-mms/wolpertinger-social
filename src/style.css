@@ -1,0 +1,28 @@
+
+
+/* style.css */
+
+#earth-background {
+  width: 100vw;
+  height: 100vh;
+  position: relative;
+  overflow: hidden;
+  font-family: 'hacked_kerX';
+  src: url('./hacked-kerX.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+  background: linear-gradient(
+    180deg,
+    rgba(16, 16, 16, 1) 40%,
+    rgba(196, 37, 37, 1) 100%
+  );
+}
+
+#lottie-background {
+  width: 100vw;
+  height: 100vh;
+  background: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

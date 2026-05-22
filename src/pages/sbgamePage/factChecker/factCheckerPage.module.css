@@ -1,0 +1,153 @@
+:root {
+  --text-size: 1;
+}
+
+.background {
+  position: fixed;
+  top: 0;
+  left: 0;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  width: 100%;
+  height: 100vh;
+  /* background: url(../../../assets/images/sbBackground.png) center/cover
+    no-repeat; */
+  background-color: var(--bg-color) !important;
+  overflow: hidden;
+}
+.chatContainer {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 1024px;
+  margin: auto;
+  height: 100dvh;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column-reverse;
+  padding: 0 24px;
+  position: relative;
+  padding-top: 90px;/* the height of the banner + margin 20px*/
+}
+.messageRow {
+  display: flex;
+  margin: 10px 0;
+  width: 100%;
+}
+
+.left {
+  justify-content: flex-start;
+}
+
+.right {
+  justify-content: flex-end;
+}
+
+.message {
+  position: relative;
+  max-width: 70%;
+  padding: 10px 15px;
+  line-height: 1.5;
+  font-size: calc(16px * var(--text-size));
+  /* var(--white-color)-space: pre-wrap; */
+  /* border-radius: 1rem; */
+}
+
+.left .message {
+  background-color: var(--speaker-color);
+  color: #000;
+  border-radius: 0px 10px 10px 10px;
+  position: relative;
+}
+
+.left .message::after {
+  content: "";
+  position: absolute;
+  top: 0px;
+  left: -8px;
+  width: 0;
+  height: 0;
+  border-top: 0px solid transparent;
+  border-bottom: 10px solid transparent;
+  border-right: 10px solid var(--speaker-color);
+}
+
+.right .message {
+  background-color: var(--primary-color);
+  color: var(--text-color);
+  border-radius: 10px 0px 10px 10px;
+
+}
+
+.right .message::after {
+  content: "";
+  position: absolute;
+  top: 0px;
+  right: -8px;
+  width: 0;
+  height: 0;
+  border-top: 0px solid transparent;
+  border-bottom: 10px solid transparent;
+  border-left: 10px solid var(--primary-color);
+}
+.conSectionTitle{
+  display: flex;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 3;
+  justify-content: center;
+}
+.sectionTitle {
+  text-align: center;
+  font-size: calc(18px * var(--text-size));
+  
+  padding: 25px;
+  box-sizing: border-box;
+  width: 95%;
+  max-width: 1500px;
+  border-radius: 0 0px 20px 20px;
+  text-align: center;
+  font-weight: bold;
+
+  color: var(--white-color) ;
+  background: #ffffff4c;
+  backdrop-filter: invert(90%) blur(5px);
+  -webkit-backdrop-filter: invert(90%) blur(5px);
+}
+
+
+.sticker{
+  max-width: 40%;
+  max-height: 250px;
+  object-fit: cover;
+  padding: 25px 35px;
+}
+
+/* small tablets */
+@media only screen and (max-width: 650px) {
+  .chatContainer {
+    padding: 0 20px;
+    padding-top: 90px;/* the height of the banner + margin 20px*/
+  }
+  .message {
+    position: relative;
+    max-width: 80%;
+    padding: 10px 15px;
+    /* var(--white-color)-space: pre-wrap; */
+    /* border-radius: 1rem; */
+  }
+  .sticker{
+    max-width: 38%;
+    padding: 10px 10px;
+  }
+}
+
+/* phones */
+@media only screen and (max-width: 550px) {
+  .sticker{
+    max-width: 50%;
+    padding: 10px 10px;
+  }
+}

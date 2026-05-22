@@ -1,0 +1,59 @@
+.messageRow {
+  display: flex;
+  margin: 10px 0;
+  width: 100%;
+  justify-content: flex-start;
+}
+
+.message {
+  position: relative;
+  max-width: 70%;
+  padding: 8px 10px;
+  background-color: var(--speaker-color);
+  color: #101010;
+  border-radius: 0px 10px 10px 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.message::after {
+  content: "";
+  position: absolute;
+  top: 0px;
+  left: -8px;
+  width: 0;
+  height: 0;
+  border-top: 0px solid transparent;
+  border-bottom: 10px solid transparent;
+  border-right: 10px solid var(--speaker-color);
+}
+
+.headlinePicture{
+  object-fit: cover;
+  object-position: center;
+  border-radius: 10px;
+  position: relative;
+  max-width: 100%;
+}
+.headlineText{
+  position: absolute;
+  margin-bottom: 0;
+  margin-top: 40px;
+  font-size: 26px;
+  text-align: center;
+  font-family: 'Times New Roman', Times, serif;
+  width: 80%;
+  padding: 10px;
+  box-sizing: border-box;
+}
+
+/* phones */
+@media only screen and (max-width: 650px) {
+  .message{
+    max-width: 100%;
+  }
+  .headlineText{
+    font-size: 16px;
+    margin-top: 20px;
+  }
+}

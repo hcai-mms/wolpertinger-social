@@ -1,0 +1,529 @@
+{
+  "setup": {
+    "dialog_title": "Es tut uns leid, dass du gehst!",
+    "dialog_message": "Diese interaktive Erfahrung erfordert minimale Informationen (keine Namen, keine persönlichen Details). Es hilft uns, zu verbessern und zu verfolgen, wie Spieler interagieren.",
+    "dialog_confirm": "Ich möchte nicht",
+    "dialog_cancel": "Lass uns weitermachen",
+    "select_language": "Sprache auswählen:",
+    "welcome": "Willkommen Reporter!",
+    "ready": "Bereit, tief in wahre / falsche Nachrichten einzutauchen?",
+    "start": "Bereit",
+    "select_topic": "Über welches Thema möchtest du heute berichten?",
+    "login": "Anmelden",
+    "not_registered": "Ich habe keine Reporter-ID",
+    "loginFailed": "Anmeldung fehlgeschlagen!",
+    "waiting": "Warten...",
+    "next": "Weiter",
+    "gdpr": "Ihre Daten werden anonym gespeichert, sodass sie nicht auf Sie zurückgeführt werden können. Sie werden ausschließlich für wissenschaftliche Forschungszwecke verwendet.\nDie Teilnahme ist vollkommen freiwillig. Sie können Ihre Teilnahme jederzeit zurückziehen.\nMit einem Klick auf „Ich stimme zu“ erklären Sie sich mit der oben beschriebenen Verwendung Ihrer Daten einverstanden, bestätigen, dass Sie mindestens 13 Jahre alt sind, und dass Sie die bereitgestellten Informationen gelesen und verstanden haben.\nDiese Studie wird von NAME, einem/einer Studierenden unter der Betreuung von Prof. D.I. Mag. Dr. Markus Schedl von der Human-centered AI-Gruppe der JKU, durchgeführt. Wenn Sie weitere Fragen haben, können Sie eine E-Mail an anna.hausberger@jku.at senden.",
+    "cancel": "Abbrechen",
+    "confirm": "Ich stimme zu",
+
+    "select_age_ignore": "Bevorzuge es, nicht zu antworten",
+    "data_consent_error": "Du müsst der Datenschutzerklärung zustimmen, bevor du fortfahren kannst.",
+    "age_group": "Altersgruppe",
+    "show_reporter_code_text1": "Jetzt, da du bereit bist, musst du nur noch deine geheime Reporter-ID kennen:",
+    "show_reporter_code_text2": "Speichere deinen Code, dann kannst du die Registrierung überspringen und sofort mit der Identifizierung irreführender Schlagzeilen beginnen!",
+
+    "select_age": "Willkommen im Team!",
+    "select_age_question": "Wie alt sind Sie?",
+    "age_word": "Alter",
+    "reporter_id_question": "Deine Reporter-ID",
+    "i_consent": "Ich stimme zu.",
+    "deny": "Ablehnen",
+    "page_name_consent": "Data ",
+    "less_info": "Weniger anzeigen",
+    "more_info": "Mehr anzeigen",
+    "data_protection_main": "Im Spiel wirst du **Nachrichtenschlagzeilen betrachten und entscheiden, ob sie vertrauenswürdig oder irreführend erscheinen**.\n\nDeine Teilnahme ist freiwillig, du kannst jederzeit aufhören, und deine Antworten sind anonym und werden nur für Forschungszwecke verwendet. Es gibt keine bekannten Risiken, aber die Bewertung von Schlagzeilen kann geistig anstrengend sein.\n\nWenn du fortfährst, bestätigst du, dass du **13 Jahre oder älter** bist (oder die Zustimmung eines Erziehungsberechtigten hast) und dass du **bereit bist, an dieser Studie teilzunehmen**.",
+    "data_protection_additional": "**Über die Studie**\n\nDieses Spiel ist Teil einer Forschungsarbeit der **Johannes Kepler Universität (JKU), Linz, Österreich**. Wir wollen verstehen, wie Menschen entscheiden, ob Schlagzeilen wahr oder irreführend sind.\n\n**Was du tust**\n\nDu liest verschiedene Schlagzeilen und sagst, ob du sie für vertrauenswürdig hältst oder nicht. Manchmal erhältst du Feedback zu deiner Wahl.\n\n**Deine Wahl**\n\nDu musst nicht spielen, wenn du nicht willst. Du kannst jederzeit aufhören, ohne dass dir Nachteile entstehen.\n\n**Datenschutz**\n\nWir sammeln weder deinen Namen noch persönliche Daten. Deine Antworten sind anonym und werden ausschließlich für Forschung verwendet. Wir folgen den europäischen Datenschutzregeln (DSGVO), um deine Daten zu schützen.\n\n**Alter**\n\nDu musst **13 Jahre oder älter** sein, um zu spielen. Wenn du jünger bist, brauchst du **die Zustimmung eines Elternteils oder Erziehungsberechtigten**.\n\nMit dem Klick auf „Zustimmen und Fortfahren“ bestätigst du, dass du **verstanden hast, worum es in diesem Spiel geht**, und dass du **freiwillig teilnehmen möchtest**.",
+    "description": "Willkommen zur Misinformation Challenge!\n\nAktuelle Nachrichten: Ein Wolpertinger wurde in Linz gesichtet!\n\nAber... kannst du der Schlagzeile vertrauen? Erkunde, wie Emotionen, Autorität und geschickte Formulierungen unsere Überzeugungen beeinflussen können.\n\nDenkst du, du bist immun gegen Fehlinformationen? Lass es uns herausfinden.",
+    "ready_confirmation": "Ich bin bereit!",
+    "breaking_news": "EILMELDUNG: DER WOLPERTINGER AUF FREIEM FUSS!",
+    "abort_game": "Spiel abbrechen"
+  },
+  "explanation": {
+    "explanation_title": "Schlagzeilen-Check: Was meinen wir?",
+    "explanation_subtitle": "Nicht jede Schlagzeile ist 100% wahr oder falsch, und das ist nicht das, was du hier beurteilen sollst. Manche Schlagzeilen sind darauf ausgelegt, Aufmerksamkeit zu erregen, Emotionen zu wecken oder wichtige Fakten wegzulassen. Andere wollen klar informieren.\n\nIn diesem Spiel ist deine Mission zu entscheiden:",
+    "info_types": [
+      {
+        "type_name": "✅ VERTRAUENS - \nWÜRDIG",
+        "type_points": [
+          "Die Schlagzeile wirkt vertrauenswürdig und ausgewogen.",
+          "Basiert auf Beweisen oder glaubwürdigen Quellen.",
+          "Vermeidet emotionale Übertreibungen oder manipulative Sprache.",
+          "Gibt eine klare Vorstellung davon, worum es in der Geschichte geht."
+        ],
+        "type_example": "DAILY NEWS: Präsident genehmigt Finanzierungspaket von 10 Milliarden Dollar zur Verhinderung zukünftiger Pandemien."
+      },
+      {
+        "type_name": "⚠️ IRREFÜHREND",
+        "type_points": [
+          "Die Schlagzeile wirkt unzuverlässig oder manipulativ.",
+          "Verwendet vage Behauptungen, falsche Experten oder verschwörungstypische Sprache.",
+          "Kann starke Reaktionen hervorrufen.",
+          "Darauf ausgelegt, zu verwirren, zu provozieren oder irrezuführen.",
+          "Kann falsche, verzerrte oder unrichtige Fakten enthalten."
+        ],
+        "type_example": "Unglaublich! Du wirst nicht glauben, was ein Zoo mit diesen 2 Tage alten Tigerbabys gemacht hat!!!"
+      }
+    ],
+    "tip": "Tipp: Achte darauf, wie die Schlagzeile formuliert ist, nicht ob die Geschichte letztlich wahr oder falsch ist. Du entdeckst Taktiken, kein Faktencheck.\n\nManche Schlagzeilen können überraschend, verwirrend oder emotional aufgeladen sein, das ist Teil der Herausforderung.",
+    "readiness": "Ich bin bereit!"
+  },
+  "topics": {
+    "select_topic": "Deine Mission wartet. Wähle dein Thema.",
+    "news": "Wir haben einen neuen Bericht und möchten ihn veröffentlichen:",
+    "rethinking": "Vielen Dank für Ihren Beitrag!\nBitte überprüfe vor dem Absenden deine Bewertungen."
+  },
+
+  "survey": {
+    "prefer_not_to": "Keine Angabe",
+    "registration_title": "Erzähl uns ein wenig über dich",
+    "registration_button_text": "Weiter",
+    "registration_questions": [
+      {
+        "options": ["Männlich", "Weiblich", "Nicht-binär"],
+        "question_type": "single_choice",
+        "question_style": "circle_checkmark",
+        "text": "Was ist deine Geschlechtsidentität?",
+        "question_num": "gender"
+      },
+      {
+        "options": ["Schule", "Bachelor", "Master", "Doktorat (PhD)"],
+        "question_type": "single_choice",
+        "question_style": "circle_checkmark",
+        "text": "Welchen höchsten Bildungsabschluss hast du erreicht?",
+        "question_num": "education_level"
+      },
+      {
+        "options": [
+          "Afrika",
+          "Asien",
+          "Europa",
+          "Nordamerika",
+          "Südamerika",
+          "Ozeanien"
+        ],
+        "question_type": "single_choice",
+        "question_style": "circle_checkmark",
+        "text": "Aus welcher Region der Welt kommst du?",
+        "question_num": "region"
+      },
+      {
+        "options": ["Englisch", "Deutsch", "Andere Sprache"],
+        "question_type": "single_choice",
+        "question_style": "circle_checkmark",
+        "text": "Was ist deine Muttersprache?",
+        "question_num": "native_language"
+      },
+      {
+        "options": ["Täglich", "Wöchentlich", "Selten"],
+        "question_type": "single_choice",
+        "question_style": "circle_checkmark",
+        "text": "Wie oft verfolgst oder liest du Nachrichten?",
+        "question_num": "news_consumption"
+      },
+      {
+        "options": [
+          "Soziale Medien",
+          "TV",
+          "Zeitungen",
+          "Online-Artikel",
+          "Freunde oder Familie",
+          "Sonstiges"
+        ],
+        "question_type": "multiple_choice",
+        "question_style": "square_checkmark",
+        "text": "Wie erhältst du hauptsächlich deine Nachrichten? (alle zutreffenden auswählen)",
+        "question_num": "primary_news_sources"
+      }
+    ],
+
+    "demographics_title": "Deine Mediengewohnheiten",
+    "demographics_button_text": "Weiter",
+    "demographics_questions": [
+      {
+        "options": [
+          "Naturwissenschaften",
+          "Geisteswissenschaften",
+          "Medien",
+          "Kunst",
+          "Ingenieurwesen",
+          "Sonstiges"
+        ],
+        "question_type": "single_choice",
+        "question_style": "circle_checkmark",
+        "text": "In welchen Bereich bist du tätig oder studierst du?",
+        "question_num": "profession"
+      },
+      {
+        "options": [
+          "Instagram",
+          "Facebook",
+          "X (\"Twitter\")",
+          "TikTok",
+          "LinkedIn",
+          "Sonstiges"
+        ],
+        "question_type": "multiple_choice",
+        "question_style": "square_checkmark",
+        "text": "Welche sozialen Medien benutzt du am häufigsten?",
+        "question_num": "social_media"
+      },
+      {
+        "options": [
+          "Kein Vertrauen",
+          "Wenig Vertrauen",
+          "Unsicher",
+          "Etwas Vertrauen",
+          "Volles Vertrauen"
+        ],
+        "question_type": "single_choice",
+        "question_style": "likert_common",
+        "text": "Wie sehr vertraust du Nachrichten aus diesen Quellen?",
+        "question_num": "trust"
+      },
+      {
+        "options": ["Nie", "Selten", "Manchmal", "Oft", "Immer"],
+        "question_type": "single_choice",
+        "question_style": "likert_time",
+        "text": "Wie oft begegnest du Fehlinformationen oder Fake News in sozialen Medien?",
+        "question_num": "misinformation_awareness"
+      },
+      {
+        "options": ["Nie", "Selten", "Manchmal", "Oft", "Immer"],
+        "question_type": "single_choice",
+        "question_style": "likert_time",
+        "text": "Wie oft überprüfst du die Richtigkeit einer Schlagzeile, bevor du sie teilst?",
+        "question_num": "fact_checking_frequency"
+      },
+      {
+        "options": [
+          "Vergleich mehrerer Nachrichtenquellen",
+          "Suche nach Faktencheck-Artikeln",
+          "Suche nach der Originalquelle",
+          "Kommentare oder Diskussionen in sozialen Medien",
+          "Freunde oder Familie fragen"
+        ],
+        "question_type": "multiple_choice",
+        "question_style": "square_checkmark",
+        "text": "Wie gehst du normalerweise vor, wenn du Nachrichten überprüfst? (alle zutreffenden auswählen)",
+        "question_num": "fact_checking_methods"
+      }
+    ],
+
+    "survey_media_title": "Deine Mediengewohnheiten",
+    "survey_media_button_text": "Weiter",
+
+    "game_title": "Abschließende Umfrage",
+    "game_button_text": "Fertig!",
+    "button_skip": "Überspringen"
+  },
+  "topic_selection": {
+    "title": "Deine Mission wartet. Wähle dein Thema",
+    "subtitle": "Wähle weise, aber keine Sorge, du kannst jederzeit zurückkehren und ein anderes ausprobieren.",
+    "button": "Stürze dich in die Herausforderung!"
+  },
+  "contacts": {
+    "title": "Breaking News: Wolpertinger in Linz gesichtet!",
+    "subtitle": "Eine interaktive Erfahrung zur Erforschung der Mechanismen von Fehlinformation.",
+    "icp": "Erstellt vom Institut für Computational Perception und dem LIT AI Lab. Dieses Projekt wird vom Land Oberösterreich unterstützt und wurde auf der ARS Electronica 2025 vorgestellt.",
+    "explanation": "Dieses Projekt ist Teil laufender Forschung zu Fehlinformation und kritischem Denken. Ihre Teilnahme hilft uns zu verstehen, wie Menschen mit Nachrichten und Informationen umgehen.",
+    "call_to_action": "Haben Sie Fragen, Ideen oder Feedback?",
+    "back_home": "Zur Startseite",
+    "creators": [
+      {
+        "name": "Antonela Tommasel",
+        "email": "antonela.Tommasel@jku.at"
+      }
+    ]
+  },
+  "mode_selection": {
+    "game_modes": [
+      {
+        "name": "Wahrheitssucher",
+        "description": "Durchschau hinterlistige Posts, die deine Gefühle manipulieren wollen. Erkenne emotionale Fallen, entlarve falsche Autoritäten und durchbreche Verschwörungsgerede, um den Feed sauber zu halten.",
+        "button": "Spielen!",
+        "mode": "factChecker",
+        "asset": "truth_seeker_mode"
+      },
+      {
+        "name": "Chaos-Modus",
+        "description": "Spiele den Bösewicht. Emotionen? Setze sie als Waffe ein. Falsche Experten? Erfinde sie. Verschwörungen? Lass sie viral gehen. Entfessle Chaos und sieh zu, wie der Feed außer Kontrolle gerät.",
+        "button": "Spielen!",
+        "mode": "chaosMode",
+        "asset": "chaos_mode"
+      }
+    ],
+    "game_modes_adult": [
+      {
+        "name": "Fragwürdig oder Vertrauenswürdig?",
+        "description": "Eine Einordnung von Medienbeiträgen in zwei Klassen: fragwürdig und vertrauenswürdig. Der Hauptpunkt der Bewertung ist, dass klar gezeigt wird, was wir als Wahrheit betrachten und was wir aufgrund seiner Unklarheit weglassen.",
+        "button": "Spielen!",
+        "mode": "binaryCalssification",
+        "asset": "choiceIcon"
+      },
+      {
+        "name": "Das Spiel der Nachrichten",
+        "description": "Das Botengame wurde entwickelt, um verschiedene Manipulationstechniken zu simulieren, die heute aktiv eingesetzt werden. Deine Aufgabe ist es, entweder als Wahrheitssucher alle Lügen aufzudecken oder selbst die Rolle des Bösewichts zu übernehmen.",
+        "button": "Spielen!",
+        "mode": "messengerGame",
+        "asset": "messengerIcon"
+      }
+    ],
+    "confirmation": "Du hast gewählt:",
+    "title": "Wähle deinen Weg",
+    "subtitle": "Wirst du die Wahrheit jagen oder das Chaos der Fehlinformation entfesseln: Die Wahl liegt bei dir."
+  },
+  "pop_up_notifications": {
+    "name_login": "Deine ID",
+    "description_login": "Beim nächsten Mal benutze einfach diese ID und starte sofort um die Registrierung zu umgehen!",
+    "button_login": "Ich bin bereit!",
+    "message_social": "Hey, es tut mir leid, dass du gehst. Bist du sicher, dass du fertig bist? Du wirst deinen Fortschritt verlieren!",
+    "answers_social": [
+      {
+        "text": "Ja, ich will aufhören",
+        "action": true
+      },
+      {
+        "text": "Nein, lass uns weiterspielen",
+        "action": false
+      }
+    ],
+
+    "abort_name": "Spiel abbrechen",
+    "abort_description": "All deine Fortschritte werden gelöscht. Du wirst keine Einblicke in deinen Schlagzeilenlesestil bekommen. Dein Beitrag im Kampf gegen Desinformation ist uns sehr wichtig!",
+    "button_terminate": "Beenden",
+    "button_cancel": "Zurück zum Spiel",
+
+    "miss_fields": "Scheint , als hättest du ein paar Felder übersehen",
+    "miss_fields_conf": "Zurück zur Umfrage",
+
+    "button_exit_survey_skip": "Dennoch überspringen",
+    "button_survey_skip": "Zurückkehren",
+    "name_survey_skip": "Wenn du aussteigst, verpasst du deine Belohnung!",
+    "description_survey_skip": "Du wirst möglicherweise etwas Besonderes verpassen, das wir für dich aufgehoben haben! Wenn du weitermachst, hilfst du uns, die Wahrnehmung von Fehlinformationen zu analysieren und leistest einen wichtigen Beitrag im Kampf dagegen.",
+
+    "wrong_login_name": "Anmeldung fehlgeschlagen: Kein Benutzer gefunden.",
+    "wrong_login_description": "Wir haben den Benutzer mit diesem Namen nicht gefunden. Möglicherweise hast du  \"0\" und \"o\"  verwechselt? Bitte versuche es nochmal.",
+    "wrong_login_button": "Zurück",
+
+    "wrong_mystery_name": "",
+    "wrong_mystery_description": "",
+    "wrong_mystery_button": "Zurück"
+  },
+  "news_page": {
+    "description": "Tägliche Nachrichten erscheinen und es ist deine Aufgabe, sie zu klassifizieren! Entscheide, welche Nachrichten vertrauenswürdig sind und welche nicht.",
+    "topic": "Thema: ",
+    "shady": "Irreführend",
+    "shady_cut": "Irreführend",
+    "reliable_cut": " Vertrauensw.",
+    "reliable_cut2": " : Vertrauens - \nwürdig",
+    "reliable": "Vertrauenswürdig",
+    "rethinking": "Danke für deinen Beitrag!\n\nBitte überprüfe deine Bewertungen, bevor du sie einreichst.",
+    "save": "Antworten speichern",
+
+    "notification_name_crowd": "Schau nochmal!",
+    "notification_call_crowd": "Schau nochmal, hälst du es für vertrauenswürdig oder Irreführend?",
+
+    "topics": {
+      "1": "Politik",
+      "2": "Gesundheit",
+      "3": "Verschiedenes"
+    }
+  },
+  "statistics": {
+    "title": "Analysiere deine Entscheidungen",
+    "subtitle": "Ein schneller Blick auf deinen Schlagzeilen-Stil.",
+    "button": "Was sagt das über mich aus?",
+    "notes": "Anmerkungen:",
+
+    "trust": "Wie vertrauensvoll bist du?",
+    "trust_quote": "Interessant, aber wie korrekt warst du?",
+
+    "trust_diff": ["Du warst vertrauensvoller als", "aller Spieler"],
+
+    "speed": "Wie schnell hast du entschieden?",
+    "speed_diff": ["Du warst schneller als", "aller Spieler"],
+
+    "crowd": "Wie oft stimmtest du mit den meisten Spielern überein?",
+    "crowd_diff": ["Du warst einverstanden mit der Mehrheit", "der Zeit"],
+    "crowd_1donut": "Du hast zugestimmt dass etwas vertrauenswürdig war",
+    "crowd_2donut": "Du hast zugestimmt dass etwas irreführend war",
+
+    "correctness": "Lagst du richtig, wenn du vertraut hast?",
+    "correctness_1bar": ["Richtig vertraut ", " (je höher, desto besser)"],
+    "correctness_2bar": ["Falsch vertraut ", " (je niedriger, desto besser)"],
+    "correctness_diff": ["Du hattest recht", " der Zeit!"],
+
+    "changes": "Bonus: Wie oft hast du deine Meinung geändert?",
+    "changes_1donut": "Genauigkeit der ersten Wahl",
+    "changes_2donut": "Genauigkeit der letzten Wahl",
+    "changes_times": "Mal!",
+    "changes_times_explanation": "Anzahl der Male, die du deine Meinung geändert hast",
+    "step_before_end": "Einen Schritt vor dem Ende"
+  },
+  "teen_game": {
+    "select_all_that_apply": "Wähle alles was zutrifft aus"
+  },
+  "profiles": {
+    "The Sharp-Eyed Analyst": {
+      "name": "Der scharfsichtige Analytiker",
+      "short_explanation": "Erkennt stets zwielichtige Tricks, vertraut zuverlässigen Schlagzeilen und behält einen ausgewogenen, skeptischen Blick.",
+      "description": "Du erkennst zwielichtige Tricks schon von Weitem. Gefälschte Schlagzeilen täuschen dich nicht, und echte Schlagzeilen müssen Ihr Vertrauen erst gewinnen. \n\nRedaktionen träumen von Lesern wie Ihnen, aber zwielichtige Schlagzeilenschreiber haben Ihr Gesicht wahrscheinlich auf der Dartscheibe.",
+      "moto": "«Vertrauenswürdigkeit ist Ihr Kompass.»",
+      "asset": "sharpEyedAnalyst"
+    },
+    "The Thoughtful Judge": {
+      "name": "Der aufmerksame Checker",
+      "short_explanation": "Sorgfältig und überlegt, normalerweise nahe an der Weisheit der Masse, aber manchmal hinterfragt er schwierige Entscheidungen.",
+      "description": "Du lasst sich Zeit, wägen Ihre Optionen ab und landen normalerweise in der Nähe der klügsten Entscheidungen. \n\nEinige Entscheidungen hätten in beide Richtungen gehen können, aber Ihre Vorsicht ist Ihre Stärke.",
+      "moto": "«Neugier ist Ihr bester Schutzschild.»",
+      "asset": "thoughtfulChecker"
+    },
+    "The Chaos Clicker": {
+      "name": "Der Chaos-Klicker",
+      "short_explanation": "Unvorhersehbare Entscheidungen ohne erkennbares Muster, wechselnd zwischen Vertrauen und Zweifel.",
+      "description": "Schwer zu sagen, was deine Antworten geleitet hat - Bauchgefühl? Ein Horoskop? Ein Würfelwurf? \n\nWas auch immer es war, du hast die Dinge unberechenbar gehalten. Niemand konnte erraten, was du als Nächstes wählen würdest.",
+      "moto": "«Ordnung ist überbewertet.»",
+      "asset": "chaosClicker"
+    },
+    "The All-In Skeptic": {
+      "name": "Der Alles-oder-nichts-Skeptiker",
+      "short_explanation": "Zweifelt fast alles an, erkennt viele Fakes, verwirft aber oft auch echte, vertrauenswürdige Schlagzeilen.",
+      "description": "Du zweifelst fast alles an. Gesunder Skeptizismus ist gut, aber wenn alles verdächtig wirkt, übersieht man leicht auch die Wahrheit.",
+      "moto": "«Skepsis ist gesund, aber Ausgeglichenheit ist klüger.»",
+      "asset": "allinSkeptic"
+    },
+    "The Gullible Sharer": {
+      "name": "Der Leichtgläubige Teiler",
+      "short_explanation": "Vertraut fast allen Schlagzeilen, auch Fakes — aufgeschlossen, aber anfällig für blindes Glauben.",
+      "description": "Du gibst Schlagzeilen gerne den Vertrauensvorschuss. Aufgeschlossenheit kann helfen, großartige Geschichten zu entdecken, aber blindes Vertrauen ist riskant. \n\nFalschinformationen verstecken sich oft hinter einer freundlichen Fassade. Ein kurzer Check, bevor du teilst, kann viel bewirken.",
+      "moto": "«Wenn es zu schockierend klingt, um wahr zu sein… ist es das vielleicht auch nicht.»",
+      "asset": "gullibleSharer"
+    },
+    "The Cautious Explorer": {
+      "name": "Der Vorsichtige Entdecker",
+      "short_explanation": "Zögerlich und gemischt in Urteilen, stellt Schlagzeilen infrage, ohne ein klares, konsistentes Muster zu bilden.",
+      "description": "Du liest, hältst inne und denkst nach. Manche Schlagzeilen wirken vertrauenswürdig, andere dubios, und manchmal bist du dir gar nicht sicher. \n\nDieses Zögern ist keine Schwäche; es zeigt, dass dir bewusst ist, wie schnell Urteile das große Ganze übersehen können. Deine Neugier hält dich am Erkunden, und mit der Zeit lernst du, welche Hinweise vertrauenswürdig sind – und welche nicht.",
+      "moto": "«Fragen ist besser als Vermutungen.»",
+      "asset": "unsureScroller"
+    },
+    "The Upside-Down Critic": {
+      "name": "Der Kopfstehende Kritiker",
+      "short_explanation": "Sieht die Welt verkehrt herum, misstraut wahren Schlagzeilen, während er Fakes Vertrauen schenkt.",
+      "description": "Du siehst die Welt durch eine verdrehte Linse. Was echt ist, wirkt verdächtig, und was falsch ist, bekommt oft dein Vertrauen. \n\nMit ein wenig Neukalibrierung könntest du diesen Instinkt in einen echten Vorteil verwandeln.",
+      "moto": "«Manchmal wirkt die Wahrheit seltsamer als Fiktion, aber sie ist dennoch die Wahrheit.»",
+      "asset": "upsideDownCritic"
+    }
+  },
+  "end": {
+    "top_text": "Vielen Dank fürs Spielen!",
+    "top_description": "Mit deinem Beitrag haben wir gerade einen kleinen Schritt im Kampf gegen Fehlinformation gemacht! \n\nWusstest du schon, dass..?",
+    "coupon_thanks": "Mit diesem besonderen Wort unten kannst du, weil du alle Umfragen ausgefüllt hast, deinen Überraschungspreis am Eingang abholen. Vielen Dank nochmal!",
+    "bot_text": "Wenn du möchtest, kannst du testen, wie gut du dich bei anderen Themen schlägst! Zur Erinnerung, dein Code lautet:",
+    "codes": ["HOPPER","ANTLER","PAWSOME","MYTH","WOLPI", "TAILY", "STORYTIME", "PRESSPASS"],
+    "cards": [
+      "Nicht jede Lüge trägt einen Schurkenumhang",
+      "Wahres Zitat. Falsche Geschichte",
+      "Wenn es dich sofort auf eine Seite zieht, will es dich spalten",
+      "Referenzen bedeuten nicht Glaubwürdigkeit",
+      "Verschwörungen lieben Muster – besonders eingebildete",
+      "Nur weil es alle teilen, heißt es nicht, dass es wahr ist",
+      "Verwirren. Ablenken. Überfluten",
+      "Kämpfe gegen den Überbringer, nicht die Botschaft",
+      "Auch Humor verbreitet Lügen",
+      "Fake-Experten schreien Selbstsicherheit. Echte nennen Belege",
+      "Nicht jede Unwahrheit ist erfunden – manche sind nur schlampig",
+      "Wenn Wahrheit und Lügen verschwimmen, wirken selbst Fakten verdächtig",
+      "Wenn du es fühlst, bevor du denkst, hat es jemand so entworfen",
+      "Propaganda klingt immer sauber. Wahrheit selten",
+      "Fluten von Posts erzeugen die Illusion von Beweisen",
+      "Bleib nicht bei der Schlagzeile stehen",
+      "Alte Geschichten, neue Lügen",
+      "Satire verbreitet sich schnell, wenn der Kontext fehlt",
+      "Beliebtheit ≠ Richtigkeit",
+      "Stopp. Nachdenken. Prüfen"
+    ],
+    "go_home": "Zur Startseite",
+    "go_contacts": "Kontakt",
+    "another_game": "Nochmal spielen (zu den Themen)"
+  },
+  "dashboard": {
+    "trusting": "How trusting is everyone?",
+    "speed": "How fast did everyone decide?",
+    "change_mind": "How often did everyone change their mind?",
+
+    "title": "Every visitor leaves a story"
+  },
+  "mystery": {
+    "proceed": "Weiter",
+    "description": "Du darfst nur passieren, wenn du unser geheimes Wort kennst.",
+    "top": "Das geheimnisvolle Wort?",
+    "placeolder": "Geheimes Wort"
+  },
+  "settings": {
+    "page_h1": "Ersteinstellungen",
+    "language_call": "Wähle deine Sprache",
+    "language_subcall": "Du kannst sie später nicht mehr ändern",
+    "box_call": "Spieleinstellungen",
+    "box_subcall": "Du kannst deine Auswahl während des Spiels über eine Schaltfläche in der linken Ecke anpassen",
+    "settings": [
+      {
+        "name": "Textgröße",
+        "id": "text_size",
+        "icon": "textSizeIcon",
+        "choices": [
+          {"value_name": "Normal", "value": 1},
+          {"value_name": "Groß", "value": 1.2},
+          {"value_name": "Größer", "value": 1.4}
+        ]
+      },
+      {
+        "name": "Dialoggeschwindigkeit",
+        "id": "text_speed",
+        "icon": "textSpeedIcon",
+        "choices": [
+          {"value_name": "Normal", "value": 1},
+          {"value_name": "Schnell", "value": 2},
+          {"value_name": "Schneller", "value": 4}
+        ]
+      }
+    ],
+    "confirm": "Bestätigen"
+  },
+  "animationsTeen": {
+    "Connecting_Dots": { 
+      "folder": "theDots", 
+      "title": "Wahrheit...oder Falle?", 
+      "layerCount": 3,
+      "content": [
+        "Klicken, um zu entdecken.",
+        "Es ist alles verbunden… oder doch nicht?",
+        "Wenn Verdacht zur Geschichte wird",
+        "Die Wahrheit gerät an den Rand."
+      ]
+    },
+    "Stirring_Emotions": { 
+      "folder": "emotion", 
+      "title": "Emotionale Auslöser", 
+      "layerCount": 4,
+      "content": [
+        "Klicken, um zu entdecken.",
+        "Wenn es dich fühlen lässt, bevor du denkst: innehalten, bevor du teilst.",
+        "Es ist nicht, was du sagst",
+        "Es ist, wie du es sagst"
+      ]
+    },
+    "Trust_Expert": { 
+      "folder": "expert", 
+      "title": "Vertrau mir, ich bin Experte", 
+      "layerCount": 4,
+      "content": [
+        "Klicken, um zu entdecken.",
+        "Scheinexperten:",
+        "Wer spricht?",
+        "Sollten wir ihnen glauben?"
+      ]
+    }
+  }
+}

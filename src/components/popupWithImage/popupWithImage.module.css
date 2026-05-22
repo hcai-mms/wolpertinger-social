@@ -1,0 +1,185 @@
+.popupWrapper{
+  width: 100vw;
+  height: 100vh;
+  position: fixed;
+  z-index: 1020;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.overlay{
+  width: 100vw;
+  height: 100vh;
+  position: absolute;
+}
+
+.popupContainer{
+  width: 100%;
+  height: 100%;
+  padding: 5vh 100px;
+  box-sizing: border-box;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.popup{
+  z-index: 2;
+  width: 100%;
+  max-width: 440px;
+  /* background: #fffcfc; */
+  background: rgb(254 254 254 / 70%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border-radius: 20px;
+  overflow: hidden;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  -webkit-box-shadow: 3px 5px 64px -39px rgba(66, 68, 90, 1);
+  -moz-box-shadow: 3px 5px 64px -39px rgba(66, 68, 90, 1);
+  box-shadow: 3px 5px 64px -39px rgba(66, 68, 90, 1);
+}
+.popupMultiple{
+  max-width: 490px;
+}
+.upperPopup{
+  width: 100%;
+  height: 250px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  position: relative;
+  background: #a097f7;
+  box-sizing: border-box;
+}
+.upperPopupMessage{
+  height: auto;
+}
+.upperPopupImage{
+  object-position: center;
+  object-fit: cover;
+  width: 100%;
+  min-height: 100%;
+  position: absolute;
+}
+.upperPopupTextContainer{
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: end;
+  box-sizing: border-box;
+  padding: 20px;
+  z-index: 1;
+}
+.upperPopupText{
+  color: #fffcfc;
+  font-weight: 600;
+  font-size: 28px;
+  margin: 0;
+  padding: 10px 20px;
+  border-radius: 5px;
+  background: #00000037;
+  backdrop-filter: blur(3px);
+  -webkit-backdrop-filter: blur(3px);
+}
+
+.lowerPopup{
+  display: flex;
+  flex-direction: column;
+  align-items: end;
+  padding: 20px 30px;
+  width: 100%;
+  box-sizing: border-box;
+  gap: 25px;
+}
+.textLowerPopup{
+  margin: 0;
+  color: #101010;
+  font-size: 20px;
+}
+.newIdContainer{
+  width: 100%;
+  box-sizing: border-box;
+  
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  gap: 10px;
+}
+.keyId{
+  box-sizing: border-box;
+  width: 50px;
+  text-align: center;
+  height: 72px;
+  font-family: "hacked_kerX", sans-serif;
+  font-size: 36px;
+  outline: none;
+  border: 4px #af9ff6 solid;
+  border-radius: 5px;
+  display: flex;
+  align-items: center ;
+  justify-content: center;
+  background: #fffcfc;
+}
+.buttonsContainer{
+  width: 100%;
+  display: flex;
+  gap: 20px;
+  justify-content: flex-end;
+}
+.buttonsContainerMultiple{
+  justify-content: space-between;
+  align-items: end;
+}
+.singleAffirmativePopup{
+  color: #101010;
+  background: #a097f7;
+  border-radius: 5px;
+  border: 3px solid #d9d9ff;
+  padding: 15px 40px;
+  font-size: 25px;
+}
+.buttonsContainerMultiple .singleAffirmativePopup{
+  font-size: 20px;
+  padding: 20px 30px;
+}
+.singleAffirmativePopupRed{
+  background: #c42525;
+  border-color: #ff1818;
+  opacity: 0.9;
+}
+/* phones and small tablets */
+@media only screen and (max-width: 650px) {
+  .popupContainer{
+    padding: 40px;
+  }
+  .lowerPopup{
+    padding: 15px 20px;
+    gap: 29px;
+  }
+  .buttonsContainer{
+    flex-direction: column;
+    align-items: center;
+  }
+  .singleAffirmativePopup{
+    width: 100%;
+    margin: 5px 0;
+  }
+  .newIdContainer{
+    gap: 5px;
+  }
+  .keyId{
+    width: 36px;
+    height: 60px;
+    font-size: 28px;
+    outline: none;
+    border: 3px #af9ff6 solid;
+    border-radius: 2px;
+  }
+}

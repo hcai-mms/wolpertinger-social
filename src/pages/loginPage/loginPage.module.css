@@ -1,0 +1,265 @@
+.loginPageContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  color: white;
+  font-size: 30px;
+}
+.promptText {
+  font-weight: bold;
+  margin-bottom: 50px;
+}
+.loaderWrapper{
+  min-height: 100vh;
+  padding: 120px;
+  box-sizing: border-box;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: absolute;
+}
+.loader{
+    width: calc(70vw - 120px);
+    height: calc(70vh - 200px);
+    max-width: 400px;
+    min-height: 600px;
+    border-radius: 30px;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    z-index: 100;
+    position: relative;
+    animation: gradient 1.5s ease infinite;
+    background-size: 300% 300% !important;
+    background: linear-gradient(-15deg, rgba(255, 255, 255, 0.5), rgba(3, 3, 3, 0.1), rgba(255, 255, 255, 0.5), rgba(0, 0, 0, 0.1));
+}
+
+@keyframes gradient {
+	0% {
+		background-position: 0% 50%;
+	}
+	50% {
+		background-position: 100% 50%;
+	}
+	100% {
+		background-position: 0% 50%;
+	}
+}
+
+.codeInputContainer {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 50px;
+}
+
+.codeBox {
+  width: 40px;
+  height: 50px;
+  font-size: 24px;
+  text-align: center;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+}
+
+.codeBox:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.25);
+}
+
+.inputField:focus {
+  border-color: #007bff;
+}
+
+.notRegisteredLabel {
+  margin-bottom: 30px;
+  cursor: pointer;
+  text-decoration: underline;
+}
+.errorText {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: red;
+  font-size: 30px;
+  height: 30px;
+  min-height: 30px;
+  width: 100%;
+}
+
+
+
+
+
+
+
+/* new design */
+.wrapperLogin{
+  width: 100%;
+  min-height: 100vh;
+  position: relative;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  overflow: hidden;
+}
+.enterIdImage{
+  object-fit: cover;
+  object-position: center;
+  width: 100%;
+  position: absolute;
+  top: 0;
+  z-index: -1;
+  width: 528px;
+  margin-left: -24px;
+
+  width: 640px;
+  margin-left: -180px;
+}
+.bgImg{
+  object-fit: cover;
+  object-position: center;
+  width: 100vw;
+  min-height: 100vh;
+  position: absolute;
+  z-index: -3;
+  opacity: 0.5;
+}
+.badge{
+  /* background: #af9ff6; */
+  padding: 0px 32px 32px 32px;
+  border-radius: 0 0 25px 25px;
+  width: 350px;
+  box-sizing: border-box;
+  display: flex;
+  justify-content: center;
+  /* opacity: 0.4; */
+}
+.badgeUpper{
+  /* opacity: 0.4; */
+  height: 70px;
+  width: 350px;
+  border-radius: 20px 20px 0 0;
+  /* background: #af9ff6; */
+  margin-top: 260px;
+  /* -webkit-mask-composite: destination-out; */
+  /* mask-composite: exclude;
+  -webkit-mask-image: radial-gradient(circle, #0000 0 17px, #000 19px 100%);
+  mask-image: radial-gradient(circle, #0000 0 17px, #000 19px 100%); */
+}
+.innerBadge{
+  /* background: #e7e7f7; */
+  padding: 10px;
+  width: 100%;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+.textBadge{
+  font-family: "hacked_kerX", sans-serif;
+  color: #101010;
+  font-size: 52px;
+  width: 100%;
+  margin:0;
+  text-transform: uppercase;
+}
+.containerID{
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  flex: 1 1 70px;
+  gap: 7px;
+  padding: 10px 0px 10px 0;
+  margin-top: 20px;
+  margin-bottom: 90px;
+}
+.singleKeyInput{
+  box-sizing: border-box;
+  width: 38px;
+  text-align: center;
+  height: 64px;
+  font-family: "hacked_kerX", sans-serif;
+  font-size: 32px;
+  outline: none;
+  border: 2px #af9ff6 solid;
+  /* background: #fffcfc; */
+  border-radius: 5px;
+  display: flex;
+  align-items: center ;
+  justify-content: center;
+}
+.sealContainer{
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  padding-bottom: 10px;
+}
+.seal{
+  opacity: 0;
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  object-position: center;
+}
+.buttonContinue{
+  padding: 15px 25px;
+  background: #c42525;
+  border: 2px solid #FFFcfc;
+  opacity: 0.8;
+  border-radius: 5px;
+  color: #fffcfc;
+  font-size: 18px;
+  margin: 10px;
+}
+.noIdContainer{
+  padding: 10px 10px 10px 10px;
+  width: 340px;
+  box-sizing: border-box;
+  font-family: "hacked_kerX", sans-serif;
+  font-size: 18px;
+  display: flex;
+  justify-content: end;
+}
+.noId{
+  text-align: end;
+  margin: 0;
+  padding: 5px 10px;
+  background: rgba(0, 0, 0, 0.8);
+  opacity: 0.7;
+  border-radius: 5px;
+  font-size: 16px;
+  color: #c42525;
+  cursor: pointer;
+}
+
+
+
+
+
+
+/* phones and small tablets */
+@media only screen and (max-width: 650px) {
+  .loader{
+    width: 100%;
+    height: calc(70vh - 100px);
+  }
+  .loaderWrapper{
+    padding: 30px;
+  }
+  .wrapper{
+    gap: 50px;
+  }
+  .enterIdImage{
+    margin-top: -160px;
+  }
+  .badgeUpper{
+    margin-top: 100px;
+  }
+}

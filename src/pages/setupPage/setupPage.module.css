@@ -1,0 +1,131 @@
+.wrapper{
+  width: 100vw;
+  height: 100vh;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.container{
+  width: 100%;
+  max-width: 1000px;
+  display: flex;
+  flex-direction: column;
+  padding:  15vh 50px 10vh 50px;
+  box-sizing: border-box;
+  overflow: hidden;
+  align-items: center;
+  gap: 30px;
+  color: #f2f2f2;
+  overflow-y: auto;
+}
+.imageContainer{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 25vh;
+  width: 25vh;
+  position: relative;
+  min-height: 25vh;
+}
+.logo{
+  height: 25vh;
+  object-fit: cover;
+  object-position: center;
+}
+.loader{
+  border-radius: 10px;
+  position: absolute;
+  opacity: 0.4;
+  height: 100%;
+  width: 100%;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  animation: gradient 1.5s ease infinite;
+  background-size: 300% 300% !important;
+  background: linear-gradient(-15deg, rgba(255, 255, 255, 0.5), rgba(3, 3, 3, 0.1), rgba(255, 255, 255, 0.5), rgba(0, 0, 0, 0.1));
+}
+@keyframes gradient {
+	0% {
+		background-position: 0% 50%;
+	}
+	50% {
+		background-position: 100% 50%;
+	}
+	100% {
+		background-position: 0% 50%;
+	}
+}
+.breakingNews{
+  width: 100vw;
+  box-sizing: border-box;
+  padding: 40px 20px;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 32px;
+  opacity: 0.8;
+  color: #101010;
+  background: #f2f2f2;
+  font-family: "hacked_kerX" ,sans-serif;
+}
+
+.mainText{
+  margin: 0;
+  font-size: 24px;
+}
+
+.buttonsContainer{
+  width: 100%;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 50px;
+  gap: 20px;
+  position: relative;
+  bottom: 0px;
+}
+.button{
+  padding: 20px 40px;
+  font-size: 24px;
+  color: #101010;
+  background: #f2f2f2;
+  border-radius: 5px;
+  border: none;
+  width: 100%;
+  box-sizing: border-box;
+  font-weight: bold;
+  transition: 0.5s;
+  max-width: 1000px;
+  cursor: pointer;
+}
+.button:hover{
+  color: #202020;
+  letter-spacing: 2px;
+  background: #fffcfc;
+}
+
+/* phones */
+@media only screen and (max-width: 650px) {
+  .buttonsContainer{
+    padding: 20px;
+    gap: 20px;
+    position: relative;
+    bottom: 0px;
+  }
+  .wrapper{
+    width: 100vw;
+    height: 100vh;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .container{
+    padding:  15vh 30px 20px 30px;
+    overflow-y: auto;
+    gap: 30px;
+  }
+}

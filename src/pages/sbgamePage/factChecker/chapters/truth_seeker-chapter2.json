@@ -1,0 +1,945 @@
+[
+  {
+    "id": "start",
+    "next": "chapter2_editor1",
+    "speaker": "editor",
+    "text_de": "Gute Arbeit, um unter Druck ruhig zu bleiben. Lass uns jetzt \u00fcber **Glaubw\u00fcrdigkeit** sprechen, wem man vertrauen kann und warum.",
+    "text_en": "Nice work staying calm under pressure. Now let\u2019s talk about **credibility**, who to trust and why."
+  },
+  {
+    "id": "chapter2_editor1",
+    "next": "chapter2_editor2",
+    "speaker": "editor",
+    "text_de": "Wir sehen Beitr\u00e4ge mit wilden Wolpertinger-Behauptungen, und weißt du was? Sie benutzen einen so genannten \"Experten\", damit es echt klingt.",
+    "text_en": "We\u2019re seeing posts with wild Wolpertinger claims, and guess what? They're using a so-called \"expert\" to make it sound real."
+  },
+  {
+    "id": "chapter2_editor2",
+    "next": "chapter2_editor3",
+    "speaker": "editor",
+    "text_de": "Du  w\u00e4st \u00fcberrascht, wie schnell sich Dinge verbreiten, **nur weil jemand mit einem ausgefallenen Titel etwas Unerh\u00f6rtes sagt**.",
+    "text_en": "You\u2019d be surprised how fast stuff goes viral **just because someone with a fancy title says something outrageous**."
+  },
+  {
+    "id": "chapter2_editor3",
+    "next": "expert_post",
+    "speaker": "editor",
+    "text_de": "Dein Auftrag: **Pr\u00fcfe einen dieser \"Experten\" und helfen Sie den Leuten, echte Referenzen von roten Fahnen zu unterscheiden**. Bist du bereit?",
+    "text_en": "Your mission: **check one of these \"experts\" and help people spot real credentials vs. red flags**. Ready?"
+  },
+  {
+    "id": "expert_post",
+    "next": "chapter2_editor4",
+    "speaker": "post",
+    "text_de": "Wolpertinger gibt es wirklich! Dr. Ingrid Falkenstein, Wildtierforscherin, hat es in einem Podcast best\u00e4tigt.",
+    "text_en": "Wolpertingers are real! Dr. Ingrid Falkenstein, wildlife researcher, confirmed it on a podcast."
+  },
+  {
+    "choices": [
+      {
+        "next": "explain_fact_checking",
+        "speaker": "player",
+        "text_de": "Was ist Fakten\u00fcberpr\u00fcfung?",
+        "text_en": "What\u2019s fact-checking?"
+      },
+      {
+        "next": "check_expert",
+        "speaker": "player",
+        "text_de": "Los geht's.",
+        "text_en": "Let\u2019s do it."
+      }
+    ],
+    "id": "chapter2_editor4",
+    "speaker": "editor",
+    "text_de": "Dieser Beitrag geht viral. Bevor wir reagieren, **pr\u00fcfen wir die Fakten**.\nKannst du erkennen, ob dieser \"Experte\" echt ist?",
+    "text_en": "This post is going viral. Before we react, **let\u2019s check the facts**.\nCan you see if this \"expert\" is legit?"
+  },
+  {
+    "id": "explain_fact_checking",
+    "next": "explain_fact_checkinga",
+    "speaker": "editor",
+    "text_de": "Gute Frage. Fakten\u00fcberpr\u00fcfung bedeutet, **die Quellen hinter einer Behauptung nachzuschlagen**.\nWer hat es gesagt? Sind sie glaubw\u00fcrdig? Gibt es echte Beweise oder nur Rauch und Spiegel?",
+    "text_en": "Great question. Fact-checking means **looking up the sources behind a claim**. \nWho said it? Are they credible? Is there real evidence, or just smoke and mirrors?"
+  },
+  {
+    "id": "explain_fact_checkinga",
+    "next": "explain_fact_checkingb",
+    "speaker": "editor",
+    "text_de": "Dein Auftrag: **Rote Fahnen aufsp\u00fcren, Details \u00fcberpr\u00fcfen und daf\u00fcr sorgen, dass die Leute nicht verwirrt werden**.",
+    "text_en": "Your mission: **spot red flags, verify details, and keep people from getting confused**."
+  },
+  {
+    "asset": "fact_checking",
+    "choices": [
+      {
+        "next": "check_expert",
+        "speaker": "player",
+        "text_de": "Los geht's.",
+        "text_en": "Let\u2019s do it."
+      }
+    ],
+    "id": "explain_fact_checkingb",
+    "speaker": "sticker",
+    "text_de": ""
+  },
+  {
+    "choices": [
+      {
+        "next": "wrong_people_believe",
+        "speaker": "player",
+        "text_de": "Lies die Kommentare, um zu sehen, ob die Leute dir glauben.",
+        "text_en": "Skim the comments to see if people believe them."
+      },
+      {
+        "next": "correct_affiliations",
+        "speaker": "player",
+        "text_de": "Pr\u00fcfe akademische Arbeiten oder Hochschulschriften.",
+        "text_en": "Check academic papers or university pges."
+      },
+      {
+        "next": "wrong_check_followers",
+        "speaker": "player",
+        "text_de": "Schau dir die Anzahl ihrer Follower an.",
+        "text_en": "Look at their follower count."
+      },
+      {
+        "next": "correct_quoted",
+        "speaker": "player",
+        "text_de": "Pr\u00fcfe, ob sie bereits in glaubw\u00fcrdigen Medien zitiert wurden.",
+        "text_en": "See if they\u2019ve been quoted in credible outlets before."
+      }
+    ],
+    "id": "check_expert",
+    "speaker": "editor",
+    "text_de": "Gut, wie w\u00fcrdest du \u00fcberpr\u00fcfen, ob Dr. Falkenstein tats\u00e4chlich ein Wildtierforscher ist?",
+    "text_en": "Alright, how would you check if Dr. Falkenstein is actually a wildlife researcher?"
+  },
+  {
+    "id": "correct_affiliations",
+    "next": "correct_affiliations2a",
+    "speaker": "editor",
+    "text_de": "Gute Entscheidung. Wie sich herausstellte, ist Dr. Falkenstein gar keine Wissenschaftlerin, sondern eine Wellness-Bloggerin ohne biologischen Hintergrund.",
+    "text_en": "Good call. Turns out Dr. Falkenstein isn\u2019t a scientist at all, she\u2019s a wellness blogger with no biology background."
+  },
+  {
+    "asset": "IngridFalkenstein",
+    "id": "correct_affiliations2a",
+    "next": "correct_affiliations2",
+    "speaker": "post",
+    "text_de": "\"\u00d6ko-Psychobiologe\" mit einem \"PhD in Wellness-Wesen\" vom \"Pan-European Institute of Wellness Studies\".\nAutorin von \"Das verborgene Ged\u00e4chtnis der W\u00e4lder\" und Gr\u00fcnderin der \"Animal Sentience Initiative\".",
+    "text_en": "\"Eco-Psychobiologist\" with a \"PhD in Wellness being\" from the \"Pan-European Institute of Wellness Studies\" \nAuthor of \"The Hidden Memory of Forests\" and Founder of the \"Animal Sentience Initiative\""
+  },
+  {
+    "id": "correct_affiliations2",
+    "next": "write_post",
+    "speaker": "editor",
+    "text_de": "Ein weiterer guter Trick: Pr\u00fcfe, ob sie von **glaubw\u00fcrdigen Medien** zitiert werden. Wenn echte Experten ihnen vertrauen, ist das ein gutes Zeichen. Pr\u00fcfe immer an mehr als einer Stelle nach.",
+    "text_en": "Another good trick: check if **credible outlets** quote them. If real experts trust them, that\u2019s a good sign. Always cross-check in more than one place."
+  },
+  {
+    "id": "correct_quoted",
+    "next": "correct_quoted2a",
+    "speaker": "editor",
+    "text_de": "Super. Wie sich herausstellte, ist Dr. Falkenstein gar keine Wissenschaftlerin, sondern nur eine Wellness-Bloggerin ohne biologischen Hintergrund.",
+    "text_en": "Nice. Turns out Dr. Falkenstein isn\u2019t a scientist at all, she\u2019s just a wellness blogger with no biology background."
+  },
+  {
+    "asset": "IngridFalkenstein",
+    "id": "correct_quoted2a",
+    "next": "correct_quoted2",
+    "speaker": "post",
+    "text_de": "\"\u00d6ko-Psychobiologe\" mit einem \"PhD in Wellness-Wesen\" vom \"Pan-European Institute of Wellness Studies\".\nAutorin von \"Das verborgene Ged\u00e4chtnis der W\u00e4lder\" und Gr\u00fcnderin der \"Animal Sentience Initiative\".",
+    "text_en": "\"Eco-Psychobiologist\" with a \"PhD in Wellness being\" from the \"Pan-European Institute of Wellness Studies\"\nAuthor of \"The Hidden Memory of Forests\" and Founder of the \"Animal Sentience Initiative\""
+  },
+  {
+    "id": "correct_quoted2",
+    "next": "write_post",
+    "speaker": "editor",
+    "text_de": "Ein weiterer guter Schachzug? \u00dcberpr\u00fcfe den **akademischen oder institutionellen Hintergrund**. Ein echter Experte hat in der Regel Ver\u00f6ffentlichungen oder Mitgliedschaften, die man \u00fcberpr\u00fcfen kann.",
+    "text_en": "Another great move? Check their **academic or institutional background**. A real expert usually has published works or affiliations you can verify."
+  },
+  {
+    "id": "wrong_check_followers",
+    "next": "wrong_check_followersa",
+    "speaker": "editor",
+    "text_de": "Nicht wirklich. **Beliebtheit \u2260 Glaubw\u00fcrdigkeit**. Viele Influencer klingen \u00fcberzeugend, haben aber keine wirkliche Expertise.",
+    "text_en": "Not really. **Popularity \u2260 credibility**. Lots of influencers sound convincing but have zero real expertise."
+  },
+  {
+    "choices": [
+      {
+        "next": "correct_affiliations",
+        "speaker": "player",
+        "text_de": "Pr\u00fcfe akademische Arbeiten oder Universit\u00e4tsseiten.",
+        "text_en": "Check academic papers or university pages."
+      },
+      {
+        "next": "wrong_people_believe2",
+        "speaker": "player",
+        "text_de": "Lese die Kommentare, um zu sehen, ob die Leute dir glauben.",
+        "text_en": "Skim the comments to see if people believe them."
+      },
+      {
+        "next": "correct_quoted",
+        "speaker": "player",
+        "text_de": "Pr\u00fcfe, ob sie bereits in glaubw\u00fcrdigen Medien zitiert wurden.",
+        "text_en": "See if they\u2019ve been quoted in credible outlets before."
+      }
+    ],
+    "id": "wrong_check_followersa",
+    "speaker": "editor",
+    "text_de": "Pr\u00fcfe immer die Fakten, nicht die Anzahl der Fans.",
+    "text_en": "Always check the facts, not the fan count."
+  },
+  {
+    "id": "wrong_people_believe",
+    "next": "wrong_people_believe2a",
+    "speaker": "editor",
+    "text_de": "Das ist die Gefahr von **Echokammern**. **Viele Likes machen es nicht wahr**.",
+    "text_en": "That\u2019s the danger of **echo chambers**. **Lots of likes doesn\u2019t make it true**."
+  },
+  {
+    "choices": [
+      {
+        "next": "correct_affiliations",
+        "speaker": "player",
+        "text_de": "Pr\u00fcfe akademische Arbeiten oder Universit\u00e4tsseiten.",
+        "text_en": "Check academic papers or university pages."
+      },
+      {
+        "next": "wrong_check_followers2",
+        "speaker": "player",
+        "text_de": "Schaue dir die Anzahl ihrer Follower an.",
+        "text_en": "Look at their follower count."
+      },
+      {
+        "next": "correct_quoted",
+        "speaker": "player",
+        "text_de": "Pr\u00fcfe, ob sie bereits in glaubw\u00fcrdigen Medien zitiert wurden.",
+        "text_en": "See if they\u2019ve been quoted in credible outlets before."
+      }
+    ],
+    "id": "wrong_people_believea",
+    "speaker": "editor",
+    "text_de": "Wir wollen Beweise, keinen Beifall.",
+    "text_en": "We want evidence, not applause."
+  },
+  {
+    "id": "wrong_people_believe2",
+    "next": "wrong_people_believe2a",
+    "speaker": "editor",
+    "text_de": "Das ist die Gefahr von **Echokammern**. **Viele Likes machen es nicht wahr**.",
+    "text_en": "That\u2019s the danger of **echo chambers**. **Lots of likes doesn\u2019t make it true**."
+  },
+  {
+    "choices": [
+      {
+        "next": "correct_affiliations",
+        "speaker": "player",
+        "text_de": "Pr\u00fcfe akademische Arbeiten oder Hochschulschriften.",
+        "text_en": "Check academic papers or university papers."
+      },
+	  {
+        "next": "wrong_check_followers2",
+        "speaker": "player",
+        "text_de": "Schaue dir die Anzahl ihrer Follower an.",
+        "text_en": "Look at their follower count."
+      },
+      {
+        "next": "correct_quoted",
+        "speaker": "player",
+        "text_de": "Pr\u00fcfe, ob sie bereits in glaubw\u00fcrdigen Quellen zitiert wurden.",
+        "text_en": "See if they\u2019ve been quoted in credible sources before."
+      }
+    ],
+    "id": "wrong_people_believe2a",
+    "speaker": "editor",
+    "text_de": "Wir suchen nach Beweisen, nicht nach Beifall.",
+    "text_en": "We\u2019re looking for evidence, not applause."
+  },
+  {
+    "id": "wrong_check_followers2",
+    "next": "wrong_check_followers2a",
+    "speaker": "editor",
+    "text_de": "Nicht unbedingt. **Beliebtheit \u2260 Glaubw\u00fcrdigkeit**. Viele Influencer klingen \u00fcberzeugend, haben aber keinerlei echte Expertise.",
+    "text_en": "Not necessarily. **Popularity \u2260 credibility**. Lots of influencers sound convincing but have zero real expertise."
+  },
+  {
+    "choices": [
+      {
+        "next": "correct_affiliations",
+        "speaker": "player",
+        "text_de": "Pr\u00fcfe akademische Arbeiten oder Universit\u00e4tsseiten.",
+        "text_en": "Check academic papers or university pages."
+      },
+      {
+        "next": "correct_quoted",
+        "speaker": "player",
+        "text_de": "Pr\u00fcfe, ob sie bereits in glaubw\u00fcrdigen Quellen zitiert wurden.",
+        "text_en": "See if they\u2019ve been quoted in credible sources before."
+      }
+    ],
+    "id": "wrong_check_followers2a",
+    "speaker": "editor",
+    "text_de": "Pr\u00fcfe immer die Fakten, nicht die Anzahl der Fans.",
+    "text_en": "Always check the facts, not the fan count."
+  },
+  {
+    "id": "write_post",
+    "next": "write_post2",
+    "speaker": "editor",
+    "text_de": "Gute Arbeit, den falschen Experten zu erkennen. Jetzt wollen wir mal sehen, ob du das **verantwortlich** kommunizieren kannst.",
+    "text_en": "Great job spotting the fake expert. Now let\u2019s see if you can communicate that **responsibly**."
+  },
+  {
+    
+    "choices_carrousel": [
+      {
+        "next": "post_fake_expert",
+        "speaker": "player_post",
+        "text_de": "Wer interessiert sich schon f\u00fcr Abschl\u00fcsse? Ingrid klingt f\u00fcr uns \u00fcberzeugend!",
+        "text_en": "Who cares about degrees? Ingrid sounds convincing to us!",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "post_debunk",
+        "speaker": "player_post",
+        "text_de": "Ger\u00fcchte \u00fcberpr\u00fcfen: Kein verifizierter Wildtierexperte hat die j\u00fcngsten Wolpertinger-Sichtungen best\u00e4tigt.",
+        "text_en": "Rumors check: No verified wildlife expert has confirmed recent Wolpertinger sightings.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "post_conspiracy",
+        "speaker": "player_post",
+        "text_de": "Podcast-Star verbreitet Wolpertinger-Wahrheit, die von den Medien nicht aufgegriffen wird.",
+        "text_en": "Podcast star spreads Wolpertinger truth the media won\u2019t touch.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      }
+    ],
+    "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      },
+      {
+        "carrousel_action": false,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Nicht dieses",
+        "text_en": "Not this one"
+      }
+    ],
+    "id": "write_post2",
+    "speaker": "editor",
+    "text_de": "Schreibe einen Beitrag, der die Verwirrung aufkl\u00e4rt, **ohne** das Ger\u00fccht zu verst\u00e4rken.",
+    "text_en": "Write a post that clears up the confusion **without** boosting the rumor."
+  },
+  {
+    "id": "post_debunk",
+    "next": "post_debunka",
+    "speaker": "editor",
+    "text_de": "Jemand hat auf deinen Beitrag geantwortet...",
+    "text_en": "Someone replied to your post..."
+  },
+  {
+    "id": "post_debunka",
+    "next": "post_debunk_editor",
+    "speaker": "post",
+    "text_de": "Danke f\u00fcr die klaren Informationen. Gut zu wissen, was real ist.",
+    "text_en": "Thanks for the clear info. Good to know what\u2019s real."
+  },
+  {
+    "id": "post_debunk_editor",
+    "next": "post_debunk_editora",
+    "speaker": "editor",
+    "text_de": "Solide Arbeit. **Du hast die Behauptung benannt, gezeigt, dass sie ungepr\u00fcft ist, und Verwirrung vermieden**. Das st\u00e4rkt das Vertrauen.",
+    "text_en": "Solid work. **You named the claim, showed it\u2019s unverified, and avoided confusion**. That builds trust."
+  },
+  {
+    "id": "post_debunk_editora",
+    "next": "editor_post_challenge",
+    "speaker": "editor",
+    "text_de": "Bonuspunkte f\u00fcr den Tonfall. Ruhig, sachlich und konzentriert. So erhalten Sie Ihre Glaubw\u00fcrdigkeit.",
+    "text_en": "Bonus points for tone. Calm, factual, and focused. That\u2019s how you keep credibility strong."
+  },
+  {
+    "id": "post_conspiracy",
+    "next": "post_conspiracya",
+    "speaker": "editor",
+    "text_de": "Jemand hat auf deinen Beitrag geantwortet...",
+    "text_en": "Someone replied to your post..."
+  },
+  {
+    "id": "post_conspiracya",
+    "next": "post_conspiracy_editor",
+    "speaker": "post",
+    "text_de": "Das stimmt. Die Mainstream-Wissenschaft verbirgt immer die Wahrheit.",
+    "text_en": "Right. Mainstream science always hides the truth."
+  },
+  {
+    "id": "post_conspiracy_editor",
+    "next": "post_conspiracy_editora",
+    "speaker": "editor",
+    "text_de": "Ups. Diese Art von Schlagzeile n\u00e4hrt das Verschw\u00f6rungsdenken, auch wenn du es nicht so gemeint haben. Es klingt so, als w\u00fcrdest auch  du daran glauben.",
+    "text_en": "Oops. That kind of headline feeds conspiracy thinking, even if you didn\u2019t mean it. It makes it sound like you believe it too."
+  },
+  {
+    
+    "choices_carrousel": [
+      {
+        "next": "post_debunk",
+        "speaker": "player_post",
+        "text_de": "Ger\u00fcchte \u00fcberpr\u00fcfen: Kein verifizierter Wildtierexperte hat die j\u00fcngsten Wolpertinger-Sichtungen best\u00e4tigt.",
+        "text_en": "Rumors check: No verified wildlife expert has confirmed recent Wolpertinger sightings.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "post_fake_expert2",
+        "speaker": "player_post",
+        "text_de": "Wer interessiert sich schon f\u00fcr Abschl\u00fcsse? Ingrid klingt f\u00fcr uns \u00fcberzeugend!",
+        "text_en": "Who cares about degrees? Ingrid sounds convincing to us!",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      }
+    ],
+    "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      },
+      {
+        "carrousel_action": false,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Nicht dieses",
+        "text_en": "Not this one"
+      }
+    ],
+    "id": "post_conspiracy_editora",
+    "speaker": "editor",
+    "text_de": "Lass es uns noch einmal versuchen. Wir wollen Klarheit, nicht Verwirrung.",
+    "text_en": "Let\u2019s try again. We want clarity, not confusion."
+  },
+  {
+    "id": "post_fake_expert",
+    "next": "post_fake_expert_editor",
+    "speaker": "post",
+    "text_de": "Ehrlich gesagt, vertraue ich ihnen mehr als den Wissenschaftlern. Wenigstens sprechen sie deutlich.",
+    "text_en": "Honestly, I trust them more than scientists. At least they speak clearly."
+  },
+  {
+    "id": "post_fake_expert_editor",
+    "next": "post_fake_expert_editora",
+    "speaker": "editor",
+    "text_de": "**Stil kann \u00fcberzeugend sein, aber Stil \u2260 Wahrheit**. Eine Mitteilung ohne Fakten kann Ihr Publikum verwirren.",
+    "text_en": "**Style can be convincing, but style \u2260 truth**. Sharing without facts can confuse your audience."
+  },
+  {
+    
+    "choices_carrousel": [
+      {
+        "next": "post_debunk",
+        "speaker": "player_post",
+        "text_de": "Ger\u00fcchte \u00fcberpr\u00fcfen: Kein verifizierter Wildtierexperte hat die j\u00fcngsten Wolpertinger-Sichtungen best\u00e4tigt.",
+        "text_en": "Rumors check: No verified wildlife expert has confirmed recent Wolpertinger sightings.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "post_conspiracy2",
+        "speaker": "player_post",
+        "text_de": "Podcast-Star verbreitet Wolpertinger-Wahrheit, die von den Medien nicht aufgegriffen wird.",
+        "text_en": "Podcast star spreads Wolpertinger truth the media won\u2019t touch.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      }
+    ],
+    "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      },
+      {
+        "carrousel_action": false,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Nicht dieses",
+        "text_en": "Not this one"
+      }
+    ],
+    "id": "post_fake_expert_editora",
+    "speaker": "editor",
+    "text_de": "Lass uns zur\u00fcckgehen und die Sache mit **Beweisen** und nicht mit Vibes betrachten.",
+    "text_en": "Let\u2019s go back and frame this with **evidence**, not vibes."
+  },
+  {
+    "id": "post_conspiracy2",
+    "next": "post_conspiracy_editor2",
+    "speaker": "post",
+    "text_de": "Das stimmt. Die Wissenschaft vertuscht so etwas immer.",
+    "text_en": "Right. Science always covers this stuff up."
+  },
+  {
+    "id": "post_conspiracy_editor2",
+    "next": "post_conspiracy_editor2a",
+    "speaker": "editor",
+    "text_de": "Ups. Diese Art von Schlagzeile sch\u00fcrt Verschw\u00f6rungsgedanken, auch wenn eu es nicht so gemeint haben. Es klingt so, als w\u00fcrdest du auch daran glauben.",
+    "text_en": "Oops. That kind of headline fuels conspiracy thinking, even if you didn\u2019t mean it. It makes it sound like you believe it too."
+  },
+  {
+    
+    "choices_carrousel": [
+      {
+        "next": "post_debunk",
+        "speaker": "player_post",
+        "text_de": "Ger\u00fcchte \u00fcberpr\u00fcfen: Kein verifizierter Wildtierexperte hat die j\u00fcngsten Wolpertinger-Sichtungen best\u00e4tigt.",
+        "text_en": "Rumors check: No verified wildlife expert has confirmed recent Wolpertinger sightings.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      }
+    ],
+    "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      }
+    ],
+    "id": "post_conspiracy_editor2s",
+    "speaker": "editor",
+    "text_de": "Versuchen wir es noch einmal, wir wollen **Klarheit**, nicht Verwirrung.",
+    "text_en": "Let\u2019s try again, we want **clarity**, not confusion."
+  },
+  {
+    "id": "post_fake_expert2",
+    "next": "post_fake_expert2a",
+    "speaker": "editor",
+    "text_de": "Du hast eine neue Antwort erhalten...",
+    "text_en": "You got a new reply..."
+  },
+  {
+    "id": "post_fake_expert2a",
+    "next": "post_fake_expert_editor2",
+    "speaker": "post",
+    "text_de": "Ehrlich gesagt, vertraue ich ihnen mehr als den Wissenschaftlern. Wenigstens sprechen sie deutlich.",
+    "text_en": "Honestly, I trust them more than scientists. At least they speak clearly."
+  },
+  {
+    "id": "post_fake_expert_editor2",
+    "next": "post_fake_expert_editor2a",
+    "speaker": "post",
+    "text_de": "Stil kann \u00fcberzeugend sein, aber Stil \u2260Wahrheit. Eine Mitteilung ohne Fakten kann Ihr Publikum verwirren.",
+    "text_en": "Style can be convincing, but style \u2260truth. Sharing without facts can confuse your audience."
+  },
+  {
+    
+    "choices_carrousel": [
+      {
+        "next": "post_debunk",
+        "speaker": "player_post",
+        "text_de": "Ger\u00fcchte \u00fcberpr\u00fcfen: Kein verifizierter Wildtierexperte hat die j\u00fcngsten Wolpertinger-Sichtungen best\u00e4tigt.",
+        "text_en": "Rumors check: No verified wildlife expert has confirmed recent Wolpertinger sightings.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      }
+    ],
+    "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      }
+    ],
+    "id": "post_fake_expert_editor2a",
+    "speaker": "editor",
+    "text_de": "Lass uns zur\u00fcckgehen und die Sache mit **Beweisen** und nicht mit Vibes betrachten.",
+    "text_en": "Let\u2019s go back and frame this with **evidence**, not vibes."
+  },
+  {
+    "id": "editor_post_challenge",
+    "next": "post_challenge",
+    "speaker": "editor",
+    "text_de": "Gerade als alles klar ist, stellt jemand in den Kommentaren deinen Beitrag in Frage.",
+    "text_en": "Just when it's clear, someone in the comments challenges your post."
+  },
+  {
+    "id": "post_challenge",
+    "next": "editor_post_challenge2",
+    "speaker": "post",
+    "text_de": "Und wer entscheidet \u00fcberhaupt, wer ein \"echter Experte\" ist? Vielleicht wollen die Institutionen einfach nicht, dass wir das wissen.",
+    "text_en": "Well, who even decides who a \"real expert\" is? Maybe institutions just don\u2019t want us to know."
+  },
+  {
+    "id": "editor_post_challenge2",
+    "next": "editor_post_challenge2a",
+    "speaker": "editor",
+    "text_de": "Das ist eine knifflige Sache. Der Leser ist skeptisch, das ist im Moment sehr verbreitet.",
+    "text_en": "This is a tricky one. The reader\u2019s skeptical, super common right now."
+  },
+  {
+    
+    "choices_carrousel": [
+      {
+        "next": "post_attack",
+        "speaker": "player_post",
+        "text_de": "Du bist eindeutig ungebildet.",
+        "text_en": "You\u2019re clearly not educated.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "post_paranoid",
+        "speaker": "player_post",
+        "text_de": "Du bist paranoid.",
+        "text_en": "You\u2019re being paranoid.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "post_skept",
+        "speaker": "player_post",
+        "text_de": "Skepsis ist angebracht. Wir sollten Quellen pr\u00fcfen, die transparent sind und von Fachleuten \u00fcberpr\u00fcft wurden.",
+        "text_en": "Fair to be skeptical. Let\u2019s check sources that are transparent and peer-reviewed.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      }
+    ],
+    "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      },
+      {
+        "carrousel_action": false,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Nicht dieses",
+        "text_en": "Not this one"
+      }
+    ],
+    "id": "editor_post_challenge2a",
+    "speaker": "editor",
+    "text_de": "Kannst du **respektvoll** antworten und trotzdem Ihre Glaubw\u00fcrdigkeit untermauern?",
+    "text_en": "Can you reply **respectfully** and still back up credibility?"
+  },
+  {
+    "id": "post_skept",
+    "next": "post_skepta",
+    "speaker": "editor",
+    "text_de": "Jemand hat auf deinen Beitrag geantwortet...",
+    "text_en": "Someone replied to your post..."
+  },
+  {
+    "id": "post_skepta",
+    "next": "post_skep_editor",
+    "speaker": "post",
+    "text_de": "Okay, fair. Ich m\u00f6chte nur verstehen, was echt ist und was Spinnerei ist.",
+    "text_en": "Okay, fair. I just want to understand what\u2019s real and what\u2019s spin."
+  },
+  {
+    "id": "post_skep_editor",
+    "next": "post_skep_editora",
+    "speaker": "editor",
+    "text_de": "Sehr sch\u00f6n. Du hast sie geh\u00f6rt und sich trotzdem an die Fakten gehalten. Diese Art der Reaktion er\u00f6ffnet den Dialog, anstatt ihn abzubrechen.",
+    "text_en": "Nice. You heard them and still stuck to facts. That kind of response opens dialogue instead of shutting it down."
+  },
+  {
+    "id": "post_skep_editora",
+    "next": "chapter2_end",
+    "speaker": "editor",
+    "text_de": "Durch die Nennung begutachteter Quellen hast du gezeigt, wie man Behauptungen \u00fcberpr\u00fcfen kann, ohne sich auf pers\u00f6nliche Angriffe oder blindes Vertrauen zu verlassen.",
+    "text_en": "By naming peer-reviewed sources, you showed how to verify claims without relying on personal attacks or blind trust."
+  },
+  {
+    "id": "post_paranoid",
+    "next": "post_paranoida",
+    "speaker": "editor",
+    "text_de": "Jemand hat auf deinen Beitrag geantwortet...",
+    "text_en": "Someone replied to your post..."
+  },
+  {
+    "id": "post_paranoida",
+    "next": "post_paranoid_editor",
+    "speaker": "post",
+    "text_de": "Wow, so kann man Leute zum Schweigen bringen. Typisch Medien.",
+    "text_en": "Wow, way to shut people down. Typical media."
+  },
+  {
+    "id": "post_paranoid_editor",
+    "next": "post_paranoid_editora",
+    "speaker": "editor",
+    "text_de": "Diese Reaktion blockiert das Vertrauen. Selbst wenn man ver\u00e4rgert ist, vergr\u00f6\u00dfert die Bezeichnung \"paranoid\" nur die Kluft.",
+    "text_en": "That response blocks trust. Even if you\u2019re annoyed, calling someone \"paranoid\" just widens the gap."
+  },
+  {
+    
+    "choices_carrousel": [
+      {
+        "next": "post_skept",
+        "speaker": "player_post",
+        "text_de": "Skepsis ist angebracht. Wir sollten Quellen pr\u00fcfen, die transparent sind und von Fachleuten \u00fcberpr\u00fcft wurden.",
+        "text_en": "Fair to be skeptical. Let\u2019s check sources that are transparent and peer-reviewed.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "post_attack2",
+        "speaker": "player_post",
+        "text_de": "Du bist eindeutig ungebildet.",
+        "text_en": "You\u2019re clearly not educated.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      }
+    ],
+    "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      },
+      {
+        "carrousel_action": false,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Nicht dieses",
+        "text_en": "Not this one"
+      }
+    ],
+    "id": "post_paranoid_editora",
+    "speaker": "editor",
+    "text_de": "Streben Sie beim n\u00e4chsten Mal nach Verst\u00e4ndnis. Skepsis kann zu guten Fragen f\u00fchren, wenn wir sie richtig handhaben",
+    "text_en": "Aim for understanding next time. Skepticism can lead to good questions if we handle it right"
+  },
+  {
+    "id": "post_attack",
+    "next": "post_attacka",
+    "speaker": "editor",
+    "text_de": "Jemand hat auf deinen Beitrag geantwortet...",
+    "text_en": "Someone replied to your post..."
+  },
+  {
+    "id": "post_attacka",
+    "next": "post_attack_editor",
+    "speaker": "post",
+    "text_de": "Wenn ich also keinen Doktortitel habe, kann ich keine Fragen stellen? Alles klar.",
+    "text_en": "So if I don\u2019t have a PhD, I can\u2019t ask questions? Got it."
+  },
+  {
+    "id": "post_attack_editor",
+    "next": "post_attack_editora",
+    "speaker": "editor",
+    "text_de": "Autsch. Das f\u00fchlte sich pers\u00f6nlich an. **Menschen m\u00fcssen sich geh\u00f6rt und nicht beurteilt f\u00fchlen**. Hinterfrage Ideen, nicht die Person.",
+    "text_en": "Ouch. That felt personal. **People need to feel heard, not judged**. Challenge ideas, not the person."
+  },
+  {
+    
+    "choices_carrousel": [
+      {
+        "next": "post_skept",
+        "speaker": "player_post",
+        "text_de": "Skepsis ist angebracht. Wir sollten Quellen pr\u00fcfen, die transparent sind und von Fachleuten \u00fcberpr\u00fcft wurden.",
+        "text_en": "Fair to be skeptical. Let\u2019s check sources that are transparent and peer-reviewed.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "post_paranoid2",
+        "speaker": "player_post",
+        "text_de": "Du bist paranoid.",
+        "text_en": "You\u2019re being paranoid.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      }
+    ],
+    "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      },
+      {
+        "carrousel_action": false,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Nicht dieses",
+        "text_en": "Not this one"
+      }
+    ],
+    "id": "post_attack_editora",
+    "speaker": "editor",
+    "text_de": "Versuchen wir es mit einer Antwort, die **neugierig, nicht k\u00e4mpferisch** ist. So baut man Vertrauen auf, besonders bei Skeptikern.",
+    "text_en": "Let\u2019s try a response that\u2019s **curious, not combative**. That\u2019s how you build trust, especially with skeptics."
+  },
+  {
+    "id": "post_attack2",
+    "next": "post_attack2a",
+    "speaker": "editor",
+    "text_de": "Jemand hat auf deinen Beitrag geantwortet...",
+    "text_en": "Someone replied to your post..."
+  },
+  {
+    "id": "post_attack2a",
+    "next": "post_attack_editor2",
+    "speaker": "post",
+    "text_de": "Wenn ich also keinen Doktortitel habe, kann ich keine Fragen stellen? Alles klar.",
+    "text_en": "So if I don\u2019t have a PhD, I can\u2019t ask questions? Got it."
+  },
+  {
+    "id": "post_attack_editor2",
+    "next": "post_attack_editor2a",
+    "speaker": "editor",
+    "text_de": "Autsch. Das f\u00fchlte sich pers\u00f6nlich an. **Menschen m\u00fcssen sich geh\u00f6rt und nicht verurteilt f\u00fchlen**. Stelle die Behauptung in Frage, nicht die Person.",
+    "text_en": "Ouch. That felt personal. **People need to feel heard, not judged**. Challenge the claim, not the person."
+  },
+  {
+    
+    "choices_carrousel": [
+      {
+        "next": "post_skept",
+        "speaker": "player_post",
+        "text_de": "Skepsis ist angebracht. Wir sollten Quellen pr\u00fcfen, die transparent sind und von Fachleuten \u00fcberpr\u00fcft wurden.",
+        "text_en": "Fair to be skeptical. Let\u2019s check sources that are transparent and peer-reviewed.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      }
+    ],
+    "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      }
+    ],
+    "id": "post_attack_editor2a",
+    "speaker": "editor",
+    "text_de": "Versuchen wir es mit einer Antwort, die neugierig und nicht k\u00e4mpferisch ist. So baut man Vertrauen auf, besonders bei Skeptikern.",
+    "text_en": "Let\u2019s try a response that\u2019s curious, not combative. That\u2019s how you build trust, especially with skeptics."
+  },
+  {
+    "id": "post_paranoid2",
+    "next": "post_paranoid2a",
+    "speaker": "editor",
+    "text_de": "Jemand hat dir geantwortet...",
+    "text_en": "Someone replied to you..."
+  },
+  {
+    "id": "post_paranoid2a",
+    "next": "post_paranoid_editor2",
+    "speaker": "post",
+    "text_de": "Wow, so kann man Leute zum Schweigen bringen. Typisch Medien.",
+    "text_en": "Wow, way to shut people down. Typical media."
+  },
+  {
+    "id": "post_paranoid_editor2",
+    "next": "post_paranoid_editor2a",
+    "speaker": "editor",
+    "text_de": "Mit dieser Reaktion wird das Vertrauen zerst\u00f6rt. Selbst wenn man ver\u00e4rgert ist, vergr\u00f6\u00dfert die Bezeichnung \"paranoid\" nur die Kluft.",
+    "text_en": "That response shuts the door on trust. Even if you\u2019re annoyed, calling someone \"paranoid\" just widens the gap."
+  },
+  {
+    
+    "choices_carrousel": [
+      {
+        "next": "post_skept",
+        "speaker": "player_post",
+        "text_de": "Skepsis ist angebracht. Wir sollten Quellen pr\u00fcfen, die transparent sind und von Fachleuten \u00fcberpr\u00fcft wurden.",
+        "text_en": "Fair to be skeptical. Let\u2019s check sources that are transparent and peer-reviewed.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      }
+    ],
+    "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      }
+    ],
+    "id": "post_paranoid_editor2a",
+    "speaker": "editor",
+    "text_de": "Lass uns das n\u00e4chste Mal **Verst\u00e4ndnis** anstreben. Skepsis kann der Anfang von kritischem Denken sein, wenn man es richtig anpackt.",
+    "text_en": "Let\u2019s go for **understanding** next time. Skepticism can be the start of critical thinking if handled right."
+  },
+  {
+    "id": "chapter2_end",
+    "next": "chapter2_end1",
+    "speaker": "editor",
+    "text_de": "Gute Arbeit, **Wahrheitssuchende**. Du bist gerade einem klassischen Fehlinformationstrick ausgewichen: **falsche Autorit\u00e4t**.",
+    "text_en": "Nice work, **Truth Seeker**. You\u2019ve just dodged a classic misinformation trick: **fake authority**."
+  },
+  {
+    "id": "chapter2_end1",
+    "next": "chapter2_end2",
+    "speaker": "editor",
+    "text_de": "Wenn Menschen versuchen, glaubw\u00fcrdig zu wirken, kleben sie oft einen Titel an einen Namen oder verweisen auf vage \"Experten\". Das funktioniert - bis jemand wie du die Fakten **\u00fcberpr\u00fcft**.\n\u2705 Du  hast Referenzen **\u00fcberpr\u00fcft**.\n\u2705 Du hast den Bericht verantwortungsbewusst **umgeschrieben**.\n\u2705 Du bist **mit Kritik umgegangen**, ohne abweisend zu sein.",
+    "text_en": "When people try to sound credible, they often slap a title on a name or reference vague \"experts\". It works \u2014 until someone like you **checks the facts**.\n\u2705 You **verified** credentials.\n\u2705 You **rewrote** the narrative responsibly.\n\u2705 You **handled pushback** without being dismissive."
+  },
+  {
+    "id": "chapter2_end2",
+    "next": "chapter2_end3",
+    "speaker": "editor",
+    "text_de": "Denke daran: Echtes Fachwissen hinterl\u00e4sst Spuren: **Forschung, Zugeh\u00f6rigkeit, Transparenz**. Und wenn du dich nicht sicher sind, sag: **Ich wei\u00df es noch nicht, aber ich werde es \u00fcberpr\u00fcfen**. Das ist kluge Berichterstattung.",
+    "text_en": "Remember: real expertise leaves a trail: **research, affiliations, transparency**. And if you're not sure, say: **I don\u2019t know yet, but I\u2019ll check**. That\u2019s smart reporting."
+  },
+  {
+    "choices_next_chapter": [
+      {
+        "action": true,
+        "next": "None",
+        "speaker": "player",
+        "text_de": "Ich bin bereit f\u00fcr die n\u00e4chste Herausforderung!",
+        "text_en": "I'm ready for the next challenge!"
+      }
+    ],
+    "id": "chapter2_end3",
+    "speaker": "editor",
+    "text_de": "Du hast gerade die Online-Welt ein wenig schwerer zu t\u00e4uschen gemacht. Machen wir weiter, es gibt noch mehr Tricks zu entdecken.",
+    "text_en": "You\u2019ve just made the online world a little harder to fool. Let's continue, there are deeper tricks to uncover."
+  }
+]

@@ -1,0 +1,44 @@
+[
+  {
+    "id": "start",
+    "next": "editor_1",
+    "speaker": "editor",
+    "text_de": "Du hast es geschafft! \ud83c\udf89\nDanke, dass du **Wolpertinger Social** gespielt hast.",
+    "text_en": "You made it! \ud83c\udf89\nThanks for playing **Wolpertinger Social**."
+  },
+  {
+    "id": "editor_1",
+    "next": "editor_2",
+    "speaker": "editor",
+    "text_de": "Du hast **Ger\u00fcchte durchschaut, Verschw\u00f6rungen umgangen und bist auf dem Laufenden geblieben, als das Internet unheimlich wurde**.",
+    "text_en": "You **cut through rumors, dodged conspiracies, and stayed sharp when the internet got weird**."
+  },
+  {
+    "id": "editor_2",
+    "next": "editor_3",
+    "speaker": "editor",
+    "text_de": "Du hast soeben dein kritisches Denken gesch\u00e4rft. \ud83e\udde0\u2728",
+    "text_en": "You just leveled up your critical thinking. \ud83e\udde0\u2728"
+  },
+  {
+    "id": "editor_3",
+    "next": "editor_4",
+    "speaker": "editor",
+    "text_de": "Aber denke daran, **das war nicht nur ein Spiel**. Diese Tricks tauchen in echten Feeds auf.",
+    "text_en": "But remember, **this wasn't just a game**. These tricks show up in real feeds."
+  },
+  {
+    "id": "editor_4",
+    "next": "editor_5",
+    "speaker": "editor",
+    "text_de": "Der n\u00e4chste virale Claim? Der n\u00e4chste Kommentar-Krieg?\nDie n\u00e4chste \"Zu-gut-um-wahr-zu-sein\"-Schlagzeile?",
+    "text_en": "The next viral claim? The next comment war?\nThe next too-good-to-be-true headline?"
+  },
+  {
+    "id": "editor_5",
+    "next": "None",
+    "speaker": "editor",
+    "text_de": "Du wirst bereit sein, denn jetzt **bl\u00e4ttern Sie nicht mehr nur... du denkst auch mit**.",
+    "text_en": "You'll be ready, because now, **you don't just scroll... you think**."
+  }
+]

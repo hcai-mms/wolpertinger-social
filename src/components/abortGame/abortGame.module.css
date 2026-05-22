@@ -1,0 +1,31 @@
+.settings{
+  top: 40px;
+  left: 40px;
+  display: flex;
+  gap: 20px;
+  position: absolute;
+  z-index: 100;
+  
+}
+
+.settingsOpen{
+  border-radius: 4px;
+  font-weight: 400;
+  border-bottom: 1px #af9ff7 solid;
+  background-color: rgba(235, 235, 235, 0.05);
+  backdrop-filter: blur(20px);
+  font-size: 18px;
+  color: #af9ff7;
+  padding: 6px 22px;
+  cursor: pointer;
+  line-height: 1.75;
+  letter-spacing: 0.02857em;
+}
+
+/* phones and small tablets */
+@media only screen and (max-width: 650px) {
+  .settings{
+    top: 20px;
+    left: 20px;
+  }
+}

@@ -1,0 +1,11 @@
+.outer{
+  display: flex;
+  align-items: center;
+  padding: 10px 30px;
+  border: 2px solid rgba(255, 255, 255, 0.1);
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 20px;
+  box-sizing: border-box;
+  flex-direction: column;
+  justify-content: space-between;
+}

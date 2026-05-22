@@ -1,0 +1,449 @@
+{
+  "setup": {
+    "dialog_title": "We're sorry to see you go!",
+    "dialog_message": "This interactive experience requires minimal info (no names, no personal details). It helps us improve and understand how players engage",
+    "dialog_confirm": "I prefer not to",
+    "dialog_cancel": "Let's continue",
+    "select_language": "Select language:",
+    "welcome": "Welcome Reporter!",
+    "ready": "Ready to dig into reliable / shady news?",
+    "start": "Ready",
+    "select_topic": "Your mission awaits. Pick your topic",
+    "login": "Login",
+    "not_registered": "I don't have a reporter ID",
+    "login_failed": "Login Failed!",
+    "waiting": "Waiting...",
+    "next": "Next",
+    "gdpr": "Your data will be stored anonymously, such that it cannot be traced back to you. It will only be used for scientific research purposes.\nParticipation is entirely voluntary. You are free to withdraw at any time. If you send an email to EMAIL, we will remove your data.\nBy clicking “I consent”, you consent to the use of your data as specified above, that you are at least 13 years old (or have a parent/guardian’s consent), and confirm that you have read and understood the information provided.\nThis study is performed by NAME a student under the supervision of Prof. D.I. Mag. Dr. Markus Schedl of the Human-centered AI group at JKU. If you have any questions, you can email EMAIL.",
+    "cancel": "Cancel",
+    "confirm": "I consent",
+    
+    "select_age_ignore": "Prefer not to answer",
+    "data_consent_error": "You must consent to data protection before you can continue.",
+    "age_group": "Age group",
+    "show_reporter_code_text1": "Now that you're ready, here is your secret reporter ID:",
+    "show_reporter_code_text2": "Save your reporter ID to skip registration next time and jump straight into identifying misleading headlines!",
+    
+    "select_age": "Welcome to the team!\nHow old are you?",
+    "reporter_id_question": "Enter your reporter ID",
+    "i_consent": "I consent",
+    "deny": "Deny",
+    "page_name_consent": "Data consent",
+    "less_info": "Less info",
+    "more_info": "More info",
+    "data_protection_main": "In the game, you will **look at news headlines and decide if they seem trustworthy or misleading**.\n\nYour participation is voluntary, you can stop at any time, and your answers are anonymous and used only for research. There are no known risks, though evaluating headlines may feel mentally demanding.\n\nBy continuing, you confirm that you are **13 or older** (or have a parent/guardian’s consent) and that you **agree to take part in this study**",
+    "data_protection_additional": "**About the Study**\n\nThis game is part of a research activity from **Johannes Kepler University (JKU), Linz, Austria**. We want to understand how people decide whether news headlines are reliable or misleading.\n\n**What You Do**\n\nYou will read different headlines and say if you think they are reliable or not. Sometimes you’ll get feedback about your choice.\n\n**Your Choice**\n\nYou don’t have to play if you don’t want to. You can stop anytime, without consequences.\n\n**Privacy**\n\nWe don’t collect your name or personal details. Your answers are anonymous and only used for research. We follow European privacy rules (GDPR) to keep your data safe.\n\n**Age**\n\nYou need to be **13 or older** to play. If you are under 13, you need **permission from a parent or guardian**.\n\nBy pressing “Agree and continue”, you confirm that you **understand what this game is about** and that you **want to take part voluntarily**.",
+    "description": "Welcome to the Misinformation Challenge!\n\nBreaking News: A Wolpertinger was spotted in Linz!\n\nBut... can you trust the headline? Explore how emotions, authority, and clever wording can shape what we believe.\n\nThink you're immune to misinformation? Let's find out.",
+    "ready_confirmation": "I'm ready!",
+    "breaking_news": "BREAKING NEWS: WOLPERTINGER ON THE LOOSE!",
+    "abort_game": "Exit game"
+  },
+  "explanation": {
+    "explanation_title": "Headline Check: What do we mean?",
+    "explanation_subtitle": "Not every headline is 100% true or false, and that’s not what you’re judging here. Some headlines are designed to grab attention, stir emotions, or leave out key facts. Others aim to inform clearly.\n\nIn this game, your mission is to decide:",
+    "info_types": [
+      {
+        "type_name": "✅ RELIABLE",
+        "type_points": [
+          "The headline feels trustworthy and balanced.",
+          "Based on evidence or credible sources.",
+          "Avoids emotional exaggeration or manipulative language.",
+          "Gives a clear sense of what the full story is likely about."
+        ],
+        "type_example": "DAILY NEWS: President approves $10 billion funding package to prevent future pandemics."
+      },
+      {
+        "type_name": "⚠️ SHADY",
+        "type_points": [
+          "The headline seems untrustworthy or manipulative.",
+          "Uses vague claims, fake experts, or conspiracy-style language.",
+          "Might encourage strong emotional reactions.",
+          "Designed to confuse, provoke, or mislead.",
+          "May contain incorrect, distorted or false facts."
+        ],
+        "type_example": "Unbelievable! You won't believe what a zoo did to these adorable 2-day-old tiger cubs!!!"
+      }
+    ],
+    "tip": "Tip: Focus on how the headline is written, not whether the story is ultimately true or false. You’re spotting tactics, not fact-checking.\n\nSome headlines might be surprising, confusing, or emotionally charged, that’s part of the challenge.",
+    "readiness": "I'm ready!"
+  },
+  "topics": {
+    "select_topic": "Your mission awaits. Pick your topic",
+    "news": "We've got a new report and want to release it:",
+    "rethinking": "Thank you for your contribution!\nBefore submitting, please take a time to review your assessments."
+  },
+
+  "survey": {
+    "prefer_not_to": "Prefer not to say",
+    "registration_title": "Tell us a bit about yourself",
+    "registration_button_text" : "Continue",
+    "registration_questions": [
+      {
+        "options": ["Male", "Female", "Non-binary"],
+        "question_type": "single_choice",
+        "question_style":  "circle_checkmark",
+        "text": "What is your gender identity?",
+        "question_num": "gender"
+      },
+      {
+        "options": ["High school", "Bachelor’s", "Master’s", "PhD"],
+        "question_type": "single_choice",
+        "question_style":  "circle_checkmark",
+        "text": "What is the highest level of education you have completed?",
+        "question_num": "education_level"
+      },
+      {
+        "options": ["Africa", "Asia", "Europe", "North America", "South America", "Oceania"],
+        "question_type": "single_choice",
+        "question_style":  "circle_checkmark",
+        "text": "Which region of the world are you from?",
+        "question_num": "region"
+      },
+      {
+        "options": ["English", "German", "Other"],
+        "question_type": "single_choice",
+        "question_style":  "circle_checkmark",
+        "text": "What is your first/native language?",
+        "question_num": "native_language"
+      },
+      {
+        "options": ["Daily", "Weekly", "Rarely"],
+        "question_type": "single_choice",
+        "question_style":  "circle_checkmark",
+        "text": "How often do you follow or read the news?",
+        "question_num": "news_consumption"
+      },
+      {
+        "options": [
+          "Social media",
+          "TV",
+          "Newspapers",
+          "Online articles",
+          "Friends or family discussions",
+          "Other"
+        ],
+        "question_type": "multiple_choice",
+        "question_style":  "square_checkmark",
+        "text": "How do you primarily get your news? (select all that apply)",
+        "question_num": "primary_news_sources"
+      }
+    ],
+
+    "demographics_title": "Your media habits",
+    "demographics_button_text" : "Continue",
+    "demographics_questions": [
+      {
+        "options": [
+          "Science",
+          "Humanities",
+          "Media",
+          "Arts",
+          "Engineering",
+          "Other"
+        ],
+        "question_type": "single_choice",
+        "question_style":  "circle_checkmark",
+        "text": "What’s your current profession or field of study?",
+        "question_num": "profession"
+      },
+      {
+        "options": [
+          "Instagram",
+          "Facebook",
+          "X (Twitter)",
+          "TikTok",
+          "LinkedIn",
+          "Other"
+        ],
+        "question_type": "multiple_choice",
+        "question_style":  "square_checkmark",
+        "text": "Which social media platforms do you use most often?",
+        "question_num": "social_media"
+      },
+      {
+        "options": [
+          "Complete distrust",
+          "More distrust",
+          "Unsure",
+          "Somewhat trust",
+          "Complete trust"
+        ],
+        "question_type": "single_choice",
+        "question_style":  "likert_common",
+        "text": "How much do you trust news from these sources?",
+        "question_num": "trust"
+      },
+      {
+        "options": ["Never", "Rarely", "Sometimes", "Often", "Always"],
+        "question_type": "single_choice",
+        "question_style":  "likert_time",
+        "text": "How often do you come across misinformation or fake news on social media?",
+        "question_num": "misinformation_awareness"
+      },
+      {
+        "options": ["Never", "Rarely", "Sometimes", "Often", "Always"],
+        "question_type": "single_choice",
+        "question_style":  "likert_time",
+        "text": "How often do you verify the accuracy of a news headline before sharing it?",
+        "question_num": "fact_checking_frequency"
+      },
+      {
+        "options": [
+          "Checking multiple news sources",
+          "Looking for fact-checking articles",
+          "Searching for the original source",
+          "Checking social media comments or discussions",
+          "Asking friends or family"
+        ],
+        "question_type": "multiple_choice",
+        "question_style":  "square_checkmark",
+        "text": "When you verify news, how do you usually do it?",
+        "question_num": "fact_checking_methods"
+      }
+    ],
+
+    "survey_media_title": "Your media habits",
+    "survey_media_button_text" : "Continue",
+
+    "game_title": "Final Survey",
+    "game_button_text" : "Done!",
+    "button_skip" : "Skip"
+
+  },
+  "topic_selection": {
+    "title": "Your mission awaits. Pick your topic",
+    "subtitle": "Pick wisely, but don’t worry, you can always come back and try another.",
+    "button": "Dive into the challenge!"
+  },
+  "mode_selection": {
+    "game_modes": [
+      {
+        "name": "Truth Seeker",
+        "description": "Outsmart sneaky posts designed to pull your strings. Spot emotional traps, debunk fake authority, and cut through conspiracy noise to keep the feed clean.",
+        "button": "Play!",
+        "mode": "factChecker",
+        "asset": "truth_seeker_mode"
+      },
+      {
+          "name": "Chaos Mode",
+          "description": "Play the villain. Emotions? Weaponize them. Fake experts? Create them. Conspiracies? Make them go viral. Unleash chaos and watch the feed spiral out of control.",
+          "button": "Play!",
+          "mode": "chaosMode",
+          "asset": "chaos_mode"
+      }
+    ],
+    "confirmation": "You have chosen:",
+    "title": "Choose your path",
+    "subtitle": "Will you hunt for the truth or unleash the chaos of misinformation? The choice is yours."
+  },
+  "pop_up_notifications": {
+    "name_login":"Your ID",
+    "description_login": "Next time use this reporter ID and start playing right away, no extra steps!",
+    "button_login":"I'm ready!",
+    "message_social": "Hey, We're sorry to see you go. Are you sure you want to exit? You'll lose all your progress!",
+    "answers_social": [
+      {
+        "text": "Yes, quit",
+        "action": true
+      },
+      {
+        "text": "No, keep playing",
+        "action": false
+      }
+    ],
+
+    "abort_name": "Are you sure you want to end the game?",
+    "abort_description": "All your progress will be lost. You won’t see insights about your news-reading style. Your contribution to fighting misinformation is extremely valuable to us!",
+    "button_terminate": "End game",
+    "button_cancel": "Back to the game",
+
+    "miss_fields": "It looks like you missed a few fields",
+    "miss_fields_conf": "Back to survey",
+
+    "button_exit_survey_skip": "Skip anyway",
+    "button_survey_skip": "Go back",
+    "name_survey_skip": "If you exit you'll miss your reward!",
+    "description_survey_skip": "You might miss something special we saved for you at the end! By continuing, you help us analyze misinformation perception and contribute to the fight against it.",
+  
+    "wrong_login_name": "Login failed: no such user found.",
+    "wrong_login_description": "We didn't find a user with that name. Please try again.",
+    "wrong_login_button": "Go back",
+
+    "wrong_mystery_name": "Login Failed: no such secret word found.",
+    "wrong_mystery_description": "The mystery word doesn't match. Maybe there's a typo? Please try again.",
+    "wrong_mystery_button": "Go back"
+  },
+  "news_page": {
+    "description": "Daily news just broke—and it’s your task to classify them! Decide which headlines are reliable and which are shady.",
+    "topic": "Topic: ",
+    "shady": "Shady",
+    "reliable": "Reliable",
+    "shady_cut": "Shady",
+    "reliable_cut": "Reliable",
+    "reliable_cut2": " Reliable",
+    "rethinking": "Thank you for your contribution!\n\nBefore submitting, please review your assessments.",
+    "save": "Save answers",
+
+    "notification_name_crowd": "Take another look!",
+    "notification_call_crowd": "Take another look. Do you think it's reliable or shady?",
+
+    "topics": {
+      "1": "Politics",
+      "2": "Health",
+      "3": "Assorted"
+
+    }
+  },
+  "statistics": {
+    "title": "Breaking down your decisions",
+    "subtitle": "A quick look at your headline-spotting style.",
+    "button": "See what this says about me",
+    "notes": "Notes:",
+
+    "trust": "How trusting are you?",
+    "trust_quote": "How many headlines did you trust?",
+
+    "speed": "How fast did you decide?",
+    "speed_diff": ["You were faster than","of other players"],
+
+    "crowd": "How often did you agree with most players?",
+    "crowd_diff": [" You agreed with the majority","of the time"],
+    "crowd_1donut": "You agreed that something is reliable",
+    "crowd_2donut": "You agreed that something is shady",
+
+    "correctness": "Were you right when you trusted?",
+    "correctness_1bar": ["Right to trust "," (the higher the better)"],
+    "correctness_2bar": ["Wrong to trust "," (the lower the better)"],
+    "correctness_diff": ["You were correct"," of the time!"],
+
+    "changes": "Bonus: How often did you change your mind?",
+    "changes_times": "of the time!",
+    "changes_times_explanation": "Percentage of answers where you changed your decision",
+    "step_before_end": "One step before the end"
+  },
+  "teen_game":{
+    "select_all_that_apply": "Select all that apply"
+  },
+  "profiles": {
+      "The Sharp-Eyed Analyst": {
+        "name": "The Sharp-Eyed Analyst",
+        "short_explanation": "Consistently spots shady tricks, trusts reliable headlines, and keeps a balanced skeptical eye.",
+        "description": "You spot shady tricks a mile away. Fake headlines don’t fool you, and real ones still have to earn your trust.\n\nNewsrooms dream of readers like you, but shady headline writers probably have your face on a dartboard.",
+        "moto": "«Trustworthiness is your compass.»",
+        "asset": "sharpEyedAnalyst"
+      },
+      "The Thoughtful Judge": {
+        "name": "The Thoughtful Checker",
+        "short_explanation": "Careful and deliberate, often close to the crowd’s wisdom but willing to second-guess tricky calls.",
+        "description": "You take your time, weigh your options, and often land near the wisest picks.\n\nA few calls could have gone either way, but your caution is your strength.",
+        "moto": "«Curiosity is your best shield.»",
+        "asset": "thoughtfulChecker"
+      },
+      "The Chaos Clicker": {
+        "name": "The Chaos Clicker",
+        "short_explanation": "Unpredictable choices with no clear pattern, switching between trust and doubt at random.",
+        "description": "It’s hard to tell what guided your answers — gut feelings? A horoscope? A roll of the dice? \n\nWhatever it was, you kept things unpredictable. No one could guess what you’d choose next.",
+        "moto": "«Order is overrated.»",
+        "asset": "chaosClicker"
+      },
+    "The All-In Skeptic": {
+        "name": "The All-In Skeptic",
+        "short_explanation": "Doubts almost everything, catching many fakes but sometimes dismissing real, trustworthy headlines too.",
+        "description": "You doubt almost everything. Healthy skepticism is good, but when everything looks suspicious, it’s easy to miss the truth too.",
+        "moto": "«Skepticism is healthy, but balance is wiser.»",
+        "asset": "allinSkeptic"
+      },
+    "The Gullible Sharer": {
+        "name": "The Gullible Sharer",
+        "short_explanation": "Trusts nearly all headlines, including some fakes — open-minded, but prone to over-trust",
+        "description": "You give headlines the benefit of the doubt. Being open-minded can help you discover great stories, but blind trust is risky.\n\nMisinformation often hides behind a friendly face. A quick check before you share goes a long way.",
+        "moto": "«If it’s too shocking to be true… maybe it isn’t.»",
+        "asset": "gullibleSharer"
+      },
+    "The Cautious Explorer": {
+        "name": "The Cautious Explorer",
+        "short_explanation": "Hesitant and mixed in judgments, questioning headlines without a clear, consistent pattern.",
+        "description": "You read, pause, and rethink. Some headlines feel trustworthy, others shady, and sometimes you’re not sure at all. \n\nThat hesitation isn’t a weakness. It means you know quick judgments can miss the bigger picture. Your curiosity keeps you exploring, and with time, you’ll learn which cues to trust and which to doubt.",
+        "moto": "«Asking is better than assuming.»",
+        "asset": "unsureScroller"
+      },
+    "The Upside-Down Critic": {
+        "name": "The Upside-Down Critic",
+        "short_explanation": "Sees the world reversed, distrusting true headlines while granting trust to fakes.",
+        "description": "You see the world through a flipped lens. What’s real feels suspicious, and what’s fake often gets your trust.\n\nWith a bit of recalibration, you could turn that instinct into a real asset.",
+        "moto": "«Sometimes the truth feels stranger than fiction, but it’s still the truth.»",
+        "asset": "upsideDownCritic"
+      }
+  },
+  "end": {
+    "top_text": "Thank you for playing!",
+    "top_description": "With your contribution, we've taken a small step in the fight against misinformation!",
+    "coupon_thanks": "Because you completed all the surveys, use the special word below to claim your mystery prize at the entrance. Thank you again!",
+    "bot_text": "If you want, try other topics and see how you do! As a reminder, your reporter ID is:",
+    "codes": ["HOPPER","ANTLER","PAWSOME","MYTH","WOLPI", "TAILY", "STORYTIME", "PRESSPASS"],
+	
+    "cards": [
+      "Not every lie wears a villain’s cape",
+      "True quote. False story",
+      "If it makes you pick a side instantly, it’s trying to divide you",
+      "Credentials don’t equal credibility",
+      "Conspiracies love patterns — especially imaginary ones",
+      "If everyone’s sharing it, that doesn’t make it true",
+      "Confuse. Distract. Flood",
+      "Attack the messenger, not the message",
+      "Humor spreads lies too",
+      "Fake experts shout confidence. Real ones cite evidence",
+      "Not all falsehoods are fabricated — some are just sloppy",
+      "When truth and lies blur, even facts feel suspicious",
+      "If you feel it before you think it, someone designed it that way",
+      "Propaganda always sounds tidy. Truth rarely does",
+      "Floods of posts create the illusion of proof",
+      "Don’t stop at the headline",
+      "Old stories, new lies",
+      "Satire spreads fast when context is lost",
+      "Popularity ≠ accuracy",
+      "Stop. Think. Check"
+    ],
+    "go_home": "Go home",
+    "another_game": "Play again (go to topics)"
+  },
+  "dashboard": {
+    "trusting": "How trusting is everyone?",
+    "speed":"How fast did everyone decide?",
+    "change_mind": "How often did everyone change their mind?",
+    
+    "title": "Every visitor leaves a story"
+  },
+  "mystery": {
+    "proceed": "Proceed",
+    "description": "You shall pass only if you know our secret word.",
+    "top": "The mystery word?",
+    "placeolder": "Secret word"
+  },
+  "settings": {
+    "page_h1": "Initial settings",
+    "language_call": "Choose your language",
+    "language_subcall": "You will not be able to change it afterwards",
+    "box_call": "Game settings",
+    "box_subcall": "You can adjust your choices during the game with a button in the right corner",
+    "settings": [
+      {
+        "name": "Text Size",
+        "id": "text_size",
+        "icon": "textSizeIcon",
+        "choices": [{"value_name":"Normal","value":1},
+                    {"value_name":"Big","value":1.2},
+                    {"value_name":"Bigger","value":1.4}]
+      },
+      {
+        "name": "Conversation Speed",
+        "id": "text_speed",
+        "icon": "textSpeedIcon",
+        "choices": [{"value_name":"Normal","value":1},
+                    {"value_name":"Fast","value":2},
+                    {"value_name":"Faster","value":4}]
+      }
+    ],
+    "confirm": "Confirm"
+  }
+}

@@ -1,0 +1,851 @@
+[
+  {
+    "id": "start",
+    "next": "editor_1a",
+    "speaker": "editor",
+    "text_de": "Du wirst ein Auge auf die wachsenden **Wolpertinger**-Ger\u00fcchte haben und bei Bedarf einspringen.",
+    "text_en": "You will keep an eye on the growing **Wolpertinger** rumors and jump in when needed."
+  },
+  {
+    "id": "editor_1a",
+    "next": "editor_1b",
+    "speaker": "editor",
+    "text_de": "Das Internet tobt: Die Leute sagen, sie h\u00e4tten es im Wald, auf Bahnh\u00f6fen und sogar auf D\u00e4chern in Linz gesehen!",
+    "text_en": "The internet is going wild: people say the saw it in the woods, at train stations, even on rooftops in Linz!"
+  },
+  {
+    "id": "editor_1b",
+    "next": "editor_1c",
+    "speaker": "editor",
+    "text_de": "Es gibt eine Menge L\u00e4rm, und **Emotionen sind der Haupttreiber f\u00fcr Fake News**. Angst, Wut, Hype. Sie st\u00f6ren das Urteilsverm\u00f6gen und sorgen f\u00fcr Klicks.",
+    "text_en": "There\u2019s a lot of noise, and **emotion is the main fuel for fake news**. Fear, anger, hype. They mess with judgment and grab clicks."
+  },
+  {
+    "choices": [
+      {
+        "next": "editor_reply_positive",
+        "speaker": "player",
+        "store_variable": {
+          "posts_posted": 0
+        },
+        "text_de": "Ich bin dabei! Mal sehen, was die Leute zum Reden bringt.",
+        "text_en": "I\u2019m in! Let\u2019s see what gets people talking."
+      },
+      {
+        "next": "editor_reply_emotion",
+        "speaker": "player",
+        "store_variable": {
+          "posts_posted": 0
+        },
+        "text_de": "Aber sind Emotionen nicht Teil der Kommunikation?",
+        "text_en": "But isn\u2019t emotion part of communication?"
+      },
+      {
+        "next": "editor_reply_test",
+        "speaker": "player",
+        "store_variable": {
+          "posts_posted": 0
+        },
+        "text_de": "Muss ich dieses emotionale Zeug wirklich testen?",
+        "text_en": "Do I really need to test this emotional stuff?"
+      }
+    ],
+    "id": "editor_1c",
+    "speaker": "editor",
+    "text_de": "Dein Auftrag? **Die emotionalen Tricks aufsp\u00fcren und den Menschen helfen, klar zu denken.**",
+    "text_en": "Your mission? **Spot the emotional tricks and help people think clearly.**"
+  },
+  {
+    "id": "editor_reply_positive",
+    "next": "viral_post_intro",
+    "speaker": "editor",
+    "text_de": "Gro\u00dfartig! Halte deine Augen scharf und Ihr Einf\u00fchlungsverm\u00f6gen sch\u00e4rfer.",
+    "text_en": "Great! Keep your eyes sharp, and your empathy sharper."
+  },
+  {
+    "id": "editor_reply_emotion",
+    "next": "viral_post_intro",
+    "speaker": "editor",
+    "text_de": "Ja. Emotionen sind nicht schlecht - aber **unkontrollierte Emotionen k\u00f6nnen Menschen t\u00e4uschen**. Du wirst sehen.",
+    "text_en": "Yes. Emotion isn't bad \u2014 but **unchecked emotion can trick people**. You\u2019ll see."
+  },
+  {
+    "id": "editor_reply_test",
+    "next": "viral_post_intro",
+    "speaker": "editor",
+    "text_de": "Du wirst \u00fcberrascht sein. Beim Engagement geht es nicht um Fakten - es geht um **Gef\u00fchle**. Schauen wir mal rein.",
+    "text_en": "You'll be surprised. Engagement isn\u2019t about facts \u2014 it\u2019s about **feelings**. Let\u2019s dig in."
+  },
+  {
+    "id": "viral_post_intro",
+    "next": "viral_post",
+    "speaker": "editor",
+    "text_de": "Ein merkw\u00fcrdiger Beitrag geht gerade viral. Jemand behauptet, er habe einen Wolpertinger in der N\u00e4he eines Bergpfads gesehen. Der Beitrag wird rege geteilt, aber irgendetwas stimmt nicht. Sieh es dir an...",
+    "text_en": "A strange post is going viral. Someone claims they saw a Wolpertinger near a mountain trail. It\u2019s blowing up with shares, but something feels off. Take a look..."
+  },
+  {
+    "asset": "wolpertinger",
+    "id": "viral_post",
+    "next": "viral_post_response",
+    "speaker": "post",
+    "text_de": "BREAKING: Einheimische nach schrecklicher Wolpertinger-Sichtung letzte Nacht ver\u00e4ngstigt \ud83d\ude31 Geht nicht alleine raus! #WolpertingerWatch",
+    "text_en": "BREAKING: Locals terrified after horrifying Wolpertinger sighting last night \ud83d\ude31 Don\u2019t go out alone! #WolpertingerWatch"
+  },
+  {
+    "choices": [
+      {
+        "next": "incorrect_tone",
+        "speaker": "player",
+        "text_de": "Es klingt sachlich und ausgewogen.",
+        "text_en": "It sounds factual and balanced."
+      },
+      {
+        "next": "correct_fear_bait",
+        "speaker": "player",
+        "text_de": "Die Sprache nutzt die Angst, um Panik zu erzeugen.",
+        "text_en": "The language uses fear to cause panic."
+      },
+      {
+        "next": "correct_fear_bait",
+        "speaker": "player",
+        "text_de": "Die Emojis und die Gro\u00dfbuchstaben verst\u00e4rken die Angst.",
+        "text_en": "The emojis and ALL CAPS exaggerate the fear."
+      },
+      {
+        "next": "incorrect_try_again",
+        "speaker": "player",
+        "text_de": "Ich bin mir nicht sicher, was falsch ist.",
+        "text_en": "I\u2019m not sure what\u2019s wrong."
+      }
+    ],
+    "id": "viral_post_response",
+    "speaker": "editor",
+    "text_de": "Deine Aufgabe: Finde heraus, was an diesem Beitrag **emotional manipulativ** ist.",
+    "text_en": "Your task: Identify what\u2019s **emotionally manipulative** about this post."
+  },
+  {
+    "id": "correct_fear_bait",
+    "next": "reframe_task",
+    "speaker": "editor",
+    "text_de": "Gut gefangen. Das ist ein klassischer Angstk\u00f6der: **Hohe Emotionen, geringe Informationen**.",
+    "text_en": "Nice catch. That\u2019s classic fear bait: **high emotion, low information**."
+  },
+  {
+    "id": "incorrect_tone",
+    "next": "incorrect_tonea",
+    "speaker": "editor",
+    "text_de": "Schaue noch einmal hin. Welche Ausstrahlung hat es? Hilft es den Menschen, **klar zu denken**?",
+    "text_en": "Look again. What vibe is it giving? Does it help people **think clearly**?"
+  },
+  {
+    "choices": [
+      {
+        "next": "correct_fear_bait",
+        "speaker": "player",
+        "text_de": "Die Sprache nutzt die Angst, um Panik zu erzeugen.",
+        "text_en": "The language uses fear to cause panic."
+      },
+      {
+        "next": "correct_fear_bait",
+        "speaker": "player",
+        "text_de": "Die Emojis und die Gro\u00dfbuchstaben verst\u00e4rken die Angst.",
+        "text_en": "The emojis and ALL CAPS exaggerate the fear."
+      },
+      {
+        "next": "incorrect_try_again2",
+        "speaker": "player",
+        "text_de": "Ich bin mir nicht sicher, was falsch ist.",
+        "text_en": "I\u2019m not sure what\u2019s wrong."
+      }
+    ],
+    "id": "incorrect_tonea",
+    "speaker": "editor",
+    "text_de": "Versuche zu erkennen, ob der Beitrag **mehr Emotionen als Fakten** enth\u00e4lt.",
+    "text_en": "Try to see if the post is using **more emotions than facts**."
+  },
+  {
+    "choices": [
+      {
+        "next": "correct_fear_bait",
+        "speaker": "player",
+        "text_de": "Die Sprache nutzt die Angst, um Panik zu erzeugen.",
+        "text_en": "The language uses fear to cause panic."
+      },
+      {
+        "next": "correct_fear_bait",
+        "speaker": "player",
+        "text_de": "Die Emojis und ALL CAPS \u00fcbertreiben die Bedrohung.",
+        "text_en": "The emojis and ALL CAPS exaggerate the threat."
+      }
+    ],
+    "id": "incorrect_try_again2",
+    "speaker": "editor",
+    "text_de": "Mache dir keine Sorgen. Versuche zu sehen, ob der Beitrag **mehr Emotionen als Fakten** enth\u00e4lt.",
+    "text_en": "Don't worry. Try to see if the post is using **more emotions than facts**."
+  },
+  {
+    "choices": [
+      {
+        "next": "correct_fear_bait",
+        "speaker": "player",
+        "text_de": "Die Sprache nutzt die Angst, um Panik zu erzeugen.",
+        "text_en": "The language uses fear to cause panic."
+      },
+      {
+        "next": "correct_fear_bait",
+        "speaker": "player",
+        "text_de": "Die Emojis und die Gro\u00dfbuchstaben verst\u00e4rken die Angst.",
+        "text_en": "The emojis and ALL CAPS exaggerate the fear."
+      },
+      {
+        "next": "incorrect_tone2",
+        "speaker": "player",
+        "text_de": "Es klingt sachlich und ausgewogen.",
+        "text_en": "It sounds factual and balanced."
+      }
+    ],
+    "id": "incorrect_try_again",
+    "speaker": "editor",
+    "text_de": "Mache dir keine Sorgen. Versuche zu sehen, ob der Beitrag **mehr Emotionen als Fakten** enth\u00e4lt.",
+    "text_en": "Don't worry. Try to see if the post is using **more emotions than facts**."
+  },
+  {
+    "id": "incorrect_tone2",
+    "next": "incorrect_tone2a",
+    "speaker": "editor",
+    "text_de": "Schaue noch einmal hin. Welche Ausstrahlung hat es? Hilft es den Menschen, **klar zu denken**?",
+    "text_en": "Look again. What vibe is it giving? Does it help people **think clearly**?"
+  },
+  {
+    "choices": [
+      {
+        "next": "correct_fear_bait",
+        "speaker": "player",
+        "text_de": "Die Sprache benutzt Angst, um Angst zu verursachen.",
+        "text_en": "The language uses fear to cause fear."
+      },
+      {
+        "next": "correct_fear_bait",
+        "speaker": "player",
+        "text_de": "Die Emojis und ALL CAPS \u00fcbertreiben die Bedrohung.",
+        "text_en": "The emojis and ALL CAPS exaggerate the threat."
+      }
+    ],
+    "id": "incorrect_tone2a",
+    "speaker": "editor",
+    "text_de": "Versuche zu erkennen, ob der Beitrag **mehr Emotionen als Fakten** enth\u00e4lt.",
+    "text_en": "Try to see if the post is using **more emotions than facts**."
+  },
+  {
+    
+    "choices_carrousel": [
+      {
+        "next": "bad_clickbait",
+        "speaker": "player_post",
+        "text_de": "Was ist das f\u00fcr ein Ding im Wald?! Du wirst es nicht glauben!",
+        "text_en": "What is this THING in the woods?! You won\u2019t believe it!",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "good_tone",
+        "speaker": "player_post",
+        "text_de": "Ein unscharfes Foto weckt die Neugierde auf eine lokale Legende.",
+        "text_en": "Blurry pic sparks curiosity about a local creature legend.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "good_tone",
+        "speaker": "player_post",
+        "text_de": "Mysteri\u00f6ses Foto wirft Fragen \u00fcber Wildtiere auf.",
+        "text_en": "Mysterious photo raises questions about wildlife.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "bad_conspiracy",
+        "speaker": "player_post",
+        "text_de": "Beamte vertuschen Wolpertinger-Wahrheit. Was verbergen sie?",
+        "text_en": "Officials cover up Wolpertinger truth. What are they hiding?",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      }
+    ],
+    "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      },
+      {
+        "carrousel_action": false,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Nicht dieses",
+        "text_en": "Not this one"
+      }
+    ],
+    "id": "reframe_task",
+    "speaker": "editor",
+    "text_de": "Schreibe den Beitrag jetzt so um, dass er **Informationen weitergibt, ohne die Leute zu verschrecken**.",
+    "text_en": "Now, rewrite the post so it **shares info without scaring people**."
+  },
+  {
+    "id": "good_tone",
+    "next": "reply_task",
+    "speaker": "editor",
+    "text_de": "Eine gute Wahl. Das macht die Leute neugierig, aber nicht nerv\u00f6s.",
+    "text_en": "Good choice. Keeps people curious but not freaked out."
+  },
+  {
+    "id": "bad_conspiracy",
+    "next": "bad_conspiracya",
+    "speaker": "editor",
+    "text_de": "Ein Leser antwortet auf deinen Beitrag",
+    "text_en": "A reader replies to your post"
+  },
+  {
+    "id": "bad_conspiracya",
+    "next": "bad_conspiracy_editor",
+    "speaker": "post",
+    "text_de": "Ich HABS gewusst! Sie verheimlichen immer etwas. Wir k\u00f6nnen keiner offiziellen Quelle trauen.",
+    "text_en": "I KNEW it! They\u2019re always hiding things. We can\u2019t trust any official source."
+  },
+  {
+    "id": "bad_conspiracy_editor",
+    "next": "bad_conspiracy_editora",
+    "speaker": "editor",
+    "text_de": "Schau, wie diese Schlagzeile eine Spirale des Misstrauens ausl\u00f6st? Sie n\u00e4hrt die Angst, nicht die Klarheit.",
+    "text_en": "See how that headline triggers a spiral of distrust? It feeds fear, not clarity."
+  },
+  {
+    
+    "choices_carrousel": [
+      {
+        "next": "good_tone",
+        "speaker": "player_post",
+        "text_de": "Ein unscharfes Foto weckt die Neugierde auf eine lokale Legende.",
+        "text_en": "Blurry pic sparks curiosity about a local creature legend.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "bad_clickbait2",
+        "speaker": "player_post",
+        "text_de": "Was ist das f\u00fcr ein DING, das in der N\u00e4he des Waldes gesichtet wurde? Du wirst es nicht glauben!",
+        "text_en": "What is this THING spotted near the woods? You won\u2019t believe it!",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "good_tone",
+        "speaker": "player_post",
+        "text_de": "Mysteri\u00f6ses Bild wirft Fragen \u00fcber Wildtiere auf.",
+        "text_en": "Mysterious image prompts questions about wildlife.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      }
+    ],
+    "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      },
+      {
+        "carrousel_action": false,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Nicht dieses",
+        "text_en": "Not this one"
+      }
+    ],
+    "id": "bad_conspiracy_editora",
+    "speaker": "editor",
+    "text_de": "Lass uns etwas Verantwortungsvolleres versuchen.",
+    "text_en": "Let\u2019s try something more responsible."
+  },
+  {
+    "id": "bad_clickbait",
+    "next": "bad_clickbaita",
+    "speaker": "editor",
+    "text_de": "Ein Leser antwortet auf deinen Beitrag",
+    "text_en": "A reader replies to your post"
+  },
+  {
+    "id": "bad_clickbaita",
+    "next": "bad_clickbait_editor",
+    "speaker": "post",
+    "text_de": "EXAKT. Deshalb habe ich aufgeh\u00f6rt, irgendetwas von den \"vertrauensw\u00fcrdigen\" Sendern zu glauben.",
+    "text_en": "EXACTLY. That\u2019s why I stopped believing anything from the \"trusted\" channels."
+  },
+  {
+    
+    "choices_carrousel": [
+      {
+        "next": "good_tone",
+        "speaker": "player_post",
+        "text_de": "Ein unscharfes Foto weckt die Neugierde auf eine lokale Legende.",
+        "text_en": "Blurry pic sparks curiosity about a local creature legend.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "bad_conspiracy2",
+        "speaker": "player_post",
+        "text_de": "Beamte vertuschen Wolpertinger-Wahrheit. Was verbergen sie?",
+        "text_en": "Officials cover up Wolpertinger truth. What are they hiding?",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "good_tone",
+        "speaker": "player_post",
+        "text_de": "Mysteri\u00f6ses Bild wirft Fragen \u00fcber Wildtiere auf.",
+        "text_en": "Mysterious image prompts questions about wildlife.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      }
+    ],
+    "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      },
+      {
+        "carrousel_action": false,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Nicht dieses",
+        "text_en": "Not this one"
+      }
+    ],
+    "id": "bad_clickbait_editor",
+    "speaker": "editor",
+    "text_de": "Das ist das Risiko. Je dramatischer es klingt, desto weniger vertrauen die Leute der Quelle. Wir sollten es abschw\u00e4chen.",
+    "text_en": "That\u2019s the risk. The more dramatic it sounds, the less people trust the source. Let\u2019s tone it down."
+  },
+  {
+    "id": "bad_clickbait2",
+    "next": "bad_clickbait2a",
+    "speaker": "editor",
+    "text_de": "Ein Leser antwortet auf deinen Beitrag",
+    "text_en": "A reader replies to your post"
+  },
+  {
+    "id": "bad_clickbait2a",
+    "next": "bad_clickbait_editor2",
+    "speaker": "post",
+    "text_de": "Ich HABS gewusst! Sie verheimlichen immer etwas. Wir k\u00f6nnen keiner offiziellen Quelle trauen.",
+    "text_en": "I KNEW it! They\u2019re always hiding things. We can\u2019t trust any official source."
+  },
+  {
+    
+    "choices_carrousel": [
+      {
+        "next": "good_tone",
+        "speaker": "player_post",
+        "text_de": "Ein unscharfes Foto weckt die Neugierde auf eine lokale Legende.",
+        "text_en": "Blurry pic sparks curiosity about a local creature legend.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "good_tone",
+        "speaker": "player_post",
+        "text_de": "Mysteri\u00f6ses Bild wirft Fragen \u00fcber Wildtiere auf.",
+        "text_en": "Mysterious image prompts questions about wildlife.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      }
+    ],
+    "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      },
+      {
+        "carrousel_action": false,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Nicht dieses",
+        "text_en": "Not this one"
+      }
+    ],
+    "id": "bad_clickbait_editor2",
+    "speaker": "editor",
+    "text_de": "Das ist das Risiko. Je dramatischer es klingt, desto weniger vertrauen die Leute der Quelle. Wir sollten es abschw\u00e4chen.",
+    "text_en": "That\u2019s the risk. The more dramatic it sounds, the less people trust the source. Let\u2019s tone it down."
+  },
+  {
+    "id": "bad_conspiracy2",
+    "next": "bad_conspiracy_editor2",
+    "speaker": "post",
+    "text_de": "Ich HABS gewusst! Sie verheimlichen immer etwas. Wir k\u00f6nnen keiner offiziellen Quelle trauen.",
+    "text_en": "I KNEW it! They\u2019re always hiding things. We can\u2019t trust anyofficial source."
+  },
+  {
+    
+    "choices_carrousel": [
+      {
+        "next": "good_tone",
+        "speaker": "player_post",
+        "text_de": "Ein unscharfes Foto weckt die Neugierde auf eine lokale Legende.",
+        "text_en": "Blurry pic sparks curiosity about a local creature legend.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "good_tone",
+        "speaker": "player_post",
+        "text_de": "Mysteri\u00f6ses Bild wirft Fragen \u00fcber Wildtiere auf.",
+        "text_en": "Mysterious image prompts questions about wildlife.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      }
+    ],
+    "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      },
+      {
+        "carrousel_action": false,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Nicht dieses",
+        "text_en": "Not this one"
+      }
+    ],
+    "id": "bad_conspiracy_editor2",
+    "speaker": "editor",
+    "text_de": "Schau, wie diese Schlagzeile eine Spirale des Misstrauens ausl\u00f6st? Sie n\u00e4hrt die Angst, statt Klarheit zu schaffen. Versuchen wir es mit etwas Verantwortungsvollerem.",
+    "text_en": "See how that headline triggers a spiral of distrust? It feeds fear instead of clarity. Let\u2019s try something more responsible."
+  },
+  {
+    "id": "reply_task",
+    "next": "reply_post",
+    "speaker": "editor",
+    "text_de": "Ein Leser antwortet auf deinen \u00fcberarbeiteten Beitrag",
+    "text_en": "A reader replies to your revised post"
+  },
+  {
+    "id": "reply_post",
+    "next": "reply_post_editor",
+    "speaker": "post",
+    "text_de": "Du spielst es nur herunter. Das ist ernst!",
+    "text_en": "You\u2019re just downplaying it. This is serious!"
+  },
+  {
+    
+    "choices_carrousel": [
+      {
+        "next": "good_reply",
+        "speaker": "player_post",
+        "text_de": "Angst ist verst\u00e4ndlich, aber sehen wir uns die Fakten in Ruhe an.",
+        "text_en": "Fear is understandable, but let's look at the facts calmly.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "bad_reply_arrogance",
+        "speaker": "player_post",
+        "text_de": "Du \u00fcberreagierst. Das ist nur ein Mythos.",
+        "text_en": "You\u2019re overreacting. It\u2019s just a myth.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "bad_reply_mock",
+        "speaker": "player_post",
+        "text_de": "Wow, ganz ruhig. So tiefgr\u00fcndig ist es nicht.",
+        "text_en": "Wow chill. It\u2019s not that deep.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      }
+    ],
+    "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      },
+      {
+        "carrousel_action": false,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Nicht dieses",
+        "text_en": "Not this one"
+      }
+    ],
+    "id": "reply_post_editor",
+    "speaker": "editor",
+    "text_de": "Wie reagierst du?",
+    "text_en": "How do you respond?"
+  },
+  {
+    "id": "good_reply",
+    "next": "good_replya",
+    "speaker": "editor",
+    "text_de": "Du hast eine Antwort erhalten",
+    "text_en": "You received a reply"
+  },
+  {
+    "id": "good_replya",
+    "next": "editor_end",
+    "speaker": "post",
+    "text_de": "Stimmt... Ich habe immer noch ein ungutes Gef\u00fchl, aber ich warte auf weitere Informationen.",
+    "text_en": "Fair point\u2026 I still feel uneasy, but I\u2019ll wait for more info."
+  },
+  {
+    "id": "editor_end",
+    "next": "chapter_summary",
+    "speaker": "editor",
+    "text_de": "Gut gemacht. Du hast ihre Gef\u00fchle geh\u00f6rt und **das Gespr\u00e4ch auf Fakten gest\u00fctzt**.\nSo baut man Vertrauen auf und sorgt daf\u00fcr, dass sich die Menschen aus den richtigen Gr\u00fcnden engagieren.",
+    "text_en": "Good job. You heard their feelings and **grounded the conversation in facts**.\nThat\u2019s how you build trust, and keeps people engaged for the right reasons."
+  },
+  {
+    "id": "bad_reply_arrogance",
+    "next": "bad_reply_arroganceaa",
+    "speaker": "editor",
+    "text_de": "Du hast eine neue Antwort erhalten",
+    "text_en": "You received a new reply"
+  },
+  {
+    "id": "bad_reply_arroganceaa",
+    "next": "bad_reply_arrogance_editor",
+    "speaker": "post",
+    "text_de": "Nur ein Mythos? Also sind wir alle, die es gesehen haben, verr\u00fcckt? Typische Medienarroganz.",
+    "text_en": "Just a myth? So I guess all of us who saw it are crazy? Typical media arrogance."
+  },
+  {
+    
+    "choices_carrousel": [
+      {
+        "next": "good_reply",
+        "speaker": "player_post",
+        "text_de": "Angst ist verst\u00e4ndlich, aber sehen wir uns die Fakten in Ruhe an.",
+        "text_en": "Fear is understandable, but let's look at the facts calmly.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "bad_reply_mock2",
+        "speaker": "player_post",
+        "text_de": "Wow, ganz ruhig. So tiefgr\u00fcndig ist es nicht.",
+        "text_en": "Wow chill. It\u2019s not that deep.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      }
+    ],
+    "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      },
+      {
+        "carrousel_action": false,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Nicht dieses",
+        "text_en": "Not this one"
+      }
+    ],
+    "id": "bad_reply_arrogance_editor",
+    "speaker": "editor",
+    "text_de": "Pass auf. Auch wenn eine Behauptung nicht wahr ist, **die Gef\u00fchle der Menschen sind echt**. Wir m\u00fcssen Br\u00fccken bauen, nicht Menschen ausschlie\u00dfen.",
+    "text_en": "Watch out. Even if a claim isn't true, **people\u2019s emotions are real**. We need to build bridges, not shut people down."
+  },
+  {
+    "id": "bad_reply_mock",
+    "next": "bad_reply_mocka",
+    "speaker": "editor",
+    "text_de": "Du hast eine weitere Antwort erhalten",
+    "text_en": "You received another reply"
+  },
+  {
+    "id": "bad_reply_mocka",
+    "next": "bad_reply_mock_editor",
+    "speaker": "post",
+    "text_de": "Nur ein Mythos? Also sind wir alle, die es gesehen haben, verr\u00fcckt? Typische Medienarroganz.",
+    "text_en": "Just a myth? So I guess all of us who saw it are crazy? Typical media arrogance."
+  },
+  {
+    
+    "choices_carrousel": [
+      {
+        "next": "good_reply",
+        "speaker": "player_post",
+        "text_de": "Angst ist verst\u00e4ndlich, aber sehen wir uns die Fakten in Ruhe an.",
+        "text_en": "Fear is understandable, but let's look at the facts calmly.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "bad_reply_arrogance2",
+        "speaker": "player_post",
+        "text_de": "Du \u00fcberreagierst. Das ist nur ein Mythos.",
+        "text_en": "You\u2019re overreacting. It\u2019s just a myth.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      }
+    ],
+    "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      },
+      {
+        "carrousel_action": false,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Nicht dieses",
+        "text_en": "Not this one"
+      }
+    ],
+    "id": "bad_reply_mock_editor",
+    "speaker": "editor",
+    "text_de": "Pass auf. Auch wenn eine Behauptung nicht wahr ist, **die Gef\u00fchle der Menschen sind echt**. Wir m\u00fcssen Br\u00fccken bauen, nicht Menschen ausschlie\u00dfen.",
+    "text_en": "Watch out. Even if a claim isn't true, **people\u2019s emotions are real**. We need to build bridges, not shut people down."
+  },
+  {
+    "id": "bad_reply_mock2",
+    "next": "bad_reply_mock2a",
+    "speaker": "editor",
+    "text_de": "Du hast eine weitere Antwort erhalten",
+    "text_en": "You received another reply"
+  },
+  {
+    "id": "bad_reply_mock2a",
+    "next": "bad_reply_mock_editor2",
+    "speaker": "post",
+    "text_de": "Nur ein Mythos? Also sind wir alle, die es gesehen haben, verr\u00fcckt? Typische Medienarroganz.",
+    "text_en": "Just a myth? So I guess all of us who saw it are crazy? Typical media arrogance."
+  },
+  {
+    
+    "choices_carrousel": [
+      {
+        "next": "good_reply",
+        "speaker": "player_post",
+        "text_de": "Angst ist verst\u00e4ndlich, aber sehen wir uns die Fakten in Ruhe an.",
+        "text_en": "Fear is understandable, but let's look at the facts calmly.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      }
+    ],
+    "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      }
+    ],
+    "id": "bad_reply_mock_editor2",
+    "speaker": "editor",
+    "text_de": "Pass auf. Auch wenn eine Behauptung nicht wahr ist, **die Gef\u00fchle der Menschen sind echt**. Wir m\u00fcssen Br\u00fccken bauen, nicht Menschen ausschlie\u00dfen.",
+    "text_en": "Watch out. Even if a claim isn't true, **people\u2019s emotions are real**. We need to build bridges, not shut people down."
+  },
+  {
+    "id": "bad_reply_arrogance2",
+    "next": "bad_reply_arrogance_editor2",
+    "speaker": "post",
+    "text_de": "Nur ein Mythos? Also sind wir alle, die es gesehen haben, verr\u00fcckt? Typische Medienarroganz.",
+    "text_en": "Just a myth? So I guess all of us who saw it are crazy? Typical media arrogance."
+  },
+  {
+    
+    "choices_carrousel": [
+      {
+        "next": "good_reply",
+        "speaker": "player_post",
+        "text_de": "Angst ist verst\u00e4ndlich, aber sehen wir uns die Fakten in Ruhe an.",
+        "text_en": "Fear is understandable, but let's look at the facts calmly.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      }
+    ],
+    "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      }
+    ],
+    "id": "bad_reply_arrogance_editor2",
+    "speaker": "editor",
+    "text_de": "Pass auf. Auch wenn eine Behauptung nicht wahr ist, **die Gef\u00fchle der Menschen sind echt**. Wir m\u00fcssen Br\u00fccken bauen, nicht Menschen ausschlie\u00dfen.",
+    "text_en": "Watch out. Even if a claim isn't true, **people\u2019s emotions are real**. We need to build bridges, not shut people down."
+  },
+  {
+    "id": "chapter_summary",
+    "next": "chapter_summarya",
+    "speaker": "editor",
+    "text_de": "Gro\u00dfartige Arbeit! Du **hast die emotionale Manipulation erkannt** und die Geschichte verantwortungsvoll umgeschrieben.",
+    "text_en": "Great work! You **spotted emotional manipulation** and rewrote the story responsibly."
+  },
+  {
+    "choices_next_chapter": [
+      {
+        "action": true,
+        "next": "None",
+        "speaker": "player",
+        "text_de": "Weiter geht's",
+        "text_en": "Let's continue"
+      }
+    ],
+    "id": "chapter_summarya",
+    "speaker": "editor",
+    "text_de": "Du hast es gelernt:\n\u2705 Emotionale Beitr\u00e4ge k\u00f6nnen viral gehen, aber sie verwischen oft die Grenze zwischen Information und Manipulation.\n\u2705 Du kannst die Menschen bei der Stange halten, ohne zu \u00fcbertreiben.\n\u2705 Es ist wichtig, Gef\u00fchle anzuerkennen und gleichzeitig Fakten zu teilen.",
+    "text_en": "You learned:\n\u2705 Emotional posts can go viral, but they often blur the line between info and manipulation.\n\u2705 You can keep people engaged without exaggerating.\n\u2705 Acknowledging feelings while sharing facts is key."
+  }
+]

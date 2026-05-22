@@ -1,0 +1,75 @@
+.post {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--speaker-color);
+  padding: 22px;
+  width: 80%;
+  gap: 15px;
+  box-shadow: 0 4px 8px 1px rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+  /* this part is arguable */
+  border-radius: 5px;
+  max-width: 900px;
+  color: #101010;
+}
+.playerPost {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--primary-color);
+  padding: 22px;
+  width: 80%;
+  gap: 15px;
+  box-shadow: 0 4px 8px 1px rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+  /* this part is arguable */
+  border-radius: 5px;
+  max-width: 900px;
+  color: var(--text-color);
+}
+
+.profilePic {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid var(--primary-color);
+}
+
+.postText {
+  white-space: pre-wrap;
+  /* line-height: 1.4; */
+  font-size: calc(16px * var(--text-size));
+  width: 100%;
+  text-align: start;
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+.postTopRow {
+  display: flex;
+  width: 100%;
+  align-items: center;
+}
+
+.selectedProfileLabel {
+  margin-left: 10px;
+  font-size: calc(18px * var(--text-size));
+  text-transform: capitalize;
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+.postAsset{
+  object-fit: cover;
+  border-radius: 5px;
+  width: 100%;
+  position: relative;
+}
+
+/* phones */
+@media only screen and (max-width: 650px) {
+  .post{
+    width: 100%;
+    box-shadow: 0 4px 9px 3px rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+  }
+  .playerPost{
+    width: 100%;
+    box-shadow: 0 4px 9px 3px rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+  }
+}

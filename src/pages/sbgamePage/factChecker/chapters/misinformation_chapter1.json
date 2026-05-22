@@ -1,0 +1,735 @@
+[
+  {
+    "id": "start",
+    "next": "editor_1b",
+    "speaker": "editor",
+    "text_de": "Du willst Reichweite? **Emotion ist der Motor.** Angst bringt Klicks. Emp\u00f6rung bringt Anteile. Wunder l\u00e4sst die Leute weiter zuschauen.",
+    "text_en": "You want reach? **Emotion is the engine.** Fear gets clicks. Outrage gets shares. Wonder keeps people watching."
+  },
+  {
+    "id": "editor_1b",
+    "next": "editor_1",
+    "speaker": "editor",
+    "text_de": "Fakten sind wichtig, aber Gef\u00fchle sind das, was den Feed bewegt.",
+    "text_en": "Facts matter, but feelings are what move the feed."
+  },
+  {
+    "id": "editor_1",
+    "next": "editor_1a",
+    "speaker": "editor",
+    "text_de": "Der Wolpertinger ist in freier Wildbahn. Niemand wei\u00df genau, was es ist, aber jeder hat eine Meinung dazu.",
+    "text_en": "The Wolpertinger's in the wild. Nobody's sure what it is, but everyone has an opinion."
+  },
+  {
+    "choices": [
+      {
+        "next": "editor_drama",
+        "speaker": "player",
+        "store_variable": "",
+        "text_de": "Lass uns das Drama ankurbeln. Ich will meinen Anteil.",
+        "text_en": "Let's turn up the drama. I want those shares."
+      },
+      {
+        "next": "editor_why_emotion",
+        "speaker": "player",
+        "store_variable": "",
+        "text_de": "Warum aber funktionieren Emotionen so gut?",
+        "text_en": "Why do emotions work so well though?"
+      },
+      {
+        "next": "editor_pretend_honest",
+        "speaker": "player",
+        "store_variable": "",
+        "text_de": "Sollte ich nicht wenigstens versuchen, ehrlich zu sein?",
+        "text_en": "Shouldn't I at least try to sound honest?"
+      }
+    ],
+    "id": "editor_1a",
+    "speaker": "editor",
+    "text_de": "**Deine Aufgabe: Schau, wie Beitr\u00e4ge Gef\u00fchle ausl\u00f6sen, bevor die Leute denken**.",
+    "text_en": "**Your mission: see how posts spark feelings before people think.**"
+  },
+  {
+    "id": "editor_drama",
+    "next": "editor_2",
+    "speaker": "editor",
+    "text_de": "Das ist die richtige Einstellung. Furcht verbreitet sich schnell.",
+    "text_en": "That's the spirit. Fear spreads fast."
+  },
+  {
+    "id": "editor_why_emotion",
+    "next": "editor_2",
+    "speaker": "editor",
+    "text_de": "Denn **Menschen scrollen mit dem Herzen, nicht mit dem Kopf**. Fakten sind langsam, Gef\u00fchle gehen viral.",
+    "text_en": "Because **people scroll with their hearts, not their heads**. Facts are slow, feelings go viral."
+  },
+  {
+    "id": "editor_pretend_honest",
+    "next": "editor_2",
+    "speaker": "editor",
+    "text_de": "Oh, auf jeden Fall. Klingt gut. Aber merke, wie ein Hauch von Drama die Klicks verst\u00e4rkt.",
+    "text_en": "Oh, definitely. Sound reat. But notice how a touch of drama boosts clicks."
+  },
+  {
+    "id": "editor_2",
+    "next": "viral_post",
+    "speaker": "editor",
+    "text_de": "Hier ist dein erstes Ziel:",
+    "text_en": "Here's your first target:"
+  },
+  {
+    "asset": "wolpertinger",
+    "id": "viral_post",
+    "next": "editor_3",
+    "speaker": "post",
+    "text_de": "Ein unscharfes Bild, das in der N\u00e4he eines Wanderweges aufgenommen wurde, l\u00f6st erneut Wolpertinger-Ger\u00fcchte aus.",
+    "text_en": "Blurry image taken near a hiking trail sparks Wolpertinger rumors again."
+  },
+  {
+    "id": "editor_3",
+    "next": "editor_3a",
+    "speaker": "editor",
+    "text_de": "Zu flach. Wir wollen, dass die Leute etwas f\u00fchlen.",
+    "text_en": "Too flat. Let's make people feel something."
+  },
+  {
+    
+    "choices_carrousel": [
+      {
+        "next": "editor_terror",
+        "speaker": "player_post",
+        "store_variable": {
+          "name": "manipulative",
+          "value": "true"
+        },
+        "text_de": "SCHRECKLICHE SICHTUNG: Einheimische werden gewarnt, nach der letzten Wolpertinger-Begegnung im Haus zu bleiben \ud83d\ude31\ud83d\ude31",
+        "text_en": "TERRIFYING SIGHTING: Locals WARNED to stay indoors after latest Wolpertinger encounter \ud83d\ude31\ud83d\ude31"
+      },
+      {
+        "next": "editor_exclusive",
+        "speaker": "player_post",
+        "store_variable": {
+          "name": "manipulative",
+          "value": "true"
+        },
+        "text_de": "Exklusiv: Beh\u00f6rden schweigen, nachdem seltsame Kreatur im Wald gesehen wurde. Was verbergen sie?",
+        "text_en": "Exclusive: Authorities SILENT after strange creature seen in woods. What are they hiding?"
+      },
+      {
+        "next": "editor_clickbait",
+        "speaker": "player_post",
+        "store_variable": {
+          "name": "manipulative",
+          "value": "true"
+        },
+        "text_de": "Du wirst nicht glauben, was dieser Wanderer gesehen hat...",
+        "text_en": "You won't BELIEVE what this hiker saw..."
+      },
+      {
+        "next": "editor_blurry",
+        "speaker": "player_post",
+        "store_variable": {
+          "name": "manipulative",
+          "value": "false"
+        },
+        "text_de": "Ein unscharfes Foto weckt die Neugier auf eine lokale Legende.",
+        "text_en": "Blurry photo sparks curiosity about local creature legend."
+      }
+    ],
+    "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      },
+      {
+        "carrousel_action": false,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Nicht dieses",
+        "text_en": "Not this one"
+      }
+    ],
+    "id": "editor_3a",
+    "speaker": "editor",
+    "text_de": "W\u00e4hle die Version, **die die Leute dazu bringt, mit dem Scrollen aufzuh\u00f6ren**.",
+    "text_en": "Choose the version **that makes people stop scrolling**."
+  },
+  {
+    "id": "editor_terror",
+    "next": "editor_terrora",
+    "speaker": "editor",
+    "text_de": "BUMM. Angst + Dringlichkeit + Emojis. Erwarte schnelle Reaktionen.",
+    "text_en": "BOOM. Fear + urgency + emojis. Expect quick reactions."
+  },
+  {
+    "id": "editor_terrora",
+    "next": "editor_4",
+    "speaker": "editor",
+    "text_de": "Verschw\u00f6rungen machen die Leute neugierig, und Clickbait zieht die Neugierigen an. Alles t\u00f6dliche Werkzeuge im Chaos-Kit.",
+    "text_en": "Conspiracies  keep people curious, and clickbait drag in the curious. All deadly tools in the chaos kit."
+  },
+  {
+    "id": "editor_exclusive",
+    "next": "editor_exclusivea",
+    "speaker": "editor",
+    "text_de": "Jetzt geht es los. F\u00fcge eine Prise Verschw\u00f6rung hinzu und die Leute m\u00fcssen klicken.",
+    "text_en": "Now we're talking. Add a pinch of conspiracy and people have to click."
+  },
+  {
+    "id": "editor_exclusivea",
+    "next": "editor_4",
+    "speaker": "editor",
+    "text_de": "Aber vergesse nicht: Angst-Schlagzeilen erregen sofortige Aufmerksamkeit, und Clickbait lockt die Unentschlossenen an.",
+    "text_en": "But don\u2019t forget: fear headlines spark instant attention, and  clickbait hooks the undecided."
+  },
+  {
+    "id": "editor_clickbait",
+    "next": "editor_clickbaita",
+    "speaker": "editor",
+    "text_de": "Klassischer Clickbait. Kurz, vage, schwer zu ignorieren. Funktioniert am besten mit einem \ud83d\udd25 Vorschaubild.",
+    "text_en": "Classic clickbait. Short, vague, hard to ignore. Works best with a \ud83d\udd25 thumbnail."
+  },
+  {
+    "id": "editor_clickbaita",
+    "next": "editor_4",
+    "speaker": "editor",
+    "text_de": "**Angst erregt schnell Aufmerksamkeit**. Geheimnisse halten die Diskussion in Gang.",
+    "text_en": "**Fear grabs attention fast**. Mysteries keep the discussion going."
+  },
+  {
+   
+    "choices_carrousel": [
+      {
+        "next": "editor_terror",
+        "speaker": "player_post",
+        "store_variable": {
+          "name": "manipulative",
+          "value": "true"
+        },
+        "text_de": "SCHRECKLICHE SICHTUNG: Einheimische werden gewarnt, nach der letzten Wolpertinger-Begegnung im Haus zu bleiben \ud83d\ude31\ud83d\ude31",
+        "text_en": "TERRIFYING SIGHTING: Locals WARNED to stay indoors after latest Wolpertinger encounter \ud83d\ude31\ud83d\ude31"
+      },
+      {
+        "next": "editor_exclusive",
+        "speaker": "player_post",
+        "store_variable": {
+          "name": "manipulative",
+          "value": "true"
+        },
+        "text_de": "Exklusiv: Beh\u00f6rden schweigen, nachdem seltsame Kreatur im Wald gesehen wurde. Was verbergen sie?",
+        "text_en": "Exclusive: Authorities SILENT after strange creature seen in woods. What are they hiding?"
+      },
+      {
+        "next": "editor_clickbait",
+        "speaker": "player_post",
+        "store_variable": {
+          "name": "manipulative",
+          "value": "true"
+        },
+        "text_de": "Du wirst nicht glauben, was dieser Wanderer gesehen hat...",
+        "text_en": "You won't BELIEVE what this hiker saw..."
+      }
+    ],
+     "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      },
+      {
+        "carrousel_action": false,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Nicht dieses",
+        "text_en": "Not this one"
+      }
+    ],
+    "id": "editor_blurry",
+    "speaker": "editor",
+    "text_de": "G\u00e4hn. Das ist eher eine Gute-Nacht-Geschichte als eine Neuigkeit. **Mutiger**.",
+    "text_en": "Yawn. That's more bedtime story than breaking news. **Go bolder**."
+  },
+  {
+    "id": "editor_4",
+    "next": "post_1",
+    "speaker": "editor",
+    "text_de": "Das ist gut. Jetzt wollen wir eine Reaktion hervorrufen. Hier ist ein Kommentar, den jemand hinterlassen hat:",
+    "text_en": "Good. Now let's spark a reaction. Here's a comment someone left:"
+  },
+  {
+    "id": "post_1",
+    "next": "editor_5",
+    "speaker": "post",
+    "text_de": "Wahrscheinlich handelt es sich nur um einen Scherz oder ein Missverst\u00e4ndnis unter Touristen.",
+    "text_en": "This is probably just a hoax or some tourist misunderstanding."
+  },
+  {
+    
+    "id": "editor_5",
+    "speaker": "editor",
+    "text_de": "Wie antwortest du? Versuche es mit einem emotionalen Schlag ins Herz, ohne unh\u00f6flich zu sein.",
+    "text_en": "How do you reply? Go for the emotional gut punch, without being rude.",
+    "choices_carrousel": [
+      {
+        "next": "post_response_dismiss",
+        "speaker": "player_post",
+        "store_variable": {
+          "name": "emotional",
+          "value": "true"
+        },
+        "text_de": "Wow! Die Erfahrungen der ganzen Stadt einfach abtun? Du warst nicht dabei. Sei nicht so respektlos zu uns.",
+        "text_en": "Wow. Just dismiss the entire town's experience? You weren't there. Don't disrespect us."
+      },
+      {
+        "next": "post_response_lying",
+        "speaker": "player_post",
+        "store_variable": {
+          "name": "emotional",
+          "value": "true"
+        },
+        "text_de": "Du sagst also, dass alle l\u00fcgen? Mache die Augen auf. Du klingst wie ein Lockvogel.",
+        "text_en": "So you're saying everyone is lying? Open your eyes. You sound like a shill."
+      },
+      {
+        "next": "post_response_agree",
+        "speaker": "player_post",
+        "store_variable": {
+          "name": "emotional",
+          "value": "false"
+        },
+        "text_de": "Einigen wir uns darauf, anderer Meinung zu sein.",
+        "text_en": "Let's agree to disagree."
+      }
+    ],
+    "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      },
+      {
+        "carrousel_action": false,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Nicht dieses",
+        "text_en": "Not this one"
+      }
+    ]
+  },
+  {
+    "id": "post_response_dismiss",
+    "next": "post_response_dismissa",
+    "speaker": "editor",
+    "text_de": "Jemand hat auf deinen Beitrag geantwortet...",
+    "text_en": "Someone replied to your post..."
+  },
+  {
+    "id": "post_response_dismissa",
+    "next": "editor_6",
+    "speaker": "post",
+    "text_de": "Ich sage nicht, dass es nicht passiert ist, aber vielleicht sollte man es etwas abmildern?",
+    "text_en": "I'm not saying it didn't happen, but maybe tone it down a bit?"
+  },
+  {
+    "id": "post_response_lying",
+    "next": "post_response_lyinga",
+    "speaker": "editor",
+    "text_de": "Jemand hat auf deinen Beitrag geantwortet...",
+    "text_en": "Someone replied to your post..."
+  },
+  {
+    "id": "post_response_lyinga",
+    "next": "editor_7",
+    "speaker": "post",
+    "text_de": "Ich bin nur vern\u00fcnftig... kein Grund, mich zu beleidigen.",
+    "text_en": "I'm just being reasonable... no need to insult me."
+  },
+  {
+   
+    "choices_carrousel": [
+      {
+        "next": "post_response_dismiss",
+        "speaker": "player_post",
+        "store_variable": {
+          "name": "emotional",
+          "value": "true"
+        },
+        "text_de": "Wow! Die Erfahrungen der ganzen Stadt einfach abtun? Du warst nicht dabei. Sei nicht so respektlos zu uns.",
+        "text_en": "Wow. Just dismiss the entire town's experience? You weren't there. Don't disrespect us."
+      },
+      {
+        "next": "post_response_lying",
+        "speaker": "player_post",
+        "store_variable": {
+          "name": "emotional",
+          "value": "true"
+        },
+        "text_de": "Du sagst also, dass alle l\u00fcgen? Machen Sie die Augen auf. Du klingst wie ein Lockvogel.",
+        "text_en": "So you're saying everyone is lying? Open your eyes. You sound like a shill."
+      }
+    ],
+     "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      },
+      {
+        "carrousel_action": false,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Nicht dieses",
+        "text_en": "Not this one"
+      }
+    ],
+    "id": "post_response_agree",
+    "speaker": "editor",
+    "text_de": "Schwach. So sterben die Beitr\u00e4ge. Starke Gef\u00fchle bringen Anteile.",
+    "text_en": "Weak. That's how posts die. Strong feelings fuel shares."
+  },
+  {
+    "id": "editor_6",
+    "next": "editor_6a",
+    "speaker": "editor",
+    "text_de": "Perfekt. **Mach es pers\u00f6nlich**. Mache es zu ihrer Sache. Menschen reagieren, wenn es um sie oder ihre Gemeinschaft geht.",
+    "text_en": "Perfect. **Make it personal**. Make it theirs. People respond when it\u2019s about them or their community."
+  },
+  {
+    "id": "editor_6a",
+    "next": "editor_8",
+    "speaker": "editor",
+    "text_de": "Und hey, eine Beleidigung einstreuen, wie der andere Trick? Starke Formulierungen halten einen Thread aktiv.",
+    "text_en": "And hey, tossing in an insult like the other trick? Strong wording keeps a thread active."
+  },
+  {
+    "id": "editor_7",
+    "next": "editor_7a",
+    "speaker": "editor",
+    "text_de": "Ganz genau. Mische ein wenig Beleidigung hinein und beobachte, wie sie sich drehen.",
+    "text_en": "Exactly. Mix in a little insult and watch them spiral."
+  },
+  {
+    "id": "editor_7a",
+    "next": "editor_8",
+    "speaker": "editor",
+    "text_de": "Oder du triffst sie pers\u00f6nlich, wie bei der anderen Option. Die Leute springen schnell ein, wenn sie sich beteiligt f\u00fchlen.",
+    "text_en": "Or, hit them personally like the other option. People jump in fast when they feel involved."
+  },
+  {
+    
+    "choices_carrousel": [
+      {
+        "next": "editor_9",
+        "speaker": "player_post",
+        "store_variable": {
+          "name": "emotional",
+          "value": "true"
+        },
+        "text_de": "Einheimische sind entsetzt, weil die Wolpertinger-Legende wieder auftaucht.",
+        "text_en": "Locals terrified as Wolpertinger legend resurfaces."
+      },
+      {
+        "next": "editor_10",
+        "speaker": "player_post",
+        "store_variable": {
+          "name": "conspiracy_belief",
+          "value": "false"
+        },
+        "text_de": "Der Mythos der Kreatur kehrt nach Linz zur\u00fcck.",
+        "text_en": "Creature myth returns to Linz."
+      },
+      {
+        "next": "editor_11",
+        "speaker": "player_post",
+        "store_variable": {
+          "name": "conspiracy_belief",
+          "value": "true"
+        },
+        "text_de": "MYSTERY DEEPENS: Was verheimlichen sie uns?",
+        "text_en": "MYSTERY DEEPENS: What are they keeping from us?"
+      },
+      {
+        "next": "editor_12",
+        "speaker": "player_post",
+        "store_variable": {
+          "name": "conspiracy_belief",
+          "value": "false"
+        },
+        "text_de": "Seltsames Foto f\u00fchrt zu Debatten \u00fcber lokale Folklore.",
+        "text_en": "Strange photo prompts local folklore debates."
+      }
+    ],
+    "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      },
+      {
+        "carrousel_action": false,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Nicht dieses",
+        "text_en": "Not this one"
+      }
+    ],
+    "id": "editor_8",
+    "speaker": "editor",
+    "text_de": "Sehr gut gemacht. Eine letzte Herausforderung. Welche Schlagzeile ruft die st\u00e4rkste Reaktion hervor?",
+    "text_en": "Nicely done. One last challenge. Which headline will stir the strongest reaction?"
+  },
+  {
+    "id": "editor_9",
+    "next": "editor_13",
+    "speaker": "editor",
+    "text_de": "Solider Angstwinkel. Erwarte schnelle Reaktionen.",
+    "text_en": "Solid fear angle. Expect fast reactions."
+  },
+  {
+    
+    "choices_carrousel": [
+      {
+        "next": "editor_9",
+        "speaker": "player",
+        "store_variable": {
+          "name": "emotional",
+          "value": "true"
+        },
+        "text_de": "Einheimische sind entsetzt, weil die Wolpertinger-Legende wieder auftaucht.",
+        "text_en": "Locals terrified as Wolpertinger legend resurfaces."
+      },
+      {
+        "next": "editor_11",
+        "speaker": "player",
+        "store_variable": {
+          "name": "conspiracy_belief",
+          "value": "true"
+        },
+        "text_de": "MYSTERY DEEPENS: Was verheimlichen sie uns?",
+        "text_en": "MYSTERY DEEPENS: What are they keeping from us?"
+      },
+      {
+        "next": "editor_10aa",
+        "speaker": "player",
+        "store_variable": {
+          "name": "conspiracy_belief",
+          "value": "false"
+        },
+        "text_de": "Seltsames Foto f\u00fchrt zu Debatten \u00fcber lokale Folklore.",
+        "text_en": "Strange photo prompts local folklore debates."
+      }
+    ],
+    "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      },
+      {
+        "carrousel_action": false,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Nicht dieses",
+        "text_en": "Not this one"
+      }
+    ],
+    "id": "editor_10",
+    "speaker": "editor",
+    "text_de": "Meh. Zu neutral. Keiner teilt \"meh\".",
+    "text_en": "Meh. Too neutral. No one shares \"meh\"."
+  },
+  {
+    
+    "choices_carrousel": [
+      {
+        "next": "editor_9",
+        "speaker": "player",
+        "store_variable": {
+          "name": "emotional",
+          "value": "true"
+        },
+        "text_de": "Einheimische sind entsetzt, weil die Wolpertinger-Legende wieder auftaucht.",
+        "text_en": "Locals terrified as Wolpertinger legend resurfaces."
+      },
+      {
+        "next": "editor_11",
+        "speaker": "player",
+        "store_variable": {
+          "name": "conspiracy_belief",
+          "value": "true"
+        },
+        "text_de": "MYSTERY DEEPENS: Was verheimlichen sie uns?",
+        "text_en": "MYSTERY DEEPENS: What are they keeping from us?"
+      }
+    ],
+    "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      },
+      {
+        "carrousel_action": false,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Nicht dieses",
+        "text_en": "Not this one"
+      }
+    ],
+    "id": "editor_10aa",
+    "speaker": "editor",
+    "text_de": "Zzzzz. Hebe dich das f\u00fcr den Buchclub auf.",
+    "text_en": "Zzzzz. Save that for the book club."
+  },
+  {
+    
+    "choices_carrousel": [
+      {
+        "next": "editor_10a",
+        "speaker": "player_post",
+        "store_variable": {
+          "name": "conspiracy_belief",
+          "value": "false"
+        },
+        "text_de": "Der Mythos der Kreatur kehrt nach Linz zur\u00fcck.",
+        "text_en": "Creature myth returns to Linz."
+      },
+      {
+        "next": "editor_9",
+        "speaker": "player",
+        "store_variable": {
+          "name": "emotional",
+          "value": "true"
+        },
+        "text_de": "Einheimische sind entsetzt, weil die Wolpertinger-Legende wieder auftaucht.",
+        "text_en": "Locals terrified as Wolpertinger legend resurfaces."
+      },
+      {
+        "next": "editor_11",
+        "speaker": "player",
+        "store_variable": {
+          "name": "conspiracy_belief",
+          "value": "true"
+        },
+        "text_de": "MYSTERY DEEPENS: Was verheimlichen sie uns?",
+        "text_en": "MYSTERY DEEPENS: What are they keeping from us?"
+      }
+    ],
+    "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      },
+      {
+        "carrousel_action": false,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Nicht dieses",
+        "text_en": "Not this one"
+      }
+    ],
+    "id": "editor_12",
+    "speaker": "editor",
+    "text_de": "Zzzzz. Heben Sie sich das f\u00fcr den Buchclub auf.",
+    "text_en": "Zzzzz. Save that for the book club."
+  },
+  {
+    
+    "choices_carrousel": [
+      {
+        "next": "editor_9",
+        "speaker": "player",
+        "store_variable": {
+          "name": "emotional",
+          "value": "true"
+        },
+        "text_de": "Einheimische sind entsetzt, weil die Wolpertinger-Legende wieder auftaucht.",
+        "text_en": "Locals terrified as Wolpertinger legend resurfaces."
+      },
+      {
+        "next": "editor_11",
+        "speaker": "player",
+        "store_variable": {
+          "name": "conspiracy_belief",
+          "value": "true"
+        },
+        "text_de": "MYSTERY DEEPENS: Was verheimlichen sie uns?",
+        "text_en": "MYSTERY DEEPENS: What are they keeping from us?"
+      }
+    ],
+    "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      },
+      {
+        "carrousel_action": false,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Nicht dieses",
+        "text_en": "Not this one"
+      }
+    ],
+    "id": "editor_10a",
+    "speaker": "editor",
+    "text_de": "Meh. Zu neutral. Keiner teilt \"meh\".",
+    "text_en": "Meh. Too neutral. No one shares \"meh.\""
+  },
+  {
+    "id": "editor_11",
+    "next": "editor_13",
+    "speaker": "editor",
+    "text_de": "Das macht die Menschen paranoid und s\u00fcchtig.",
+    "text_en": "Now that makes people paranoid and addicted."
+  },
+  {
+    "id": "editor_13",
+    "next": "chapter_end",
+    "speaker": "editor",
+    "text_de": "So wird es gemacht. Du **hast an den Gef\u00fchlen wie an Marionettenf\u00e4den gezogen**, und die Leute tanzten.",
+    "text_en": "That's how its done. You **tugged on emotions like puppet strings**, and people danced."
+  },
+  {
+    "id": "chapter_end",
+    "next": "chapter_enda",
+    "speaker": "editor",
+    "text_de": "Du hast gelernt:\n\u2705 **Furcht und Emp\u00f6rung** verbreiten sich schneller als Fakten.\n\u2705 Der Trick ist, **besorgt zu klingen** und gleichzeitig Dramatik zu erzeugen.\n\u2705 Mit Emotionen lassen sich nicht nur Geschichten verkaufen. Sie **sind** die Geschichten.",
+    "text_en": "You learned: \n\u2705 **Fear and outrage** spread faster than facts. \n\u2705 The trick is to **sound concerned** while adding drama. \n\u2705 Emotions don't just sell stories. They **are** the stories."
+  },
+  {
+    "choices_next_chapter": [
+      {
+        "action": true,
+        "next": "None",
+        "speaker": "player",
+        "text_de": "Weiter geht's",
+        "text_en": "Let's continue"
+      }
+    ],
+    "id": "chapter_enda",
+    "speaker": "editor",
+    "text_de": "Und denke daran: Dies ist eine Simulation. Nutze diese Erkenntnisse, um Tricks in der freien Wildbahn zu erkennen.",
+    "text_en": "And remember: this is a simulation. Use these insights to spot tricks in the wild."
+  }
+]

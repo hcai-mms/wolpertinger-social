@@ -1,0 +1,10 @@
+export { default as BarText } from './barText';
+export { default as DonutText } from './donutText';
+export { default as Timer } from './timer';
+export { default as Box } from './box';
+// export { default as AnswerDropdown } from './answer_dropdown';
+// export { default as AnswerProfile } from './answer_profile';
+// export { default as AnswerMatrix } from './answer_matrix';
+// export { default as AnswerUniqueHandle } from './answer_unique_handle';
+// export { default as AnswerCarrousel } from './answer_carrousel';
+// export { default as AnswerLikert } from './answer_likert';

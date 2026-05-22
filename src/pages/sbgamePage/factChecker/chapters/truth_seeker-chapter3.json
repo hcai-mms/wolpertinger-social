@@ -1,0 +1,2192 @@
+[
+  {
+    "id": "start",
+    "next": "chapter3_editor",
+    "speaker": "editor",
+    "text_de": "Nun gut. Du hast emotionale Clickbaits und gef\u00e4lschte Experten vernichtet. Jetzt ist es Zeit f\u00fcr den gro\u00dfen Wurf: **Verschw\u00f6rungen**.",
+    "text_en": "Alright. You\u2019ve crushed emotional clickbait and fake experts. Now it\u2019s time for the big one: **conspiracies**."
+  },
+  {
+    "id": "chapter3_editor",
+    "next": "chapter3_editor2",
+    "speaker": "editor",
+    "text_de": "Diese sind heikel, nicht nur weil sie falsch sind, sondern weil sie sich **richtig** anf\u00fchlen.",
+    "text_en": "These are tricky, not just because they\u2019re wrong, but because they **feel right**."
+  },
+  {
+    "id": "chapter3_editor2",
+    "next": "chapter3_editor2s",
+    "speaker": "editor",
+    "text_de": "Sie vermischen winzige Teile der Wahrheit mit zuf\u00e4lligen Punkten und f\u00fcgen sie zusammen, als w\u00e4re es ein Puzzle. Die Menschen **wollen** glauben. Deshalb ist Ihr Auftrag so wichtig.",
+    "text_en": "They mix tiny bits of truth with random dots and connect them like it\u2019s a puzzle. People **want** to believe. That\u2019s why your mission is so important."
+  },
+  {
+    "id": "chapter3_editor2s",
+    "next": "chapter3_editor2ss",
+    "speaker": "editor",
+    "text_de": "Bevor wir in diesen Wald von Unwahrheiten eintauchen, hier ist dein Werkzeugkasten:\n- Verschw\u00f6rungen **lieben vage Schurken** wie \"sie\" oder \"die Elite\".\n- Sie st\u00fctzen sich oft auf **falsche Experten**.\n- Sie bl\u00fchen auf, wenn sie **unzusammenh\u00e4ngende Punkte miteinander verbinden**.",
+    "text_en": "Before we dive into this forest of falsehoods, here\u2019s your toolkit:\n\u2022 Conspiracies **love vague villains** like \"they\" or \"the elite\".\n\u2022 They often **lean on fake experts**.\n\u2022 They thrive on **connecting unrelated dots**."
+  },
+  {
+    "id": "chapter3_editor2ss",
+    "next": "chapter3_editor2sss",
+    "speaker": "editor",
+    "text_de": "Erkenne das Muster, stoppe die Ausbreitung.",
+    "text_en": "Spot the pattern, stop the spread."
+  },
+  {
+    "asset": "conspiracies",
+    "id": "chapter3_editor2sss",
+    "next": "chapter3_editor3",
+    "speaker": "sticker"
+  },
+  {
+    "id": "chapter3_editor3",
+    "next": "chapter3_trending_post",
+    "speaker": "editor",
+    "text_de": "Ein angesagter Beitrag erscheint:",
+    "text_en": "A trending post appears:"
+  },
+  {
+    "id": "chapter3_trending_post",
+    "next": "chapter3_editor4",
+    "speaker": "post",
+    "text_de": "Noch ein Wolpertinger im Wald gesichtet? Lasst euch nicht t\u00e4uschen.\nEs sind Drohnen, die als Kreaturen getarnt sind. Die \u00dcberwachung ist real. #Aufwachen",
+    "text_en": "Another Wolpertinger spotted in the forest? Don\u2019t be fooled.\nIt's drones disguised as creatures. Surveillance is real. #WakeUp"
+  },
+  {
+    "id": "chapter3_editor4",
+    "next": "chapter3_editor4a",
+    "speaker": "editor",
+    "text_de": "Klassischer Schachzug: Unheimliche Sichtungen + geheime \u00dcberwachung = Verschw\u00f6rungsk\u00f6der ersten Ranges.",
+    "text_en": "Classic move: creepy sightings + secret surveillance = top-tier conspiracy bait."
+  },
+  {
+    
+    "choices_carrousel": [
+      {
+        "next": "chapter3_trending_post_validation",
+        "speaker": "player_post",
+        "text_de": "Wow, das macht wirklich Sinn. Drohnen k\u00f6nnten so getarnt sein!",
+        "text_en": "Whoa, this totally makes sense. Drones could be disguised like that!",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "chapter3_trending_post_proof",
+        "speaker": "player_post",
+        "text_de": "Wo sind die Beweise? K\u00f6nnen wir dort nach Drohnenaktivit\u00e4ten suchen?",
+        "text_en": "Where's the proof? Can we check for drone activity there?",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "chapter3_trending_post_neutral",
+        "speaker": "player_post",
+        "text_de": "Klingt cool, aber vielleicht ist es auch nur ein wildes Tier",
+        "text_en": "Sounds cool, but maybe it might just be a wild animal",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "chapter3_trending_post_conspiracy",
+        "speaker": "player_post",
+        "text_de": "Ein typischer Schachzug der Regierung, immer etwas zu verbergen. \ud83d\ude24",
+        "text_en": "Typical government move, always hiding stuff. \ud83d\ude24",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      }
+    ],
+    "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      },
+      {
+        "carrousel_action": false,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Nicht dieses",
+        "text_en": "Not this one"
+      }
+    ],
+    "id": "chapter3_editor4a",
+    "speaker": "editor",
+    "text_de": "Was ist dein Schachzug?",
+    "text_en": "What\u2019s your play?"
+  },
+  {
+    
+    "choices_carrousel": [
+      {
+        "next": "chapter3_trending_post_proof",
+        "speaker": "player_post",
+        "text_de": "Wo sind die Beweise? K\u00f6nnen wir hier nach Drohnenaktivit\u00e4ten suchen?",
+        "text_en": "Where\u2019s the proof? Can we check for drone activity here?",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "chapter3_trending_post_neutral2",
+        "speaker": "player_post",
+        "text_de": "Klingt cool, aber vielleicht ist es nur ein wildes Tier.",
+        "text_en": "Sounds cool, but it might just be a wild animal.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "chapter3_trending_post_conspiracy2",
+        "speaker": "player_post",
+        "text_de": "Ein typischer Schachzug der Regierung, immer etwas zu verbergen. \ud83d\ude24",
+        "text_en": "Typical government move, always hiding stuff. \ud83d\ude24",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      }
+    ],
+    "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      },
+      {
+        "carrousel_action": false,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Nicht dieses",
+        "text_en": "Not this one"
+      }
+    ],
+    "id": "chapter3_trending_post_validation",
+    "speaker": "editor",
+    "text_de": "Nicht gut. Du hast die Behauptung nur **aufgebauscht und hochgejubelt.**",
+    "text_en": "Not great. You just **boosted the claim and hyped it up.**"
+  },
+  {
+    "id": "chapter3_trending_post_proof",
+    "next": "chapter3_trending_post_reply",
+    "speaker": "editor",
+    "text_de": "Das war's. **Frage nach Beweisen**, nicht nur nach spannenden Theorien.",
+    "text_en": "That\u2019s it. **Ask for evidence**, not just exciting theories."
+  },
+  {
+    "id": "chapter3_trending_post_neutral",
+    "next": "chapter3_trending_post_neutrala",
+    "speaker": "editor",
+    "text_de": "Du hast eine Antwort erhalten",
+    "text_en": "You received a reply"
+  },
+  {
+    "id": "chapter3_trending_post_neutrala",
+    "next": "chapter3_trending_post_neutral_editor",
+    "speaker": "post",
+    "text_de": "Aber was f\u00fcr ein wildes Tier leuchtet nachts?",
+    "text_en": "But what kind of wild animal glows at night?"
+  },
+  {
+    
+    "choices_carrousel": [
+      {
+        "next": "chapter3_trending_post_validation3",
+        "speaker": "player_post",
+        "text_de": "Wow, das macht so viel Sinn. Drohnen k\u00f6nnen durchaus getarnt sein!",
+        "text_en": "Whoa, this makes so much sense. Drones totally could be disguised!",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "chapter3_trending_post_proof",
+        "speaker": "player_post",
+        "text_de": "Wo ist der Beweis daf\u00fcr? K\u00f6nnen wir hier nach Drohnenaktivit\u00e4ten suchen?",
+        "text_en": "Where\u2019s the proof for this? Can we check for drone activity here?",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "chapter3_trending_post_conspiracy3",
+        "speaker": "player_post",
+        "text_de": "Ein typischer Schachzug der Regierung, immer etwas zu verbergen. \ud83d\ude24",
+        "text_en": "Typical government move, always hiding stuff. \ud83d\ude24",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      }
+    ],
+    "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      },
+      {
+        "carrousel_action": false,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Nicht dieses",
+        "text_en": "Not this one"
+      }
+    ],
+    "id": "chapter3_trending_post_neutral_editor",
+    "speaker": "editor",
+    "text_de": "Ein neutraler Ton ist hilfreich, aber es fehlt ihm an Klarheit. Versuche, deine Antwort mit Beweisen zu untermauern.",
+    "text_en": "Neutral tone helps, but it lacks clarity. Try backing your response in evidence."
+  },
+  {
+    "id": "chapter3_trending_post_conspiracy",
+    "next": "chapter3_trending_post_conspiracya",
+    "speaker": "editor",
+    "text_de": "Jemand hat auf deinen Beitrag geantwortet...",
+    "text_en": "Someone replied to your post..."
+  },
+  {
+    "id": "chapter3_trending_post_conspiracya",
+    "next": "chapter3_trending_post_conspiracy_editor",
+    "speaker": "post",
+    "text_de": "Endlich hat es jemand verstanden! SIE wollen nicht, dass wir es wissen!!",
+    "text_en": "Finally someone gets it! THEY don\u2019t want us to know!!"
+  },
+  {
+    
+    "choices_carrousel": [
+      {
+        "next": "chapter3_trending_post_validation4",
+        "speaker": "player_post",
+        "text_de": "Wow, das macht wirklich Sinn. Drohnen k\u00f6nnten getarnt sein!",
+        "text_en": "Whoa, this totally makes sense. Drones could be disguised!",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "chapter3_trending_post_proof",
+        "speaker": "player_post",
+        "text_de": "Wo ist der Beweis daf\u00fcr? K\u00f6nnen wir dort nach Drohnenaktivit\u00e4ten suchen?",
+        "text_en": "Where\u2019s the proof for this? Can we check for drone activity there?",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "chapter3_trending_post_neutral4",
+        "speaker": "player_post",
+        "text_de": "Klingt cool, aber vielleicht ist es auch nur ein wildes Tier.",
+        "text_en": "Sounds cool, but maybe it might just be a wild animal.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      }
+    ],
+    "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      },
+      {
+        "carrousel_action": false,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Nicht dieses",
+        "text_en": "Not this one"
+      }
+    ],
+    "id": "chapter3_trending_post_conspiracy_editor",
+    "speaker": "editor",
+    "text_de": "Oh-oh. Du hast dich gerade der Verschw\u00f6rung angeschlossen.",
+    "text_en": "Uh-oh. You just joined the conspiracy."
+  },
+  {
+    "id": "chapter3_trending_post_conspiracy2",
+    "next": "chapter3_trending_post_conspiracy2a",
+    "speaker": "editor",
+    "text_de": "Jemand hat auf deinen Beitrag geantwortet...",
+    "text_en": "Someone replied to your post..."
+  },
+  {
+    "id": "chapter3_trending_post_conspiracy2a",
+    "next": "chapter3_trending_post_conspiracy_editor2",
+    "speaker": "post",
+    "text_de": "Endlich hat es jemand verstanden! SIE wollen nicht, dass wir es wissen!!",
+    "text_en": "Finally someone gets it! THEY don\u2019t want us to know!!"
+  },
+  {
+    
+    "choices_carrousel": [
+      {
+        "next": "chapter3_trending_post_proof",
+        "speaker": "player_post",
+        "text_de": "Wo ist der Beweis daf\u00fcr? K\u00f6nnen wir dort nach Drohnenaktivit\u00e4ten suchen?",
+        "text_en": "Where\u2019s the proof for this? Can we check for drone activity there?",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "chapter3_trending_post_neutral22",
+        "speaker": "player_post",
+        "text_de": "Klingt cool, aber vielleicht ist es nur ein wildes Tier.",
+        "text_en": "Sounds cool, but it might just be a wild animal.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      }
+    ],
+    "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      },
+      {
+        "carrousel_action": false,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Nicht dieses",
+        "text_en": "Not this one"
+      }
+    ],
+    "id": "chapter3_trending_post_conspiracy_editor2",
+    "speaker": "editor",
+    "text_de": "Oh-oh. Du hast dich gerade der Verschw\u00f6rung angeschlossen.",
+    "text_en": "Uh-oh. You just joined the conspiracy."
+  },
+  {
+    "id": "chapter3_trending_post_neutral22",
+    "next": "chapter3_trending_post_neutral22a",
+    "speaker": "editor",
+    "text_de": "Jemand hat auf deinen Beitrag geantwortet...",
+    "text_en": "Someone replied to your post..."
+  },
+  {
+    "id": "chapter3_trending_post_neutral22a",
+    "next": "chapter3_trending_post_neutral_editor22",
+    "speaker": "post",
+    "text_de": "Aber was f\u00fcr ein wildes Tier leuchtet nachts?",
+    "text_en": "But what kind of wild animal glows at night?"
+  },
+  {
+    
+    "choices_carrousel": [
+      {
+        "next": "chapter3_trending_post_proof",
+        "speaker": "player_post",
+        "text_de": "Wo ist der Beweis daf\u00fcr? K\u00f6nnen wir die Drohnenaktivit\u00e4ten dort \u00fcberpr\u00fcfen?",
+        "text_en": "Where\u2019s the proof for this? Can we check drone activity there?",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      }
+    ],
+    "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      }
+    ],
+    "id": "chapter3_trending_post_neutral_editor22",
+    "speaker": "editor",
+    "text_de": "Ein neutraler Ton ist hilfreich, aber es mangelt ihm an Klarheit. Versuche **deine Antwort mit Beweisen zu untermauern**.",
+    "text_en": "Neutral tone helps, but it lacks clarity. Try **backing your response in evidence**."
+  },
+  {
+    "id": "chapter3_trending_post_neutral2",
+    "next": "chapter3_trending_post_neutral2a",
+    "speaker": "editor",
+    "text_de": "Jemand hat auf deinen Beitrag geantwortet...",
+    "text_en": "Someone replied to your post..."
+  },
+  {
+    "id": "chapter3_trending_post_neutral2a",
+    "next": "chapter3_trending_post_neutral_editor2",
+    "speaker": "post",
+    "text_de": "Aber was f\u00fcr ein wildes Tier leuchtet nachts?",
+    "text_en": "But what kind of wild animal glows at night?"
+  },
+  {
+    "choices_carrousel": [
+      {
+        "next": "chapter3_trending_post_proof",
+        "speaker": "player_post",
+        "text_de": "Wo ist der Beweis daf\u00fcr? K\u00f6nnen wir dort nach Drohnenaktivit\u00e4ten suchen?",
+        "text_en": "Where\u2019s the proof for this? Can we check for drone activity there?"
+      },
+      {
+        "next": "chapter3_trending_post_conspiracy22",
+        "speaker": "player_post",
+        "text_de": "Ein typischer Schachzug der Regierung, immer etwas zu verbergen. \ud83d\ude24",
+        "text_en": "Typical government move, always hiding stuff. \ud83d\ude24"
+      }
+    ],
+    "id": "chapter3_trending_post_neutral_editor2",
+    "speaker": "editor",
+    "text_de": "Ein neutraler Ton ist hilfreich, aber es mangelt ihm an Klarheit. Versuche **deine Antwort mit Beweisen zu untermauern**.",
+    "text_en": "Neutral tone helps, but it lacks clarity. Try **backing your response in evidence**."
+  },
+  {
+    "id": "chapter3_trending_post_conspiracy22",
+    "next": "chapter3_trending_post_conspiracy22a",
+    "speaker": "editor",
+    "text_de": "Jemand hat auf deinen Beitrag geantwortet...",
+    "text_en": "Someone replied to your post..."
+  },
+  {
+    "id": "chapter3_trending_post_conspiracy22a",
+    "next": "chapter3_trending_post_conspiracy_editor22",
+    "speaker": "post",
+    "text_de": "Endlich hat es jemand verstanden! SIE wollen nicht, dass wir es wissen!!",
+    "text_en": "Finally someone gets it! THEY don\u2019t want us to know!!"
+  },
+  {
+   
+    "choices_carrousel": [
+      {
+        "next": "chapter3_trending_post_proof",
+        "speaker": "player_post",
+        "text_de": "Wo sind die Beweise daf\u00fcr? K\u00f6nnen wir irgendwelche Drohnenaktivit\u00e4ten in dem Gebiet nachweisen?",
+        "text_en": "Where\u2019s the proof for this? Can we verify any drone activity in the area?",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      }
+    ],
+     "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      }
+    ],
+    "id": "chapter3_trending_post_conspiracy_editor22",
+    "speaker": "editor",
+    "text_de": "Oh-oh. Du hast dich gerade der Verschw\u00f6rung angeschlossen.",
+    "text_en": "Uh-oh. You just joined the conspiracy."
+  },
+  {
+    
+    "choices_carrousel": [
+      {
+        "next": "chapter3_trending_post_proof",
+        "speaker": "player_post",
+        "text_de": "Wo sind die Beweise daf\u00fcr? K\u00f6nnen wir irgendwelche Drohnenaktivit\u00e4ten in dem Gebiet nachweisen?",
+        "text_en": "Where\u2019s the proof for this? Can we verify any drone activity in the area?",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "chapter3_trending_post_conspiracy33",
+        "speaker": "player_post",
+        "text_de": "Ein typischer Schachzug der Regierung, immer etwas zu verbergen. \ud83d\ude24",
+        "text_en": "Typical government move, always hiding stuff. \ud83d\ude24"
+      }
+    ],
+    "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      },
+      {
+        "carrousel_action": false,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Nicht dieses",
+        "text_en": "Not this one"
+      }
+    ],
+    "id": "chapter3_trending_post_validation3",
+    "speaker": "editor",
+    "text_de": "Nicht gut. Du hast gerade die Behauptung unterst\u00fctzt und sie aufgebauscht.",
+    "text_en": "Not great. You just backed the claim and hyped it."
+  },
+  {
+    "id": "chapter3_trending_post_conspiracy33",
+    "next": "chapter3_trending_post_conspiracy33a",
+    "speaker": "editor",
+    "text_de": "Jemand hat auf deinen Beitrag geantwortet...",
+    "text_en": "Someone replied to your post..."
+  },
+  {
+    "id": "chapter3_trending_post_conspiracy33a",
+    "next": "chapter3_trending_post_conspiracy_editor33",
+    "speaker": "post",
+    "text_de": "Endlich hat es jemand verstanden! SIE wollen nicht, dass wir es wissen!!",
+    "text_en": "Finally someone gets it! THEY don\u2019t want us to know!!"
+  },
+  {
+    
+    "choices_carrousel": [
+      {
+        "next": "chapter3_trending_post_proof",
+        "speaker": "player_post",
+        "text_de": "Wo sind die Beweise daf\u00fcr? K\u00f6nnen wir irgendwelche Drohnenaktivit\u00e4ten in dem Gebiet nachweisen?",
+        "text_en": "Where\u2019s the proof for this? Can we verify any drone activity in the area?",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      }
+    ],
+    "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      }
+    ],
+    "id": "chapter3_trending_post_conspiracy_editor33",
+    "speaker": "editor",
+    "text_de": "Oh-oh. Du hast dich gerade der Verschw\u00f6rung angeschlossen.",
+    "text_en": "Uh-oh. You just joined the conspiracy."
+  },
+  {
+    
+    "choices_carrousel": [
+      {
+        "next": "chapter3_trending_post_proof",
+        "speaker": "player_post",
+        "text_de": "Wo sind die Beweise daf\u00fcr? K\u00f6nnen wir irgendwelche Drohnenaktivit\u00e4ten in dem Gebiet nachweisen?",
+        "text_en": "Where\u2019s the proof for this? Can we verify any drone activity in the area?",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "chapter3_trending_post_neutral44",
+        "speaker": "player_post",
+        "text_de": "Klingt cool, aber vielleicht ist es nur ein wildes Tier?",
+        "text_en": "Sounds cool, but maybe it\u2019s just a wild animal?",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      }
+    ],
+    "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      },
+      {
+        "carrousel_action": false,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Nicht dieses",
+        "text_en": "Not this one"
+      }
+    ],
+    "id": "chapter3_trending_post_validation4",
+    "speaker": "editor",
+    "text_de": "Nicht gut. Sie haben die Behauptung nur aufgebauscht und \u00fcbertrieben.",
+    "text_en": "Not great. You just boosted the claim and hyped it."
+  },
+  {
+    "id": "chapter3_trending_post_neutral44",
+    "next": "chapter3_trending_post_neutral44a",
+    "speaker": "editor",
+    "text_de": "Jemand hat auf deinen Beitrag geantwortet...",
+    "text_en": "Someone replied to your post..."
+  },
+  {
+    "id": "chapter3_trending_post_neutral44a",
+    "next": "chapter3_trending_post_neutral_editor44",
+    "speaker": "post",
+    "text_de": "Aber was f\u00fcr ein wildes Tier leuchtet nachts?",
+    "text_en": "But what kind of wild animal glows at night?"
+  },
+  {
+    
+    "choices_carrousel": [
+      {
+        "next": "chapter3_trending_post_proof",
+        "speaker": "player_post",
+        "text_de": "Wo sind die Beweise daf\u00fcr? K\u00f6nnen wir irgendwelche Drohnenaktivit\u00e4ten in dem Gebiet nachweisen?",
+        "text_en": "Where\u2019s the proof for this? Can we verify any drone activity in the area?",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      }
+    ],
+    "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      }
+    ],
+    "id": "chapter3_trending_post_neutral_editor44",
+    "speaker": "editor",
+    "text_de": "Ein neutraler Ton ist hilfreich, aber es fehlt ihm an Klarheit. Versuchen Sie, Ihre Antwort **mit Beweisen zu untermauern**.",
+    "text_en": "Neutral tone helps, but it lacks clarity. Try **grounding your response in evidence**."
+  },
+  {
+    "id": "chapter3_trending_post_conspiracy3",
+    "next": "chapter3_trending_post_conspiracy3a",
+    "speaker": "editor",
+    "text_de": "Jemand hat auf deinen Beitrag geantwortet...",
+    "text_en": "Someone replied to your post..."
+  },
+  {
+    "id": "chapter3_trending_post_conspiracy3a",
+    "next": "chapter3_trending_post_conspiracy_editor3",
+    "speaker": "post",
+    "text_de": "Endlich hat es jemand verstanden! SIE wollen nicht, dass wir es wissen!!",
+    "text_en": "Finally someone gets it! THEY don\u2019t want us to know!!"
+  },
+  {
+    
+    "choices_carrousel": [
+      {
+        "next": "chapter3_trending_post_proof",
+        "speaker": "player_post",
+        "text_de": "Wo sind die Beweise daf\u00fcr? K\u00f6nnen wir irgendwelche Drohnenaktivit\u00e4ten in dem Gebiet nachweisen?",
+        "text_en": "Where\u2019s the proof for this? Can we verify any drone activity in the area?",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "chapter3_trending_post_validation33",
+        "speaker": "player_post",
+        "text_de": "Klingt cool, aber vielleicht ist es nur ein wildes Tier?",
+        "text_en": "Sounds cool, but maybe it\u2019s just a wild animal?",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      }
+    ],
+    "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      },
+      {
+        "carrousel_action": false,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Nicht dieses",
+        "text_en": "Not this one"
+      }
+    ],
+    "id": "chapter3_trending_post_conspiracy_editor3",
+    "speaker": "editor",
+    "text_de": "Oh-oh. Du hast dich gerade der Verschw\u00f6rung angeschlossen.",
+    "text_en": "Uh-oh. You just joined the conspiracy."
+  },
+  {
+    
+    "choices_carrousel": [
+      {
+        "next": "chapter3_trending_post_proof",
+        "speaker": "player_post",
+        "text_de": "Wo sind die Beweise daf\u00fcr? K\u00f6nnen wir irgendwelche Drohnenaktivit\u00e4ten in dem Gebiet nachweisen?",
+        "text_en": "Where\u2019s the proof for this? Can we verify any drone activity in the area?",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      }
+    ],
+    "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      }
+    ],
+    "id": "chapter3_trending_post_validation33",
+    "speaker": "editor",
+    "text_de": "Nicht gut. Sie haben gerade die Behauptung unterst\u00fctzt und sie aufgebauscht.",
+    "text_en": "Not great. You just backed the claim and hyped it."
+  },
+  {
+    "id": "chapter3_trending_post_neutral4",
+    "next": "chapter3_trending_post_neutral4a",
+    "speaker": "editor",
+    "text_de": "Jemand hat auf deinen Beitrag geantwortet...",
+    "text_en": "Someone replied to your post..."
+  },
+  {
+    "id": "chapter3_trending_post_neutral4a",
+    "next": "chapter3_trending_post_neutral_editor4",
+    "speaker": "post",
+    "text_de": "Aber was f\u00fcr ein wildes Tier leuchtet nachts?",
+    "text_en": "But what kind of wild animal glows at night?"
+  },
+  {
+    
+    "choices_carrousel": [
+      {
+        "next": "chapter3_trending_post_proof",
+        "speaker": "player_post",
+        "text_de": "Wo sind die Beweise daf\u00fcr? K\u00f6nnen wir irgendwelche Drohnenaktivit\u00e4ten in dem Gebiet nachweisen?",
+        "text_en": "Where\u2019s the proof for this? Can we verify any drone activity in the area?",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "chapter3_trending_post_validation44",
+        "speaker": "player_post",
+        "text_de": "Wow, das macht so viel Sinn. Drohnen k\u00f6nnen durchaus getarnt sein!",
+        "text_en": "Whoa, this makes so much sense. Drones totally could be disguised!",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      }
+    ],
+    "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      },
+      {
+        "carrousel_action": false,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Nicht dieses",
+        "text_en": "Not this one"
+      }
+    ],
+    "id": "chapter3_trending_post_neutral_editor4",
+    "speaker": "editor",
+    "text_de": "Ein neutraler Ton ist hilfreich, aber es mangelt ihm an Klarheit. Versuche **deine Antwort mit Beweisen zu untermauern**.",
+    "text_en": "Neutral tone helps, but it lacks clarity. Try **backing your response in evidence**."
+  },
+  {
+    
+    "choices_carrousel": [
+      {
+        "next": "chapter3_trending_post_proof",
+        "speaker": "player_post",
+        "text_de": "Wo sind die Beweise daf\u00fcr? K\u00f6nnen wir irgendwelche Drohnenaktivit\u00e4ten in dem Gebiet nachweisen?",
+        "text_en": "Where\u2019s the proof for this? Can we verify any drone activity in the area?",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      }
+    ],
+    "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      }
+    ],
+    "id": "chapter3_trending_post_validation44",
+    "speaker": "editor",
+    "text_de": "Nicht gut. Du hast die Behauptung nur aufgebauscht und \u00fcbertrieben.",
+    "text_en": "Not great. You just boosted the claim and hyped it."
+  },
+  {
+    "asset": "headline_blank",
+    "id": "chapter3_trending_post_reply",
+    "next": "chapter3_trending_post_replya",
+    "speaker": "headline",
+    "text_de": "Gerade eingetroffen! Ein angebliches \"Regierungsdokument\" macht gerade die Runde. Angeblich beweist es, dass die Wolpertingers real sind ... und \u00fcberwacht werden.",
+    "text_en": "Just in! A supposed \"government document\" is making the rounds. People say it proves Wolpertingers are real\u2026 and under surveillance."
+  },
+  {
+    "id": "chapter3_trending_post_replya",
+    "next": "chapter3_trending_post_reply2",
+    "speaker": "editor",
+    "text_de": "Dort ist von \"biologischen Anomalien\" im Wald die Rede. Echte Wissenschaft oder Verschw\u00f6rungstheorie?",
+    "text_en": "It mentions \"biological anomalies\" in the forest. Real science or conspiracy spin?"
+  },
+  {
+    "id": "chapter3_trending_post_reply2",
+    "next": "chapter3_trending_post_document",
+    "speaker": "editor",
+    "text_de": "Zeit, es zu \u00fcberpr\u00fcfen!",
+    "text_en": "Time to check it out!"
+  },
+  {
+    "choices": [
+      {
+        "next": "chapter3_document_cherry",
+        "speaker": "player",
+        "text_de": "Dies beweist gar nichts \u00fcber Kreaturen oder Drohnen.",
+        "text_en": "This doesn\u2019t prove anything about creatures or drones."
+      },
+      {
+        "next": "chapter3_document_conspiracy",
+        "speaker": "player",
+        "text_de": "Seltsame Wachstumsmuster? Vielleicht verbergen die B\u00e4ume etwas!",
+        "text_en": "Weird growth patterns? Maybe the trees are hiding something!"
+      },
+      {
+        "next": "chapter3_document_conspiracy_",
+        "speaker": "player",
+        "text_de": "Wenn die Regierung es ver\u00f6ffentlicht hat, muss es mehr bedeuten, als sie sagt.",
+        "text_en": "If the government published it, it must mean more than they\u2019re saying."
+      },
+      {
+        "next": "chapter3_document_conspiracy__",
+        "speaker": "player",
+        "text_de": "Fungus? Das k\u00f6nnte ein Code f\u00fcr etwas anderes sein...",
+        "text_en": "Fungus? That could be code for something else\u2026"
+      }
+    ],
+    "id": "chapter3_trending_post_document",
+    "speaker": "editor",
+    "text_de": "Die Datei entpuppt sich als ein Forstwirtschaftsbericht aus dem Jahr 2008 \u00fcber Pilze in B\u00e4umen. Die Worte \"Anomalien in den Wachstumsmustern\" wurden v\u00f6llig aus dem Zusammenhang gerissen.",
+    "text_en": "The file turns out to be a 2008 forestry report about fungi in trees. The words \"anomalies in growth patterns\" were pulled way out of context."
+  },
+  {
+    "id": "chapter3_document_cherry",
+    "next": "chapter3_editor_message",
+    "speaker": "editor",
+    "text_de": "Bingo. **Ausgew\u00e4hlte Daten, um eine Fantasie anzuheizen. Klassischer Verschw\u00f6rungszug**.",
+    "text_en": "Bingo. **Cherry-picked data used to fuel a fantasy. Classic conspiracy move**."
+  },
+  {
+    "id": "chapter3_document_conspiracy",
+    "next": "chapter3_document_conspiracya",
+    "speaker": "editor",
+    "text_de": "Du **verbindest Punkte, die es nicht gibt**. So entstehen Ger\u00fcchte.",
+    "text_en": "You\u2019re **connecting dots that aren\u2019t there**. That\u2019s how rumors start. "
+  },
+  {
+    "choices": [
+      {
+        "next": "chapter3_document_cherry",
+        "speaker": "player",
+        "text_de": "Dies beweist gar nichts \u00fcber Kreaturen oder Drohnen.",
+        "text_en": "This doesn\u2019t prove anything about creatures or drones."
+      },
+      {
+        "next": "chapter3_document_conspiracy_2",
+        "speaker": "player",
+        "text_de": "Wenn die Regierung es ver\u00f6ffentlicht hat, muss es mehr bedeuten, als sie sagt.",
+        "text_en": "If the government published it, it must mean more than they\u2019re saying."
+      },
+      {
+        "next": "chapter3_document_conspiracy__2",
+        "speaker": "player",
+        "text_de": "Fungus? Das k\u00f6nnte ein Code f\u00fcr etwas anderes sein...",
+        "text_en": "Fungus? That could be code for something else\u2026"
+      }
+    ],
+    "id": "chapter3_document_conspiracya",
+    "speaker": "editor",
+    "text_de": "Bleiben wir realistisch und konzentrieren wir uns auf die Fakten.",
+    "text_en": "Let\u2019s keep it real, and focus on the facts."
+  },
+  {
+    "id": "chapter3_document_conspiracy_2",
+    "next": "chapter3_document_conspiracy_2a",
+    "speaker": "editor",
+    "text_de": "Du **verbindest Punkte, die es nicht gibt**. So entstehen Ger\u00fcchte.",
+    "text_en": "You\u2019re **connecting dots that aren\u2019t there**. That\u2019s how rumors start. "
+  },
+  {
+    "choices": [
+      {
+        "next": "chapter3_document_cherry",
+        "speaker": "player",
+        "text_de": "Dies beweist gar nichts \u00fcber Kreaturen oder Drohnen.",
+        "text_en": "This doesn\u2019t prove anything about creatures or drones."
+      },
+      {
+        "next": "chapter3_document_conspiracy__22",
+        "speaker": "player",
+        "text_de": "Fungus? Das k\u00f6nnte ein Code f\u00fcr etwas anderes sein...",
+        "text_en": "Fungus? That could be code for something else\u2026"
+      }
+    ],
+    "id": "chapter3_document_conspiracy_2a",
+    "speaker": "editor",
+    "text_de": "Bleiben wir realistisch und konzentrieren wir uns auf die Fakten.",
+    "text_en": "Let\u2019s keep it real, and focus on the facts."
+  },
+  {
+    "id": "chapter3_document_conspiracy__22",
+    "next": "chapter3_document_conspiracy__22a",
+    "speaker": "editor",
+    "text_de": "Du **verbindest Punkte, die es nicht gibt**. So entstehen Ger\u00fcchte.",
+    "text_en": "You\u2019re **connecting dots that aren\u2019t there**. That\u2019s how rumors start. "
+  },
+  {
+    "choices": [
+      {
+        "next": "chapter3_document_cherry",
+        "speaker": "player",
+        "text_de": "Dies beweist gar nichts \u00fcber Kreaturen oder Drohnen.",
+        "text_en": "This doesn\u2019t prove anything about creatures or drones."
+      }
+    ],
+    "id": "chapter3_document_conspiracy__22a",
+    "speaker": "editor",
+    "text_de": "Bleiben wir realistisch und konzentrieren wir uns auf die Fakten.",
+    "text_en": "Let\u2019s keep it real, and focus on the facts."
+  },
+  {
+    "id": "chapter3_document_conspiracy__2",
+    "next": "chapter3_document_conspiracy__2a",
+    "speaker": "editor",
+    "text_de": "Du **verbindest Punkte, die es nicht gibt**. So entstehen Ger\u00fcchte.",
+    "text_en": "You\u2019re **connecting dots that aren\u2019t there**. That\u2019s how rumors start. "
+  },
+  {
+    "choices": [
+      {
+        "next": "chapter3_document_cherry",
+        "speaker": "player",
+        "text_de": "Dies beweist gar nichts \u00fcber Kreaturen oder Drohnen.",
+        "text_en": "This doesn\u2019t prove anything about creatures or drones."
+      },
+      {
+        "next": "chapter3_document_conspiracy_22",
+        "speaker": "player",
+        "text_de": "Wenn die Regierung es ver\u00f6ffentlicht hat, muss es mehr bedeuten, als sie sagt.",
+        "text_en": "If the government published it, it must mean more than they\u2019re saying."
+      }
+    ],
+    "id": "chapter3_document_conspiracy__2",
+    "speaker": "editor",
+    "text_de": "Bleiben wir realistisch und konzentrieren wir uns auf die Fakten.",
+    "text_en": "Let\u2019s keep it real, and focus on the facts."
+  },
+  {
+    "id": "chapter3_document_conspiracy_22",
+    "next": "chapter3_document_conspiracy_22a",
+    "speaker": "editor",
+    "text_de": "Du **verbindest Punkte, die es nicht gibt**. So entstehen Ger\u00fcchte.",
+    "text_en": "You\u2019re **connecting dots that aren\u2019t there**. That\u2019s how rumors start. "
+  },
+  {
+    "choices": [
+      {
+        "next": "chapter3_document_cherry",
+        "speaker": "player",
+        "text_de": "Dies beweist gar nichts \u00fcber Kreaturen oder Drohnen.",
+        "text_en": "This doesn\u2019t prove anything about creatures or drones."
+      }
+    ],
+    "id": "chapter3_document_conspiracy_22a",
+    "speaker": "editor",
+    "text_de": "Bleiben wir realistisch und konzentrieren wir uns auf die Fakten.",
+    "text_en": "Let\u2019s keep it real, and focus on the facts."
+  },
+  {
+    "id": "chapter3_document_conspiracy_",
+    "next": "chapter3_document_conspiracy_a",
+    "speaker": "editor",
+    "text_de": "Du **verbindest Punkte, die es nicht gibt**. So entstehen Ger\u00fcchte.",
+    "text_en": "You\u2019re **connecting dots that aren\u2019t there**. That\u2019s how rumors start. "
+  },
+  {
+    "choices": [
+      {
+        "next": "chapter3_document_cherry",
+        "speaker": "player",
+        "text_de": "Dies beweist gar nichts \u00fcber Kreaturen oder Drohnen.",
+        "text_en": "This doesn\u2019t prove anything about creatures or drones."
+      },
+      {
+        "next": "chapter3_document_conspiracy3",
+        "speaker": "player",
+        "text_de": "Seltsame Wachstumsmuster? Vielleicht verbergen die B\u00e4ume etwas!",
+        "text_en": "Weird growth patterns? Maybe the trees are hiding something!"
+      },
+      {
+        "next": "chapter3_document_conspiracy__3",
+        "speaker": "player",
+        "text_de": "Fungus? Das k\u00f6nnte ein Code f\u00fcr etwas anderes sein...",
+        "text_en": "Fungus? That could be code for something else\u2026"
+      }
+    ],
+    "id": "chapter3_document_conspiracy_a",
+    "speaker": "editor",
+    "text_de": "Bleiben wir realistisch und konzentrieren wir uns auf die Fakten.",
+    "text_en": "Let\u2019s keep it real, and focus on the facts."
+  },
+  {
+    "id": "chapter3_document_conspiracy3",
+    "next": "chapter3_document_conspiracy3a",
+    "speaker": "editor",
+    "text_de": "Du **verbindest Punkte, die es nicht gibt**. So entstehen Ger\u00fcchte.",
+    "text_en": "You\u2019re **connecting dots that aren\u2019t there**. That\u2019s how rumors start. "
+  },
+  {
+    "choices": [
+      {
+        "next": "chapter3_document_cherry",
+        "speaker": "player",
+        "text_de": "Dies beweist gar nichts \u00fcber Kreaturen oder Drohnen.",
+        "text_en": "This doesn\u2019t prove anything about creatures or drones."
+      },
+      {
+        "next": "chapter3_document_conspiracy__33",
+        "speaker": "player",
+        "text_de": "Fungus? Das k\u00f6nnte ein Code f\u00fcr etwas anderes sein...",
+        "text_en": "Fungus? That could be code for something else\u2026"
+      }
+    ],
+    "id": "chapter3_document_conspiracy3a",
+    "speaker": "editor",
+    "text_de": "Bleiben wir realistisch und konzentrieren wir uns auf die Fakten.",
+    "text_en": "Let\u2019s keep it real, and focus on the facts."
+  },
+  {
+    "id": "chapter3_document_conspiracy__3",
+    "next": "chapter3_document_conspiracy__3a",
+    "speaker": "editor",
+    "text_de": "Du **verbindest Punkte, die es nicht gibt**. So entstehen Ger\u00fcchte.",
+    "text_en": "You\u2019re **connecting dots that aren\u2019t there**. That\u2019s how rumors start. "
+  },
+  {
+    "choices": [
+      {
+        "next": "chapter3_document_cherry",
+        "speaker": "player",
+        "text_de": "Dies beweist gar nichts \u00fcber Kreaturen oder Drohnen.",
+        "text_en": "This doesn\u2019t prove anything about creatures or drones."
+      }
+    ],
+    "id": "chapter3_document_conspiracy__3a",
+    "speaker": "editor",
+    "text_de": "Bleiben wir realistisch und konzentrieren wir uns auf die Fakten.",
+    "text_en": "Let\u2019s keep it real, and focus on the facts."
+  },
+  {
+    "id": "chapter3_document_conspiracy__33",
+    "next": "chapter3_document_conspiracy__33a",
+    "speaker": "editor",
+    "text_de": "Du **verbindest Punkte, die es nicht gibt**. So entstehen Ger\u00fcchte.",
+    "text_en": "You\u2019re **connecting dots that aren\u2019t there**. That\u2019s how rumors start. "
+  },
+  {
+    "choices": [
+      {
+        "next": "chapter3_document_cherry",
+        "speaker": "player",
+        "text_de": "Dies beweist gar nichts \u00fcber Kreaturen oder Drohnen.",
+        "text_en": "This doesn\u2019t prove anything about creatures or drones."
+      }
+    ],
+    "id": "chapter3_document_conspiracy__33a",
+    "speaker": "editor",
+    "text_de": "Bleiben wir realistisch und konzentrieren wir uns auf die Fakten.",
+    "text_en": "Let\u2019s keep it real, and focus on the facts."
+  },
+  {
+    "id": "chapter3_document_conspiracy__",
+    "next": "chapter3_document_conspiracy__a",
+    "speaker": "editor",
+    "text_de": "Du **verbindest Punkte, die es nicht gibt**. So entstehen Ger\u00fcchte.",
+    "text_en": "You\u2019re **connecting dots that aren\u2019t there**. That\u2019s how rumors start. "
+  },
+  {
+    "choices": [
+      {
+        "next": "chapter3_document_cherry",
+        "speaker": "player",
+        "text_de": "Dies beweist gar nichts \u00fcber Kreaturen oder Drohnen.",
+        "text_en": "This doesn\u2019t prove anything about creatures or drones."
+      },
+      {
+        "next": "chapter3_document_conspiracy4",
+        "speaker": "player",
+        "text_de": "Seltsame Wachstumsmuster? Vielleicht verbergen die B\u00e4ume etwas!",
+        "text_en": "Weird growth patterns? Maybe the trees are hiding something!"
+      },
+      {
+        "next": "chapter3_document_conspiracy_4",
+        "speaker": "player",
+        "text_de": "Wenn die Regierung es ver\u00f6ffentlicht hat, muss es mehr bedeuten, als sie sagt.",
+        "text_en": "If the government published it, it must mean more than they\u2019re saying."
+      }
+    ],
+    "id": "chapter3_document_conspiracy__a",
+    "speaker": "editor",
+    "text_de": "Bleiben wir realistisch und konzentrieren wir uns auf die Fakten.",
+    "text_en": "Let\u2019s keep it real, and focus on the facts."
+  },
+  {
+    "id": "chapter3_document_conspiracy4",
+    "next": "chapter3_document_conspiracy4a",
+    "speaker": "editor",
+    "text_de": "Du **verbindest Punkte, die es nicht gibt**. So entstehen Ger\u00fcchte.",
+    "text_en": "You\u2019re **connecting dots that aren\u2019t there**. That\u2019s how rumors start. "
+  },
+  {
+    "choices": [
+      {
+        "next": "chapter3_document_cherry",
+        "speaker": "player",
+        "text_de": "Dies beweist gar nichts \u00fcber Kreaturen oder Drohnen.",
+        "text_en": "This doesn\u2019t prove anything about creatures or drones."
+      },
+      {
+        "next": "chapter3_document_conspiracy_44",
+        "speaker": "player",
+        "text_de": "Wenn die Regierung es ver\u00f6ffentlicht hat, muss es mehr bedeuten, als sie sagt.",
+        "text_en": "If the government published it, it must mean more than they\u2019re saying."
+      }
+    ],
+    "id": "chapter3_document_conspiracy4a",
+    "speaker": "editor",
+    "text_de": "Bleiben wir realistisch und konzentrieren wir uns auf die Fakten.",
+    "text_en": "Let\u2019s keep it real, and focus on the facts."
+  },
+  {
+    "id": "chapter3_document_conspiracy_44",
+    "next": "chapter3_document_conspiracy_44a",
+    "speaker": "editor",
+    "text_de": "Du **verbindest Punkte, die es nicht gibt**. So entstehen Ger\u00fcchte.",
+    "text_en": "You\u2019re **connecting dots that aren\u2019t there**. That\u2019s how rumors start. "
+  },
+  {
+    "choices": [
+      {
+        "next": "chapter3_document_cherry",
+        "speaker": "player",
+        "text_de": "Dies beweist gar nichts \u00fcber Kreaturen oder Drohnen.",
+        "text_en": "This doesn\u2019t prove anything about creatures or drones."
+      }
+    ],
+    "id": "chapter3_document_conspiracy_44a",
+    "speaker": "editor",
+    "text_de": "Bleiben wir realistisch und konzentrieren wir uns auf die Fakten.",
+    "text_en": "Let\u2019s keep it real, and focus on the facts."
+  },
+  {
+    "id": "chapter3_document_conspiracy_4",
+    "next": "chapter3_document_conspiracy_4a",
+    "speaker": "editor",
+    "text_de": "Du **verbindest Punkte, die es nicht gibt**. So entstehen Ger\u00fcchte.",
+    "text_en": "You\u2019re **connecting dots that aren\u2019t there**. That\u2019s how rumors start. "
+  },
+  {
+    "choices": [
+      {
+        "next": "chapter3_document_cherry",
+        "speaker": "player",
+        "text_de": "Dies beweist gar nichts \u00fcber Kreaturen oder Drohnen.",
+        "text_en": "This doesn\u2019t prove anything about creatures or drones."
+      },
+      {
+        "next": "chapter3_document_conspiracy44",
+        "speaker": "player",
+        "text_de": "Seltsame Wachstumsmuster? Vielleicht verbergen die B\u00e4ume etwas!",
+        "text_en": "Weird growth patterns? Maybe the trees are hiding something!"
+      }
+    ],
+    "id": "chapter3_document_conspiracy_4a",
+    "speaker": "editor",
+    "text_de": "Bleiben wir realistisch und konzentrieren wir uns auf die Fakten.",
+    "text_en": "Let\u2019s keep it real, and focus on the facts."
+  },
+  {
+    "id": "chapter3_document_conspiracy44",
+    "next": "chapter3_document_conspiracy44a",
+    "speaker": "editor",
+    "text_de": "Du **verbindest Punkte, die es nicht gibt**. So entstehen Ger\u00fcchte.",
+    "text_en": "You\u2019re **connecting dots that aren\u2019t there**. That\u2019s how rumors start. "
+  },
+  {
+    "choices": [
+      {
+        "next": "chapter3_document_cherry",
+        "speaker": "player",
+        "text_de": "Dies beweist gar nichts \u00fcber Kreaturen oder Drohnen.",
+        "text_en": "This doesn\u2019t prove anything about creatures or drones."
+      }
+    ],
+    "id": "chapter3_document_conspiracy44a",
+    "speaker": "editor",
+    "text_de": "Bleiben wir realistisch und konzentrieren wir uns auf die Fakten.",
+    "text_en": "Let\u2019s keep it real, and focus on the facts."
+  },
+  {
+    "id": "chapter3_editor_message",
+    "next": "chapter3_message",
+    "speaker": "editor",
+    "text_de": "Hey! Du hast eine Nachricht erhalten!",
+    "text_en": "Hey! You received a message!"
+  },
+  {
+    
+    "choices_carrousel": [
+      {
+        "next": "chapter3_message_not_believe",
+        "speaker": "player_post",
+        "text_de": "Ja, man sollte nicht alles glauben, was nicht auf einer Nachrichtenseite steht.",
+        "text_en": "Yeah, don\u2019t believe anything unless it\u2019s on a news site.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "chapter3_message_sure",
+        "speaker": "player_post",
+        "text_de": "Sicher! Versuche es mit der umgekehrten Bildersuche oder einer Faktencheck-Website.",
+        "text_en": "Sure! Try reverse image search or a fact-checking site.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "chapter3_message_no_trust",
+        "speaker": "player_post",
+        "text_de": "Vertraue niemandem. Alle l\u00fcgen.",
+        "text_en": "Trust no one. Everyone\u2019s lying.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "chapter3_message_gut",
+        "speaker": "player_post",
+        "text_de": "H\u00f6re einfach auf dein Bauchgef\u00fchl.",
+        "text_en": "Just go with your gut.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      }
+    ],
+    "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      },
+      {
+        "carrousel_action": false,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Nicht dieses",
+        "text_en": "Not this one"
+      }
+    ],
+    "id": "chapter3_message",
+    "speaker": "post",
+    "text_de": "Hey... danke, dass du vorhin nach Beweisen gefragt hast. Ich habe auch schon angefangen, es zu glauben. Irgendwelche Tipps, wie man so etwas \u00fcberpr\u00fcfen kann?",
+    "text_en": "Hey\u2026 thanks for asking for proof earlier. I was starting to believe it too. Any tips for checking this stuff?"
+  },
+  {
+    "id": "chapter3_message_sure",
+    "next": "chapter3_plot_twist_editor",
+    "speaker": "editor",
+    "text_de": "Perfekt. **Du bek\u00e4mpfst nicht nur Mythen. Du hilfst auch anderen dabei**.",
+    "text_en": "Perfect. **You\u2019re not just fighting myths. You\u2019re helpting others do it to**."
+  },
+  {
+    
+    "choices_carrousel": [
+      {
+        "next": "chapter3_message_sure",
+        "speaker": "player_post",
+        "text_de": "Sicher! Versuche es mit der umgekehrten Bildersuche oder einer Faktencheck-Website.",
+        "text_en": "Sure! Try reverse image search or a fact-checking site.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "chapter3_message_no_trust1",
+        "speaker": "player_post",
+        "text_de": "Vertraue niemandem. Alle l\u00fcgen.",
+        "text_en": "Trust no one. Everyone\u2019s lying.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "chapter3_message_no_gut1",
+        "speaker": "player_post",
+        "text_de": "H\u00f6re einfach auf dein Bauchgef\u00fchl.",
+        "text_en": "Just go with your gut.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      }
+    ],
+    "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      },
+      {
+        "carrousel_action": false,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Nicht dieses",
+        "text_en": "Not this one"
+      }
+    ],
+    "id": "chapter3_message_not_believe",
+    "speaker": "editor",
+    "text_de": "Nicht schrecklich, aber ein bisschen zu streng. **Lasst uns Werkzeuge lehren, nicht nur Regeln**.",
+    "text_en": "Not terrible, but that\u2019s a bit too strict. **Let\u2019s teach tools, not just rules**."
+  },
+  {
+    
+    "choices_carrousel": [
+      {
+        "next": "chapter3_message_sure",
+        "speaker": "player_post",
+        "text_de": "Sicher! Versuche es mit der umgekehrten Bildersuche oder einer Faktencheck-Website.",
+        "text_en": "Sure! Try reverse image search or a fact-checking site.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "chapter3_message_gut11",
+        "speaker": "player_post",
+        "text_de": "H\u00f6re einfach auf dein Bauchgef\u00fchl.",
+        "text_en": "Just go with your gut.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      }
+    ],
+    "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      },
+      {
+        "carrousel_action": false,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Nicht dieses",
+        "text_en": "Not this one"
+      }
+    ],
+    "id": "chapter3_message_no_trust1",
+    "speaker": "editor",
+    "text_de": "Das sch\u00fcrt Verschw\u00f6rungen. Wir m\u00fcssen es besser machen.",
+    "text_en": "That fuels conspiracies. We need to do better."
+  },
+  {
+    
+    "choices_carrousel": [
+      {
+        "next": "chapter3_message_sure",
+        "speaker": "player_post",
+        "text_de": "Sicher! Versuche es mit der umgekehrten Bildersuche oder einer Faktencheck-Website.",
+        "text_en": "Sure! Try reverse image search or a fact-checking site.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      }
+    ],
+    "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      }
+    ],
+    "id": "chapter3_message_gut11",
+    "speaker": "editor",
+    "text_de": "**Gef\u00fchle best\u00e4tigen keine Fakten**. Helfen wir den Menschen, kl\u00fcger zu werden, nicht gruseliger.",
+    "text_en": "**Gut feelings don\u2019t verify facts**. Let\u2019s help people get smarter, not spookier."
+  },
+  {
+    
+    "choices_carrousel": [
+      {
+        "next": "chapter3_message_sure",
+        "speaker": "player_post",
+        "text_de": "Sicher! Versuche es mit der umgekehrten Bildersuche oder einer Faktencheck-Website.",
+        "text_en": "Sure! Try reverse image search or a fact-checking site.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "chapter3_message_no_trust11",
+        "speaker": "player_post",
+        "text_de": "H\u00f6re einfach auf dein Bauchgef\u00fchl.",
+        "text_en": "Just go with your gut.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      }
+    ],
+    "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      },
+      {
+        "carrousel_action": false,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Nicht dieses",
+        "text_en": "Not this one"
+      }
+    ],
+    "id": "chapter3_message_no_gut1",
+    "speaker": "editor",
+    "text_de": "**Gef\u00fchle best\u00e4tigen keine Fakten**. Helfen wir den Menschen, kl\u00fcger zu werden, nicht gruseliger.",
+    "text_en": "**Gut feelings don\u2019t verify facts**. Let\u2019s help people get smarter, not spookier."
+  },
+  {
+    
+    "choices_carrousel": [
+      {
+        "next": "chapter3_message_sure",
+        "speaker": "player_post",
+        "text_de": "Sicher! Versuche es mit der umgekehrten Bildersuche oder einer Faktencheck-Website.",
+        "text_en": "Sure! Try reverse image search or a fact-checking site.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      }
+    ],
+    "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      }
+    ],
+    "id": "chapter3_message_no_trust11",
+    "speaker": "editor",
+    "text_de": "**Gef\u00fchle k\u00f6nnen keine Fakten best\u00e4tigen**. Helfen wir den Menschen, kl\u00fcger zu werden, nicht gruseliger.",
+    "text_en": "**Gut feelings can\u2019t verify facts**. Let\u2019s help people get smarter, not spookier."
+  },
+  {
+    
+    "choices_carrousel": [
+      {
+        "next": "chapter3_message_sure",
+        "speaker": "player_post",
+        "text_de": "Sicher! Versuche es mit der umgekehrten Bildersuche oder einer Faktencheck-Website.",
+        "text_en": "Sure! Try reverse image search or a fact-checking site.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "chapter3_message_not_believe2",
+        "speaker": "player_post",
+        "text_de": "Ja, man sollte nicht alles glauben, was nicht auf einer Nachrichtenseite steht.",
+        "text_en": "Yeah, don\u2019t believe anything unless it\u2019s on a news site.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "chapter3_message_gut2",
+        "speaker": "player_post",
+        "text_de": "H\u00f6re einfach auf dein Bauchgef\u00fchl.",
+        "text_en": "Just go with your gut.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      }
+    ],
+    "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      },
+      {
+        "carrousel_action": false,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Nicht dieses",
+        "text_en": "Not this one"
+      }
+    ],
+    "id": "chapter3_message_no_trust",
+    "speaker": "editor",
+    "text_de": "Nicht schrecklich, aber ein bisschen zu streng. **Lasst uns Werkzeuge lehren, nicht nur Regeln**.",
+    "text_en": "Not terrible, but that\u2019s a bit too strict. **Let\u2019s teach tools, not just rules**."
+  },
+  {
+    
+    "choices_carrousel": [
+      {
+        "next": "chapter3_message_sure",
+        "speaker": "player_post",
+        "text_de": "Sicher! Versuche es mit der umgekehrten Bildersuche oder einer Faktencheck-Website.",
+        "text_en": "Sure! Try reverse image search or a fact-checking site.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "chapter3_message_gut22",
+        "speaker": "player_post",
+        "text_de": "H\u00f6re einfach auf dein Bauchgef\u00fchl.",
+        "text_en": "Just go with your gut.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      }
+    ],
+    "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      },
+      {
+        "carrousel_action": false,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Nicht dieses",
+        "text_en": "Not this one"
+      }
+    ],
+    "id": "chapter3_message_not_believe2",
+    "speaker": "editor",
+    "text_de": "Nicht schrecklich, aber ein bisschen zu streng. **Lasst uns Werkzeuge lehren, nicht nur Regeln**.",
+    "text_en": "Not terrible, but that\u2019s a bit too strict. **Let\u2019s teach tools, not just rules**."
+  },
+  {
+    
+    "choices_carrousel": [
+      {
+        "next": "chapter3_message_sure",
+        "speaker": "player_post",
+        "text_de": "Sicher! Versuche es mit der umgekehrten Bildersuche oder einer Faktencheck-Website.",
+        "text_en": "Sure! Try reverse image search or a fact-checking site.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      }
+    ],
+    "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      }
+    ],
+    "id": "chapter3_message_gut22",
+    "speaker": "editor",
+    "text_de": "**Gef\u00fchle best\u00e4tigen keine Fakten**. Helfen wir den Menschen, kl\u00fcger zu werden, nicht gruseliger.",
+    "text_en": "**Gut feelings don\u2019t verify facts**. Let\u2019s help people get smarter, not spookier."
+  },
+  {
+    
+    "choices_carrousel": [
+      {
+        "next": "chapter3_message_sure",
+        "speaker": "player_post",
+        "text_de": "Sicher! Versuche es mit der umgekehrten Bildersuche oder einer Faktencheck-Website.",
+        "text_en": "Sure! Try reverse image search or a fact-checking site.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "chapter3_message_not_believe22",
+        "speaker": "player_post",
+        "text_de": "Ja, man sollte nicht alles glauben, was nicht auf einer Nachrichtenseite steht.",
+        "text_en": "Yeah, don\u2019t believe anything unless it\u2019s on a news site.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      }
+    ],
+    "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      },
+      {
+        "carrousel_action": false,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Nicht dieses",
+        "text_en": "Not this one"
+      }
+    ],
+    "id": "chapter3_message_gut2",
+    "speaker": "editor",
+    "text_de": "**Gef\u00fchle best\u00e4tigen keine Fakten**. Helfen wir den Menschen, kl\u00fcger zu werden, nicht gruseliger.",
+    "text_en": "**Gut feelings don\u2019t verify facts**. Let\u2019s help people get smarter, not spookier."
+  },
+  {
+   
+    "choices_carrousel": [
+      {
+        "next": "chapter3_message_sure",
+        "speaker": "player_post",
+        "text_de": "Sicher! Versuche es mit der umgekehrten Bildersuche oder einer Faktencheck-Website.",
+        "text_en": "Sure! Try reverse image search or a fact-checking site.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      }
+    ],
+     "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      }
+    ],
+    "id": "chapter3_message_not_believe22",
+    "speaker": "editor",
+    "text_de": "Nicht schrecklich, aber ein bisschen zu streng. **Lasst uns Werkzeuge lehren, nicht nur Regeln**.",
+    "text_en": "Not terrible, but that\u2019s a bit too strict. **Let\u2019s teach tools, not just rules**."
+  },
+  {
+    
+    "choices_carrousel": [
+      {
+        "next": "chapter3_message_sure",
+        "speaker": "player_post",
+        "text_de": "Sicher! Versuche es mit der umgekehrten Bildersuche oder einer Faktencheck-Website.",
+        "text_en": "Sure! Try reverse image search or a fact-checking site.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "chapter3_message_not_believe3",
+        "speaker": "player_post",
+        "text_de": "Ja, man sollte nicht alles glauben, was nicht auf einer Nachrichtenseite steht.",
+        "text_en": "Yeah, don\u2019t believe anything unless it\u2019s on a news site.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "chapter3_message_no_trust3",
+        "speaker": "player_post",
+        "text_de": "Vertraue niemandem. Alle l\u00fcgen.",
+        "text_en": "Trust no one. Everyone\u2019s lying.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      }
+    ],
+    "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      },
+      {
+        "carrousel_action": false,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Nicht dieses",
+        "text_en": "Not this one"
+      }
+    ],
+    "id": "chapter3_message_gut",
+    "speaker": "editor",
+    "text_de": "Nicht schrecklich, aber ein bisschen zu streng. **Lasst uns Werkzeuge lehren, nicht nur Regeln**.",
+    "text_en": "Not terrible, but that\u2019s a bit too strict. **Let\u2019s teach tools, not just rules**."
+  },
+  {
+    
+    "choices_carrousel": [
+      {
+        "next": "chapter3_message_sure",
+        "speaker": "player_post",
+        "text_de": "Sicher! Versuche es mit der umgekehrten Bildersuche oder einer Faktencheck-Website.",
+        "text_en": "Sure! Try reverse image search or a fact-checking site.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "chapter3_message_no_trust33",
+        "speaker": "player_post",
+        "text_de": "Vertraue niemandem. Alle l\u00fcgen.",
+        "text_en": "Trust no one. Everyone\u2019s lying.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      }
+    ],
+    "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      },
+      {
+        "carrousel_action": false,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Nicht dieses",
+        "text_en": "Not this one"
+      }
+    ],
+    "id": "chapter3_message_not_believe3",
+    "speaker": "editor",
+    "text_de": "Nicht schrecklich, aber ein bisschen zu streng. **Lasst uns Werkzeuge lehren, nicht nur Regeln**.",
+    "text_en": "Not terrible, but that\u2019s a bit too strict. **Let\u2019s teach tools, not just rules**."
+  },
+  {
+    
+    "choices_carrousel": [
+      {
+        "next": "chapter3_message_sure",
+        "speaker": "player_post",
+        "text_de": "Sicher! Versuche es mit der umgekehrten Bildersuche oder einer Faktencheck-Website.",
+        "text_en": "Sure! Try reverse image search or a fact-checking site.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      }
+    ],
+    "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      }
+    ],
+    "id": "chapter3_message_no_trust33",
+    "speaker": "editor",
+    "text_de": "Das sch\u00fcrt Verschw\u00f6rungen. Wir m\u00fcssen es besser machen.",
+    "text_en": "That fuels conspiracies. We need to do better."
+  },
+  {
+    
+    "choices_carrousel": [
+      {
+        "next": "chapter3_message_sure",
+        "speaker": "player_post",
+        "text_de": "Sicher! Versuche es mit der umgekehrten Bildersuche oder einer Faktencheck-Website.",
+        "text_en": "Sure! Try reverse image search or a fact-checking site.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "chapter3_message_not_believe33",
+        "speaker": "player_post",
+        "text_de": "Ja, man sollte nicht alles glauben, was nicht auf einer Nachrichtenseite steht.",
+        "text_en": "Yeah, don\u2019t believe anything unless it\u2019s on a news site.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      }
+    ],
+    "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      },
+      {
+        "carrousel_action": false,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Nicht dieses",
+        "text_en": "Not this one"
+      }
+    ],
+    "id": "chapter3_message_no_trust3",
+    "speaker": "editor",
+    "text_de": "Das sch\u00fcrt Verschw\u00f6rungen. Wir m\u00fcssen es besser machen.",
+    "text_en": "That fuels conspiracies. We need to do better."
+  },
+  {
+    
+    "choices_carrousel": [
+      {
+        "next": "chapter3_message_sure",
+        "speaker": "player_post",
+        "text_de": "Sicher! Versuche es mit der umgekehrten Bildersuche oder einer Faktencheck-Website.",
+        "text_en": "Sure! Try reverse image search or a fact-checking site.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      }
+    ],
+    "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      }
+    ],
+    "id": "chapter3_message_not_believe33",
+    "speaker": "editor",
+    "text_de": "Nicht schrecklich, aber ein bisschen zu streng. **Lasst uns Werkzeuge lehren, nicht nur Regeln**.",
+    "text_en": "Not terrible, but that\u2019s a bit too strict. **Let\u2019s teach tools, not just rules**."
+  },
+  {
+    "id": "chapter3_plot_twist_editor",
+    "next": "chapter3_plot_twist_message",
+    "speaker": "editor",
+    "text_de": "Die Wendung: Es gibt noch mehr. Schau dir das an:",
+    "text_en": "Plot twist: there\u2019s still more. Check this one:"
+  },
+  {
+    
+    "choices_carrousel": [
+      {
+        "next": "chapter3_plot_twist_message_respecful",
+        "speaker": "player_post",
+        "text_de": "Tats\u00e4chlich gibt es keine gesicherten Beweise f\u00fcr Wolpertinger oder geheime \u00dcberwachung.",
+        "text_en": "Actually, there\u2019s no verified evidence of Wolpertingers or secret surveillance.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "chapter3_plot_twist_message_reinforce",
+        "speaker": "player_post",
+        "text_de": "Da habst du Recht. Warum sollten sie l\u00fcgen, wenn es nicht wahr ist?",
+        "text_en": "You\u2019ve got a point. Why would they lie unless it\u2019s true?",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "chapter3_plot_twist_message_spiral",
+        "speaker": "player_post",
+        "text_de": "Glaube einfach, was du willst. Es spielt keine Rolle.",
+        "text_en": "Just believe what you want. Doesn\u2019t matter.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      }
+    ],
+    "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      },
+      {
+        "carrousel_action": false,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Nicht dieses",
+        "text_en": "Not this one"
+      }
+    ],
+    "id": "chapter3_plot_twist_message",
+    "speaker": "post",
+    "text_de": "Wolpertingers sind nicht real? Das ist genau das, was SIE dich denken lassen wollen.",
+    "text_en": "Wolpertingers aren't real? That\u2019s exactly what THEY want you to think."
+  },
+  {
+    "id": "chapter3_plot_twist_message_respecful",
+    "next": "chapter3_end_editor1",
+    "speaker": "editor",
+    "text_de": "Klar, respektvoll, evidenzbasiert. Sie haben nicht gespottet, Sie haben informiert.",
+    "text_en": "Clear, respectful, evidence-based. You didn\u2019t mock, you informed."
+  },
+  {
+    "id": "chapter3_plot_twist_message_reinforce",
+    "next": "chapter3_plot_twist_message_reinforcea",
+    "speaker": "editor",
+    "text_de": "Du hast eine Antwort erhalten...",
+    "text_en": "You received a reply..."
+  },
+  {
+    "id": "chapter3_plot_twist_message_reinforcea",
+    "next": "chapter3_plot_twist_message_reinforce_editor",
+    "speaker": "post",
+    "text_de": "Richtig! Sie verstecken die Wahrheit immer hinter \"keine Beweise\".",
+    "text_en": "Right! They always hide the truth behind \"no evidence\"."
+  },
+  {
+    
+    "choices_carrousel": [
+      {
+        "next": "chapter3_plot_twist_message_respecful",
+        "speaker": "player_post",
+        "text_de": "Tats\u00e4chlich gibt es keine gesicherten Beweise f\u00fcr Wolpertinger oder geheime \u00dcberwachung.",
+        "text_en": "Actually, there\u2019s no verified evidence of Wolpertingers or secret surveillance.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "chapter3_plot_twist_message_spiral2",
+        "speaker": "player_post",
+        "text_de": "Glaube einfach, was du willst. Es spielt keine Rolle.",
+        "text_en": "Just believe what you want. Doesn\u2019t matter.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      }
+    ],
+    "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      },
+      {
+        "carrousel_action": false,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Nicht dieses",
+        "text_en": "Not this one"
+      }
+    ],
+    "id": "chapter3_plot_twist_message_reinforce_editor",
+    "speaker": "editor",
+    "text_de": "Du hast gerade die Verschw\u00f6rung verst\u00e4rkt. Lasst uns die Sache zur\u00fcckverfolgen.",
+    "text_en": "You just reinforced the conspiracy. Let\u2019s steer it back."
+  },
+  {
+    
+    "choices_carrousel": [
+      {
+        "next": "chapter3_plot_twist_message_respecful",
+        "speaker": "player_post",
+        "text_de": "Tats\u00e4chlich gibt es keine gesicherten Beweise f\u00fcr Wolpertinger oder geheime \u00dcberwachung.",
+        "text_en": "Actually, there\u2019s no verified evidence of Wolpertingers or secret surveillance.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      }
+    ],
+    "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      }
+    ],
+    "id": "chapter3_plot_twist_message_spiral2",
+    "speaker": "editor",
+    "text_de": "Wenn wir mit den Schultern zucken, drehen sie sich im Kreis. Indem wir uns zu Wort melden, k\u00f6nnen wir das Blatt wenden.",
+    "text_en": "If we shrug, they spiral. Speaking up, kindly, is how we turn the tide."
+  },
+  {
+    
+    "choices_carrousel": [
+      {
+        "next": "chapter3_plot_twist_message_respecful",
+        "speaker": "player_post",
+        "text_de": "Tats\u00e4chlich gibt es keine gesicherten Beweise f\u00fcr Wolpertinger oder geheime \u00dcberwachung.",
+        "text_en": "Actually, there\u2019s no verified evidence of Wolpertingers or secret surveillance.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      },
+      {
+        "next": "chapter3_plot_twist_message_reinforce2",
+        "speaker": "player_post",
+        "text_de": "Da hast du Recht. Warum sollten sie l\u00fcgen, wenn es nicht wahr ist?",
+        "text_en": "You\u2019ve got a point. Why would they lie unless it\u2019s true?",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      }
+    ],
+    "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      },
+      {
+        "carrousel_action": false,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Nicht dieses",
+        "text_en": "Not this one"
+      }
+    ],
+    "id": "chapter3_plot_twist_message_spiral",
+    "speaker": "editor",
+    "text_de": "Wenn wir mit den Schultern zucken, drehen sie sich im Kreis. Indem wir uns zu Wort melden, k\u00f6nnen wir das Blatt wenden.",
+    "text_en": "If we shrug, they spiral. Speaking up, kindly, is how we turn the tide."
+  },
+  {
+    "id": "chapter3_plot_twist_message_reinforce2",
+    "next": "chapter3_plot_twist_message_reinforce2a",
+    "speaker": "editor",
+    "text_de": "Jemand hat auf deinen Beitrag geantwortet...",
+    "text_en": "Someone replied to your post..."
+  },
+  {
+    "id": "chapter3_plot_twist_message_reinforce2a",
+    "next": "chapter3_plot_twist_message_reinforce_editor2",
+    "speaker": "post",
+    "text_de": "Richtig! Sie verstecken die Wahrheit immer hinter \"keine Beweise\".",
+    "text_en": "Right! They always hide the truth behind \"no evidence\"."
+  },
+  {
+    "id": "chapter3_plot_twist_message_reinforce_editor2",
+    "next": "chapter3_plot_twist_message_reinforce_editor2a",
+    "speaker": "editor",
+    "text_de": "Du hast gerade die Verschw\u00f6rung verst\u00e4rkt.",
+    "text_en": "You just reinforced the conspiracy."
+  },
+  {
+    
+    "choices_carrousel": [
+      {
+        "next": "chapter3_plot_twist_message_respecful",
+        "speaker": "player_post",
+        "text_de": "Tats\u00e4chlich gibt es keine gesicherten Beweise f\u00fcr Wolpertinger oder geheime \u00dcberwachung.",
+        "text_en": "Actually, there\u2019s no verified evidence of Wolpertingers or secret surveillance.",
+        "update_variable": {
+          "posts_posted": 1
+        }
+      }
+    ],
+    "choices": [
+      {
+        "carrousel_action": true,
+        "next": "",
+        "speaker": "player",
+        "text_de": "Ja, das hier!",
+        "text_en": "Yes, this one!"
+      }
+    ],
+    "id": "chapter3_plot_twist_message_reinforce_editor2a",
+    "speaker": "editor",
+    "text_de": "Kehren wir zu den Beweisen zur\u00fcck.",
+    "text_en": "Let\u2019s steer it back to evidence."
+  },
+  {
+    "id": "chapter3_end_editor1",
+    "next": "chapter3_end_editor1a",
+    "speaker": "editor",
+    "text_de": "**Verschw\u00f6rungen sind verlockend**. Sie versprechen einfache Antworten auf verworrene Fragen.",
+    "text_en": "**Conspiracies are tempting**. They promise simple answers to messy questions."
+  },
+  {
+    "id": "chapter3_end_editor1a",
+    "next": "chapter3_end_editor2",
+    "speaker": "editor",
+    "text_de": "Aber du bist nicht darauf hereingefallen.",
+    "text_en": "But you didn\u2019t fall for it."
+  },
+  {
+    "id": "chapter3_end_editor2",
+    "next": "chapter3_end_editor2a",
+    "speaker": "editor",
+    "text_de": "Du hast **nach einem Beweis** gefragt.",
+    "text_en": "You **asked for proof**."
+  },
+  {
+    "id": "chapter3_end_editor2a",
+    "next": "chapter3_end_editor2b",
+    "speaker": "editor",
+    "text_de": "Du hast **die Dinge verlangsamt**.",
+    "text_en": "You **slowed things down**."
+  },
+  {
+    "id": "chapter3_end_editor2b",
+    "next": "chapter3_end_editor2c",
+    "speaker": "editor",
+    "text_de": "Du **hast wilde Behauptungen widerlegt, ohne jemanden zu besch\u00e4men**.",
+    "text_en": "You **challenged wild claims without shaming anyone**."
+  },
+  {
+    "id": "chapter3_end_editor2c",
+    "next": "chapter3_end_editor3",
+    "speaker": "editor",
+    "text_de": "So schaffen wir **Vertrauen in chaotischen Gespr\u00e4chen**.",
+    "text_en": "That\u2019s how we **build trust in messy conversations**."
+  },
+  {
+    "choices_next_chapter": [
+      {
+        "action": true,
+        "next": "None",
+        "speaker": "player",
+        "text_de": "Lasst uns weitermachen!",
+        "text_en": "Let's keep going!"
+      }
+    ],
+    "id": "chapter3_end_editor3",
+    "speaker": "editor",
+    "text_de": "Du hast gelernt:\n\u2705 **Kritisches Denken**. Du hast die Schwachstellen in der Verschw\u00f6rungslogik erkannt.\n\u2705 **Klare Kommunikation**. Du bist in deinen Antworten respektvoll und klar geblieben.\n\u2705 **Fakten\u00fcberpr\u00fcfung**. Du hast erfolgreich \"Beweise\" entlarvt, die du dir selbst ausgesucht hast.",
+    "text_en": "You learned:\n\u2705 **Critical Thinking**. You identified the flaws in conspiracy logic.\n\u2705 **Calm Communication**. You stayed respectful and clear in replies.\n\u2705 **Fact-Checking**. You successfully debunked cherry-picked \"evidence\""
+  }
+]

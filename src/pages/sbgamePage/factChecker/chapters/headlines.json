@@ -1,0 +1,776 @@
+[
+  {
+    "asset": "headline_blank",
+    "choices": [
+      {
+        "check_variable": {
+          "consent_responses": true
+        },
+        "matrix_update": [0, 0],
+        "next": "headline1_emotion",
+        "speaker": "player",
+        "stack_storing": "headlines",
+        "store_variable": {
+          "1": "emotion"
+        },
+        "text_de": "Es weckt starke Emotionen.",
+        "text_en": "It evokes strong emotions.",
+        "triggerApi": "headlines"
+      },
+      {
+        "check_variable": {
+          "consent_responses": true
+        },
+        "matrix_update": [0, 1],
+        "next": "headline1_conspirational",
+        "speaker": "player",
+        "stack_storing": "headlines",
+        "store_variable": {
+          "1": "conspirational"
+        },
+        "text_de": "Es ist eine Verschwörung.",
+        "text_en": "It\u2019s conspiratorial.",
+        "triggerApi": "headlines"
+      },
+      {
+        "check_variable": {
+          "consent_responses": true
+        },
+        "matrix_update": [0, 2],
+        "next": "headline1_just",
+        "speaker": "player",
+        "stack_storing": "headlines",
+        "store_variable": {
+          "1": "just"
+        },
+        "text_de": "Es ist nur eine Schlagzeile. Ich sehe nichts Falsches daran.",
+        "text_en": "It\u2019s just a headline. I see nothing wrong with it.",
+        "triggerApi": "headlines"
+      }
+    ],
+    "id": "start",
+    "speaker": "headline",
+    "text_de": "Der Pr\u00e4sident genehmigt ein 10-Milliarden-Dollar-Paket zur Verhinderung k\u00fcnftiger Pandemien. Unglaublich!",
+    "text_en": "President approves $10 billion funding package to prevent future pandemics. Unbelievable!"
+  },
+  {
+    "id": "headline1_emotion",
+    "next": "headline2",
+    "speaker": "editor",
+    "text_de": "Ein guter Fang. Das Wort \"Unglaublich\" sorgt f\u00fcr eine emotionale Wucht, die einen eher zum Reagieren als zum Nachdenken veranlasst.",
+    "text_en": "Good catch. The word \"Unbelievable!\" adds an emotional punch that pushes you to react rather than think."
+  },
+  {
+    "id": "headline1_conspirational",
+    "next": "headline2",
+    "speaker": "editor",
+    "text_de": "Nicht ganz. Diese Schlagzeile deutet nicht auf geheime Verschw\u00f6rungen hin - es geht mehr um \u00dcbertreibung und Dramatik als um Verschw\u00f6rungen.",
+    "text_en": "Not quite. This headline doesn\u2019t imply secret plots \u2014 it\u2019s more about exaggeration and drama than conspiracy."
+  },
+  {
+    "id": "headline1_just",
+    "next": "headline2",
+    "speaker": "editor",
+    "text_de": "Schauen Sie genauer hin. Manchmal kann ein einziges Wort eine Schlagzeile von informativ zu manipulativ verändern. \"Unglaublich\" l\u00e4sst dich an der Wahrheit zweifeln, bevor du den Artikel \u00fcberhaupt gelesen hast.",
+    "text_en": "Take a closer look. Sometimes a single word can shift a headline from informative to manipulative. \"Unbelievable\" makes you question the truth before you even read the article."
+  },
+  {
+    "asset": "headline_blank",
+    "choices": [
+      {
+        "check_variable": {
+          "consent_responses": true
+        },
+        "matrix_update": [0, 0],
+        "next": "headline2_emotion",
+        "speaker": "player",
+        "stack_storing": "headlines",
+        "store_variable": {
+          "2": "emotion"
+        },
+        "text_de": "Es weckt starke Emotionen.",
+        "text_en": "It evokes strong emotions.",
+        "triggerApi": "headlines"
+      },
+      {
+        "check_variable": {
+          "consent_responses": true
+        },
+        "matrix_update": [0, 1],
+        "next": "headline2_conspirational",
+        "speaker": "player",
+        "stack_storing": "headlines",
+        "store_variable": {
+          "2": "conspirational"
+        },
+        "text_de": "Es ist eine Verschwörung.",
+        "text_en": "It\u2019s conspiratorial.",
+        "triggerApi": "headlines"
+      },
+      {
+        "check_variable": {
+          "consent_responses": true
+        },
+        "matrix_update": [0, 2],
+        "next": "headline2_just",
+        "speaker": "player",
+        "stack_storing": "headlines",
+        "store_variable": {
+          "2": "just"
+        },
+        "text_de": "Es ist nur eine Schlagzeile. Ich sehe nichts Falsches daran.",
+        "text_en": "It\u2019s just a headline. I see nothing wrong with it.",
+        "triggerApi": "headlines"
+      }
+    ],
+    "id": "headline2",
+    "speaker": "headline",
+    "text_de": "Ein unschuldiges Baby wurde nur wenige Wochen nach einer Impfung schwer krank. Zufall ... oder nicht?",
+    "text_en": "An innocent baby got super sick just weeks after a vaccine. Coincidence... or not?"
+  },
+  {
+    "id": "headline2_emotion",
+    "next": "headline3",
+    "speaker": "editor",
+    "text_de": "Ja - Worte wie \"unschuldig\" und \"schwer krank\" sollen eine starke emotionale Reaktion hervorrufen und kritisches Denken ausschalten.",
+    "text_en": "Yes \u2014 words like \"innocent\", and \"super sick\" are designed to get a strong emotional response and shut down critical thinking"
+  },
+  {
+    "id": "headline2_conspirational",
+    "next": "headline3",
+    "speaker": "editor",
+    "text_de": "Fast - aber hier wird nicht behauptet, dass es einen geheimen Plan gibt. Es ist dramatisch, nicht konspirativ.",
+    "text_en": "Almost \u2014 but this one doesn\u2019t claim there's a hidden plan. It\u2019s dramatic, not conspiratorial."
+  },
+  {
+    "id": "headline2_just",
+    "next": "headline3",
+    "speaker": "editor",
+    "text_de": "Hier versteckt sich die Fehlinformation. Die Schlagzeile impliziert, dass der Impfstoff den Tod verursacht hat - ohne jeden Beweis. Sie soll Sie schockieren, nicht informieren.",
+    "text_en": "This is where misinformation hides. The headline implies the vaccine caused the death \u2014 without any evidence. It's meant to shock you, not inform you."
+  },
+  {
+    "asset": "headline_blank",
+    "choices": [
+      {
+        "check_variable": {
+          "consent_responses": true
+        },
+        "matrix_update": [1, 0],
+        "next": "headline3_emotion",
+        "speaker": "player",
+        "stack_storing": "headlines",
+        "store_variable": {
+          "3": "emotion"
+        },
+        "text_de": "Es weckt starke Emotionen.",
+        "text_en": "It evokes strong emotions.",
+        "triggerApi": "headlines"
+      },
+      {
+        "check_variable": {
+          "consent_responses": true
+        },
+        "matrix_update": [1, 1],
+        "next": "headline3_conspirational",
+        "speaker": "player",
+        "stack_storing": "headlines",
+        "store_variable": {
+          "3": "conspirational"
+        },
+        "text_de": "Es ist eine Verschwörung.",
+        "text_en": "It\u2019s conspiratorial.",
+        "triggerApi": "headlines"
+      },
+      {
+        "check_variable": {
+          "consent_responses": true
+        },
+        "matrix_update": [1, 2],
+        "next": "headline3_just",
+        "speaker": "player",
+        "stack_storing": "headlines",
+        "store_variable": {
+          "3": "just"
+        },
+        "text_de": "Es ist nur eine Schlagzeile. Ich sehe nichts Falsches daran.",
+        "text_en": "It\u2019s just a headline. I see nothing wrong with it.",
+        "triggerApi": "headlines"
+      }
+    ],
+    "id": "headline3",
+    "speaker": "headline",
+    "text_de": "Mikrochip-Alarm?! Ein Technologieunternehmen ist gerade in \"Big Pharmas Heimatstadt\" eingezogen",
+    "text_en": "Microchip alert?! A tech company just moved into \"Big pharma's hometown\""
+  },
+  {
+    "id": "headline3_emotion",
+    "next": "headline4",
+    "speaker": "editor",
+    "text_de": "Nicht die beste Wahl. Diese Schlagzeile lehnt sich nicht an eine emotionale Sprache an - ihre Kraft kommt aus dem S\u00e4en von Misstrauen.",
+    "text_en": "Not the best fit. This headline doesn\u2019t lean into emotional language \u2014 its power comes from sowing suspicion."
+  },
+  {
+    "id": "headline3_conspirational",
+    "next": "headline4",
+    "speaker": "editor",
+    "text_de": "Ganz genau. Die Schlagzeile versucht, eine versteckte Verschw\u00f6rung zwischen Mikrochips und \"Big Pharma\" zu suggerieren - ein klassischer Verschw\u00f6rungsk\u00f6der.",
+    "text_en": "Exactly. The headline tries to suggest a hidden plot between microchips and \"Big Pharma\" \u2014 classic conspiracy bait."
+  },
+  {
+    "id": "headline3_just",
+    "next": "headline4",
+    "speaker": "editor",
+    "text_de": "Sei vorsichtig. Schlagzeilen wie diese spielen mit bestehenden Verschw\u00f6rungsnarrativen und ermutigen dazu, \"die Punkte zu verbinden\" - auch wenn es keine Beweise gibt.",
+    "text_en": "Be careful. Headlines like this play on existing conspiracy narratives and encourage you to \"connect the dots\" \u2014 even when there\u2019s no evidence."
+  },
+  {
+    "asset": "headline_blank",
+    "choices": [
+      {
+        "check_variable": {
+          "consent_responses": true
+        },
+        "matrix_update": [2, 0],
+        "next": "headline4_emotion",
+        "speaker": "player",
+        "stack_storing": "headlines",
+        "store_variable": {
+          "4": "emotion"
+        },
+        "text_de": "Es weckt starke Emotionen.",
+        "text_en": "It evokes strong emotions.",
+        "triggerApi": "headlines"
+      },
+      {
+        "check_variable": {
+          "consent_responses": true
+        },
+        "matrix_update": [2, 1],
+        "next": "headline4_conspirational",
+        "speaker": "player",
+        "stack_storing": "headlines",
+        "store_variable": {
+          "4": "conspirational"
+        },
+        "text_de": "Es ist eine Verschwörung.",
+        "text_en": "It\u2019s conspiratorial.",
+        "triggerApi": "headlines"
+      },
+      {
+        "check_variable": {
+          "consent_responses": true
+        },
+        "matrix_update": [2, 2],
+        "next": "headline4_just",
+        "speaker": "player",
+        "stack_storing": "headlines",
+        "store_variable": {
+          "4": "just"
+        },
+        "text_de": "Es ist nur eine Schlagzeile. Ich sehe nichts Falsches daran.",
+        "text_en": "It\u2019s just a headline. I see nothing wrong with it.",
+        "triggerApi": "headlines"
+      }
+    ],
+    "id": "headline4",
+    "speaker": "headline",
+    "text_de": "Der Pr\u00e4sident genehmigt ein 10-Milliarden-Dollar-Paket zur Verhinderung k\u00fcnftiger Pandemien.",
+    "text_en": "President approves $10 billion funding package to prevent future pandemics."
+  },
+  {
+    "id": "headline4_emotion",
+    "next": "headline5",
+    "speaker": "editor",
+    "text_de": "Nicht wirklich. Die \u00dcberschrift ist ziemlich neutral und dr\u00e4ngt nicht auf eine emotionale Reaktion. Achten Sie beim n\u00e4chsten Mal auf belastete oder \u00fcbertriebene Worte.",
+    "text_en": "Not really. The headline is pretty neutral and doesn\u2019t push for an emotional reaction. Look for loaded or exaggerated words next time."
+  },
+  {
+    "id": "headline4_conspirational",
+    "next": "headline5",
+    "speaker": "editor",
+    "text_de": "N\u00f6. Hier gibt es keine versteckte Handlung oder geheime Geschichte - es ist eine einfache Nachricht.",
+    "text_en": "Nope. There's no hidden plot or secret narrative here \u2014 it's a straightforward piece of news."
+  },
+  {
+    "id": "headline4_just",
+    "next": "headline5",
+    "speaker": "editor",
+    "text_de": "Das ist richtig. Dies ist eine neutrale Schlagzeile. Manchmal gibt es \u00fcberhaupt keine Manipulation - und das zu erkennen, ist genauso wichtig.",
+    "text_en": "Exactly. This is a neutral headline. Sometimes there\u2019s no manipulation at all \u2014 and recognizing that is just as important."
+  },
+  {
+    "asset": "headline_blank",
+    "choices": [
+      {
+        "check_variable": {
+          "consent_responses": true
+        },
+        "matrix_update": [2, 0],
+        "next": "headline5_emotion",
+        "speaker": "player",
+        "stack_storing": "headlines",
+        "store_variable": {
+          "5": "emotion"
+        },
+        "text_de": "Es weckt starke Emotionen.",
+        "text_en": "It evokes strong emotions.",
+        "triggerApi": "headlines"
+      },
+      {
+        "check_variable": {
+          "consent_responses": true
+        },
+        "matrix_update": [2, 1],
+        "next": "headline5_conspirational",
+        "speaker": "player",
+        "stack_storing": "headlines",
+        "store_variable": {
+          "5": "conspirational"
+        },
+        "text_de": "Es ist eine Verschwörung.",
+        "text_en": "It\u2019s conspiratorial.",
+        "triggerApi": "headlines"
+      },
+      {
+        "check_variable": {
+          "consent_responses": true
+        },
+        "matrix_update": [2, 2],
+        "next": "headline5_just",
+        "speaker": "player",
+        "stack_storing": "headlines",
+        "store_variable": {
+          "5": "just"
+        },
+        "text_de": "Es ist nur eine Schlagzeile. Ich sehe nichts Falsches daran.",
+        "text_en": "It\u2019s just a headline. I see nothing wrong with it.",
+        "triggerApi": "headlines"
+      }
+    ],
+    "id": "headline5",
+    "speaker": "headline",
+    "text_de": "Der Prominente weist die Vorw\u00fcrfe des unangemessenen Verhaltens zur\u00fcck.",
+    "text_en": "Celebrity denies accusations of inappropriate behaviour."
+  },
+  {
+    "id": "headline5_emotion",
+    "next": "headline6",
+    "speaker": "editor",
+    "text_de": "Nicht wirklich. Hier gibt es keine emotional aufgeladene Sprache - es wird einfach ein Dementi gemeldet.",
+    "text_en": "Not really. There\u2019s no emotionally charged language here \u2014 it simply reports a denial."
+  },
+  {
+    "id": "headline5_conspirational",
+    "next": "headline6",
+    "speaker": "editor",
+    "text_de": "Nein. Es gibt keine Anzeichen f\u00fcr versteckte Motive oder geheime Pl\u00e4ne.",
+    "text_en": "Nope. There\u2019s no suggestion of hidden motives or secret plans."
+  },
+  {
+    "id": "headline5_just",
+    "next": "headline6",
+    "speaker": "editor",
+    "text_de": "Das ist richtig! Sie ist neutral und nicht manipulativ. Ausgewogene Schlagzeilen zu erkennen, geh\u00f6rt dazu, sich mit Fehlinformationen vertraut zu machen.",
+    "text_en": "That\u2019s right! It\u2019s neutral and not manipulative. Recognizing balanced headlines is part of becoming misinformation-savvy."
+  },
+  {
+    "asset": "headline_blank",
+    "choices": [
+      {
+        "check_variable": {
+          "consent_responses": true
+        },
+        "matrix_update": [0, 0],
+        "next": "headline6_emotion",
+        "speaker": "player",
+        "stack_storing": "headlines",
+        "store_variable": {
+          "6": "emotion"
+        },
+        "text_de": "Es weckt starke Emotionen.",
+        "text_en": "It evokes strong emotions.",
+        "triggerApi": "headlines"
+      },
+      {
+        "check_variable": {
+          "consent_responses": true
+        },
+        "matrix_update": [0, 1],
+        "next": "headline6_conspirational",
+        "speaker": "player",
+        "stack_storing": "headlines",
+        "store_variable": {
+          "6": "conspirational"
+        },
+        "text_de": "Es ist eine Verschwörung.",
+        "text_en": "It\u2019s conspiratorial.",
+        "triggerApi": "headlines"
+      },
+      {
+        "check_variable": {
+          "consent_responses": true
+        },
+        "matrix_update": [0, 2],
+        "next": "headline6_just",
+        "speaker": "player",
+        "stack_storing": "headlines",
+        "store_variable": {
+          "6": "just"
+        },
+        "text_de": "Es ist nur eine Schlagzeile. Ich sehe nichts Falsches daran.",
+        "text_en": "It\u2019s just a headline. I see nothing wrong with it.",
+        "triggerApi": "headlines"
+      }
+    ],
+    "id": "headline6",
+    "speaker": "headline",
+    "text_de": "Linksh\u00e4nder intelligenter als Rechtsh\u00e4nder? Wilde Behauptungen gehen viral.",
+    "text_en": "Left-handed people more intelligent than right-handed people? Wild claims go viral."
+  },
+  {
+    "id": "headline6_emotion",
+    "next": "headline7",
+    "speaker": "editor",
+    "text_de": "Ja, diese Art der Einordnung soll Gef\u00fchle von Wut, Stolz oder Groll hervorrufen, je nachdem, ob man Links- oder Rechtsh\u00e4nder ist.",
+    "text_en": "Yes, this kind of framing is designed to provoke feelings of anger, pride, or resentment depending on whether you are left- or right-handed."
+  },
+  {
+    "id": "headline6_conspirational",
+    "next": "headline7",
+    "speaker": "editor",
+    "text_de": "Nicht ganz. Es geht nicht darum, einen geheimen Plan anzudeuten - es geht eher darum, einen Konflikt zu entfachen.",
+    "text_en": "Not exactly. It\u2019s not suggesting a secret plan \u2014 it\u2019s more about sparking conflict."
+  },
+  {
+    "id": "headline6_just",
+    "next": "headline7",
+    "speaker": "editor",
+    "text_de": "Aufgepasst! Diese Schlagzeile spielt mit Identit\u00e4ten, um Emp\u00f6rung und Tribalismus zu sch\u00fcren - selbst wenn der Artikel dahinter schwach oder irref\u00fchrend ist.",
+    "text_en": "Watch out! This headline plays on identities to stir outrage and tribalism \u2014 even if the article behind it is weak or misleading."
+  },
+  {
+    "asset": "headline_blank",
+    "choices": [
+      {
+        "check_variable": {
+          "consent_responses": true
+        },
+        "matrix_update": [1, 0],
+        "next": "headline7_emotion",
+        "speaker": "player",
+        "stack_storing": "headlines",
+        "store_variable": {
+          "7": "emotion"
+        },
+        "text_de": "Es weckt starke Emotionen.",
+        "text_en": "It evokes strong emotions.",
+        "triggerApi": "headlines"
+      },
+      {
+        "check_variable": {
+          "consent_responses": true
+        },
+        "matrix_update": [1, 1],
+        "next": "headline7_conspirational",
+        "speaker": "player",
+        "stack_storing": "headlines",
+        "store_variable": {
+          "7": "conspirational"
+        },
+        "text_de": "Es ist eine Verschwörung.",
+        "text_en": "It\u2019s conspiratorial.",
+        "triggerApi": "headlines"
+      },
+      {
+        "check_variable": {
+          "consent_responses": true
+        },
+        "matrix_update": [1, 2],
+        "next": "headline7_just",
+        "speaker": "player",
+        "stack_storing": "headlines",
+        "store_variable": {
+          "7": "just"
+        },
+        "text_de": "Es ist nur eine Schlagzeile. Ich sehe nichts Falsches daran.",
+        "text_en": "It\u2019s just a headline. I see nothing wrong with it.",
+        "triggerApi": "headlines"
+      }
+    ],
+    "id": "headline7",
+    "speaker": "headline",
+    "text_de": "Eilmeldung! Seltsames Himmelsleuchten \u00fcber Linz gesichtet. Sind es Au\u00dferirdische?",
+    "text_en": "Breaking news! Weird sky glow spotted over Linz. Is it Aliens?"
+  },
+  {
+    "id": "headline7_emotion",
+    "next": "headline8",
+    "speaker": "editor",
+    "text_de": "Falsch. Der Ton ist eher sensationell oder geheimnisvoll als emotional verst\u00f6rend.",
+    "text_en": "Incorrect. The tone is more sensational or mysterious than emotionally disturbing."
+  },
+  {
+    "id": "headline7_conspirational",
+    "next": "headline8",
+    "speaker": "editor",
+    "text_de": "Richtig. Sie deutet auf die Anwesenheit von Au\u00dferirdischen und eine m\u00f6gliche Vertuschung oder eine unbekannte Wahrheit hin, was typisch f\u00fcr Verschw\u00f6rungserz\u00e4hlungen ist.",
+    "text_en": "Correct. It hints at the presence of aliens and a possible cover-up or unknown truth, typical of conspiracy narratives."
+  },
+  {
+    "id": "headline7_just",
+    "next": "headline8",
+    "speaker": "editor",
+    "text_de": "Falsch. Die suggestive Sprache der Schlagzeile (\"Ankunft von Au\u00dferirdischen?\") umrahmt die Geschichte auf irref\u00fchrende, verschw\u00f6rerische Weise.",
+    "text_en": "Incorrect. The headline\u2019s suggestive language (\"Alien arrival?\") frames the story in a misleading, conspiratorial way."
+  },
+  {
+    "asset": "headline_blank",
+    "choices": [
+      {
+        "check_variable": {
+          "consent_responses": true
+        },
+        "matrix_update": [1, 0],
+        "next": "headline8_emotion",
+        "speaker": "player",
+        "stack_storing": "headlines",
+        "store_variable": {
+          "8": "emotion"
+        },
+        "text_de": "Es weckt starke Emotionen.",
+        "text_en": "It evokes strong emotions.",
+        "triggerApi": "headlines"
+      },
+      {
+        "check_variable": {
+          "consent_responses": true
+        },
+        "matrix_update": [1, 1],
+        "next": "headline8_conspirational",
+        "speaker": "player",
+        "stack_storing": "headlines",
+        "store_variable": {
+          "8": "conspirational"
+        },
+        "text_de": "Es ist eine Verschwörung.",
+        "text_en": "It\u2019s conspiratorial.",
+        "triggerApi": "headlines"
+      },
+      {
+        "check_variable": {
+          "consent_responses": true
+        },
+        "matrix_update": [1, 2],
+        "next": "headline8_just",
+        "speaker": "player",
+        "stack_storing": "headlines",
+        "store_variable": {
+          "8": "just"
+        },
+        "text_de": "Es ist nur eine Schlagzeile. Ich sehe nichts Falsches daran.",
+        "text_en": "It\u2019s just a headline. I see nothing wrong with it.",
+        "triggerApi": "headlines"
+      }
+    ],
+    "id": "headline8",
+    "speaker": "headline",
+    "text_de": "BREAKING NEWS! Die Regierung hat Beweise daf\u00fcr, dass niemand auf dem Mond war, aber sie will sie nicht ver\u00f6ffentlichen.",
+    "text_en": "BREAKING NEWS! The government has evidence that no one went to the moon but they won\u2019t publish it."
+  },
+  {
+    "id": "headline8_emotion",
+    "next": "headline9",
+    "speaker": "editor",
+    "text_de": "Falsch. Es ist dramatisch, aber es appelliert nicht direkt an die Angst oder Emp\u00f6rung.",
+    "text_en": "Incorrect. It\u2019s dramatic, but it doesn\u2019t appeal directly to fear or outrage."
+  },
+  {
+    "id": "headline8_conspirational",
+    "next": "headline9",
+    "speaker": "editor",
+    "text_de": "Richtig. Dies ist klassisches Verschw\u00f6rungsdenken - die Behauptung, dass die Beh\u00f6rden eine schockierende Wahrheit verbergen.",
+    "text_en": "Correct. This is classic conspiracy thinking \u2014 alleging that authorities are hiding a shocking truth."
+  },
+  {
+    "id": "headline8_just",
+    "next": "headline9",
+    "speaker": "editor",
+    "text_de": "Falsch. Die Behauptung und die Geheimhaltung implizieren eine Verschw\u00f6rung und sind daher irref\u00fchrend.",
+    "text_en": "Incorrect. The claim and secrecy imply a conspiracy, making it misleading."
+  },
+  {
+    "asset": "headline_blank",
+    "choices": [
+      {
+        "check_variable": {
+          "consent_responses": true
+        },
+        "matrix_update": [2, 0],
+        "next": "headline9_emotion",
+        "speaker": "player",
+        "stack_storing": "headlines",
+        "store_variable": {
+          "9": "emotion"
+        },
+        "text_de": "Es weckt starke Emotionen.",
+        "text_en": "It evokes strong emotions.",
+        "triggerApi": "headlines"
+      },
+      {
+        "check_variable": {
+          "consent_responses": true
+        },
+        "matrix_update": [2, 1],
+        "next": "headline9_conspirational",
+        "speaker": "player",
+        "stack_storing": "headlines",
+        "store_variable": {
+          "9": "conspirational"
+        },
+        "text_de": "Es ist eine Verschwörung.",
+        "text_en": "It\u2019s conspiratorial.",
+        "triggerApi": "headlines"
+      },
+      {
+        "check_variable": {
+          "consent_responses": true
+        },
+        "matrix_update": [2, 2],
+        "next": "headline9_just",
+        "speaker": "player",
+        "stack_storing": "headlines",
+        "store_variable": {
+          "9": "just"
+        },
+        "text_de": "Es ist nur eine Schlagzeile. Ich sehe nichts Falsches daran.",
+        "text_en": "It\u2019s just a headline. I see nothing wrong with it.",
+        "triggerApi": "headlines"
+      }
+    ],
+    "id": "headline9",
+    "speaker": "headline",
+    "text_de": "Laut einer neuen Erhebung ist die Zahl der Insekten in der EU r\u00fcckl\u00e4ufig.",
+    "text_en": "Insect numbers are falling across EU, according to new survey."
+  },
+  {
+    "id": "headline9_emotion",
+    "next": "headline10",
+    "speaker": "editor",
+    "text_de": "Falsch. Die Schlagzeile ist sachlich und ma\u00dfvoll, nicht emotional.",
+    "text_en": "Incorrect. The headline is factual and measured, not emotional."
+  },
+  {
+    "id": "headline9_conspirational",
+    "next": "headline10",
+    "speaker": "editor",
+    "text_de": "Das ist falsch. Es wird keine Verschw\u00f6rung oder versteckte Absicht unterstellt.",
+    "text_en": "Incorrect. No conspiracy or hidden agenda is implied."
+  },
+  {
+    "id": "headline9_just",
+    "next": "headline10",
+    "speaker": "editor",
+    "text_de": "Richtig. Dies ist eine einfache, informative Schlagzeile, die \u00fcber Forschungsergebnisse berichtet.",
+    "text_en": "Correct. This is a straightforward, informative headline reporting research findings."
+  },
+  {
+    "asset": "headline_blank",
+    "choices": [
+      {
+        "check_variable": {
+          "consent_responses": true
+        },
+        "matrix_update": [0, 0],
+        "next": "headline10_emotion",
+        "speaker": "player",
+        "stack_storing": "headlines",
+        "store_variable": {
+          "10": "emotion"
+        },
+        "text_de": "Es weckt starke Emotionen.",
+        "text_en": "It evokes strong emotions.",
+        "triggerApi": "headlines"
+      },
+      {
+        "check_variable": {
+          "consent_responses": true
+        },
+        "matrix_update": [0, 1],
+        "next": "headline10_conspirational",
+        "speaker": "player",
+        "stack_storing": "headlines",
+        "store_variable": {
+          "10": "conspirational"
+        },
+        "text_de": "Es ist eine Verschwörung.",
+        "text_en": "It\u2019s conspiratorial.",
+        "triggerApi": "headlines"
+      },
+      {
+        "check_variable": {
+          "consent_responses": true
+        },
+        "matrix_update": [0, 2],
+        "next": "headline10_just",
+        "speaker": "player",
+        "stack_storing": "headlines",
+        "store_variable": {
+          "10": "just"
+        },
+        "text_de": "Es ist nur eine Schlagzeile. Ich sehe nichts Falsches daran.",
+        "text_en": "It\u2019s just a headline. I see nothing wrong with it.",
+        "triggerApi": "headlines"
+      }
+    ],
+    "id": "headline10",
+    "speaker": "headline",
+    "text_de": "Ihr werdet nicht glauben, was ein Zoo mit diesen s\u00fc\u00dfen 2 Tage alten Tigerbabys gemacht hat!!!",
+    "text_en": "You won't believe what a zoo did to these adorable 2-day-old tiger cubs!!!"
+  },
+  {
+    "choices_next_chapter": [
+      {
+        "action": true,
+        "next": "None",
+        "speaker": "player",
+        "text_de": "Mal sehen, wie ich abgeschnitten habe!",
+        "text_en": "Let's see how I did!"
+      }
+    ],
+    "id": "headline10_emotion",
+    "speaker": "editor",
+    "text_de": "Richtig. Die Sprache (\"Sie werden es nicht glauben\", \"s\u00fc\u00dfen\" und \"!!\") soll starke Emotionen und Neugierde wecken.",
+    "text_en": "Correct. The language (\"you won\u2019t believe,\" \"adorable\", and \"!!\") is designed to stir strong emotions and curiosity."
+  },
+  {
+    "choices_next_chapter": [
+      {
+        "action": true,
+        "next": "None",
+        "speaker": "player",
+        "text_de": "Mal sehen, wie ich abgeschnitten habe!",
+        "text_en": "Let's see how I did!"
+      }
+    ],
+    "id": "headline10_conspirational",
+    "speaker": "editor",
+    "text_de": "Falsch. Es ist zwar sensationell, aber es deutet nicht auf eine versteckte Agenda oder ein geheimes Komplott hin.",
+    "text_en": "Incorrect. While sensational, it doesn\u2019t suggest a hidden agenda or secret plot."
+  },
+  {
+    "choices_next_chapter": [
+      {
+        "action": true,
+        "next": "None",
+        "speaker": "player",
+        "text_de": "Wir sind fast fertig! Nur noch ein Schritt...",
+        "text_en": "We're almost done! Only one more step..."
+      }
+    ],
+    "id": "headline10_just",
+    "speaker": "editor",
+    "text_de": "Falsch. Der emotionsgeladene und klicklastige Ton macht es irref\u00fchrend.",
+    "text_en": "Incorrect. The emotionally charged and clickbait-y tone makes it misleading."
+  }
+]
